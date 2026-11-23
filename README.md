@@ -1,0 +1,327 @@
+# Snowflake x AWS Better Together for Lakehouse
+
+> **Status: internal build.** The Amazon Quick branch passed end to end in a dry run. The AgentCore branch and a fresh-account rehearsal are still pending. Don't share this repo until they pass.
+
+[![Snowflake x AWS Better Together for Lakehouse: the lab architecture, step by step](architecture/reference-architecture.png)](architecture/reference-architecture.html)
+
+*Interactive diagram: open [`architecture/reference-architecture.html`](architecture/reference-architecture.html) in a browser. **1 · The challenge** shows today's copy-per-engine pattern; **2 · The lab, step by step** builds the lab one phase at a time. Press **Next ▶**, or click any component for details.*
+
+## Overview
+
+Most AWS customers keep the same data in several places: files in S3 for Athena, an extract for SageMaker, a copy loaded into the warehouse. Every copy needs a pipeline and its own permissions, the numbers drift, and AI agents work from whichever copy they were given. Apache Iceberg on Amazon S3, catalogued by **AWS Glue** and **Amazon S3 Tables** and federated into **Snowflake Horizon Catalog**, gives one copy of the data that every engine can read and write.
+
+In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs dataset as Iceberg tables in Glue before the session. Snowflake reads them zero-copy through a catalog-linked database, and writes a star schema back as **Snowflake-managed Iceberg in your own bucket** and as **Iceberg tables in Amazon S3 Tables**, which Athena queries immediately. A semantic view and Cortex Agent must then return the same answer as plain SQL. Finally, **Amazon Quick** or **Amazon Bedrock AgentCore** asks the same question through a **Snowflake-managed MCP server**.
+
+### Prerequisites
+
+- A [Snowflake account](https://signup.snowflake.com/) on AWS with ACCOUNTADMIN access, ideally in the same Region as your AWS resources
+- An AWS account where you can deploy a CloudFormation stack that creates IAM resources
+- For the last phase, one of: **Amazon Quick Enterprise**, or **Amazon Bedrock AgentCore** with **AWS CloudShell**
+- **Your own accounts.** Every value in the lab comes from your Snowflake account and your stack outputs.
+
+### What You Will Learn
+
+- Creating Iceberg REST catalog integrations for **AWS Glue** and **Amazon S3 Tables**, and an external volume, behind one IAM role and one trust policy
+- Creating a **read-only** catalog-linked database over Glue for zero-copy reads
+- Creating a **writable** catalog-linked database over S3 Tables
+- Writing **Snowflake-managed Iceberg** tables into your S3 bucket, and Iceberg tables into S3 Tables with `CREATE` + `INSERT`
+- Proving consistency: a semantic view and Cortex Agent answer must match SQL over the raw layer
+- Serving the agent to AWS through a **managed MCP server**, scoped to one least-privilege role
+
+### What You Will Build
+
+| Layer | Objects | Home |
+|-------|---------|------|
+| Raw | 5 Iceberg tables in Glue database `coffeerus_raw` (created by the pre-work stack) | `s3://<your-bucket>/iceberg/raw/` |
+| Connect | `BTL_GLUE_CAT_INT`, `BTL_S3T_CAT_INT`, `BTL_EXT_VOL` | Snowflake |
+| Read path | `BTL_RAW_CLD` (read-only, over Glue) | Snowflake |
+| Write path | `BTL_GOLD_CLD` (writable, over S3 Tables) | Snowflake |
+| Dimensions | `DIM_COFFEE`, `DIM_CUSTOMER`, `DIM_DATE` (Snowflake-managed Iceberg) | `s3://<your-bucket>/iceberg/managed/` |
+| Fact + gold | `fact_bean_sales`, `gold_sales_by_origin_season` | Amazon S3 Tables namespace `coffeerus_gold` |
+| AI | `BTL_SALES_SV` (semantic view), `BTL_LAKEHOUSE_AGENT` (Cortex Agent) | Snowflake |
+| Act | `BTL_LAKEHOUSE_MCP`, `BTL_MCP_ROLE`, and a Quick connector or an AgentCore Gateway | Snowflake + AWS |
+
+---
+
+## The Golden Question
+
+Asked of the Cortex Agent in Phase 5, and again from Amazon Quick or AgentCore in Phase 6:
+
+> **"What were Summer net revenue and units sold by bean origin?"**
+
+**Expected:** 8 origins, **$79,153.77** and **6,263** units. Top three: Jamaica 15,392.22 / 1,049 · Brazil 14,257.84 / 870 · Colombia 10,808.05 / 735. Phase 5 passes only if the agent matches plain SQL over the Glue raw layer, to the cent.
+
+Once it passes, try these follow-ups. The expected values come from plain SQL over `BTL_RAW_CLD`:
+
+| Ask | Expected (from SQL) |
+|---|---|
+| What was Summer net revenue by sales channel? | retail 25,875.95 · website 24,873.85 · mobile 21,251.64 · wholesale 7,152.33 |
+| Which season had the highest net revenue? | Summer 79,153.77, then Winter 58,038.50, Spring 41,817.94, Fall 31,682.17 |
+
+---
+
+## How to Run This Lab
+
+This lab is designed to be delivered through **[Cortex Code (CoCo)](https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code)**. CoCo explains every concept before executing SQL, pauses for your acknowledgement at each step, and guides you through the AWS console steps. Nothing executes without a "go".
+
+### Step 0: Deploy the Pre-work Stack (before the session, ~10 min)
+
+1. In the AWS console, open **CloudFormation** → **Create stack** → **With new resources**, and upload [`aws/cloudformation/prework.yaml`](aws/cloudformation/prework.yaml). Name the stack `btl-prework`.
+2. Parameters:
+   - **DataBaseUrl**: where the stack reads the CSVs and the Athena script. Use this repo's raw GitHub URL once it's public, or an `s3://bucket/prefix` you've uploaded them to.
+   - **Turn on S3 Tables integration with AWS analytics services?**: `enable`, or `already enabled` if **S3** → **Table buckets** already shows it as enabled in this Region.
+3. Acknowledge IAM resource creation and create the stack. When it shows `CREATE_COMPLETE`, keep its **Outputs** tab open: you'll paste **`CoCoLabValues`** into CoCo, and **`RawRowCounts`** should show `1000` for each of the 5 tables.
+
+The stack creates the S3 bucket and data, the Glue database with 5 Iceberg tables, the S3 table bucket, an Athena workgroup, the IAM roles, and two AWS Secrets Manager secrets that Phase 6 fills in.
+
+### Step 1: Clone or Download This Repo
+
+> **Running CoCo in Snowsight?** Don't ask CoCo to `git clone` the repo. The CoCo sandbox in Snowsight can't reach github.com, so the clone fails. Use Option A instead.
+
+**Option A: Snowsight workspace from Git (recommended for Snowsight)**
+
+1. Run this once as `ACCOUNTADMIN`, or ask your admin to. It lets Snowflake read the public repo, with no credentials:
+
+   ```sql
+   CREATE API INTEGRATION IF NOT EXISTS BTL_GIT_API
+     API_PROVIDER = git_https_api
+     API_ALLOWED_PREFIXES = ('https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git')
+     ALLOWED_AUTHENTICATION_SECRETS = none
+     ENABLED = TRUE;
+   ```
+
+2. In Snowsight, go to **Projects » Workspaces**, open the **Workspaces** menu and select **From Git repository**.
+3. Paste `https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse` as the **Repository URL**.
+4. Select `BTL_GIT_API` as the **API Integration**, choose **Public repository** as the authentication method, and select **Create**.
+
+Reference: [Integrate workspaces with a Git repository](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces-git).
+
+**Option B: Clone locally (CoCo Desktop / CLI)**
+
+```bash
+git clone https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git
+```
+
+**Option C: Download a ZIP** from the green **Code** button, unzip it, and upload the files to your workspace.
+
+### Step 2: Upload the Skill to CoCo
+
+**Snowsight**:
+1. Open **Snowsight** and navigate to **Cortex Code (CoCo)**
+2. Click **+** → **Upload Skill**
+3. Select the `Snowflake_AWS_Lakehouse_Skill` folder from this repo
+
+**CoCo Desktop / CLI**: copy or symlink `Snowflake_AWS_Lakehouse_Skill` into your skills directory (for example `~/.snowflake/cortex/skills/`), then start a new session.
+
+### Step 3: Start the Lab
+
+Type **"better together lakehouse"** in CoCo, paste your `CoCoLabValues`, and say **"go"** to begin.
+
+| Phase | What Happens | Clock |
+|-------|-------------|-----------|
+| 0 | The story; paste your stack outputs | 0-3 min |
+| 1 | Glue + S3 Tables catalog integrations, external volume, one IAM trust, verification | 3-11 min |
+| 2 | Read-only catalog-linked database over Glue + zero-copy validation | 11-16 min |
+| 3 | Writable catalog-linked database over S3 Tables | 16-18 min |
+| 4 | Managed Iceberg dims, fact + gold in S3 Tables, cross-architecture query, Athena check | 18-27 min |
+| 5 | **Consistency check**: semantic view + Cortex Agent must match SQL (required) | 27-34 min |
+| 6 | Managed MCP server; Amazon Quick **or** AgentCore asks the golden question | 34-43 min |
+| 7 | Recap | 43-45 min |
+| 8 | Cleanup | after the session |
+
+**Total time: 45 minutes**, plus about 10 minutes of pre-work. Running late? Say **"catch up"** and CoCo runs the current phase's SQL in one turn.
+
+**No CoCo?** Upload [`notebooks/btl_lakehouse_manual.ipynb`](notebooks/btl_lakehouse_manual.ipynb) to a Snowsight Workspace, paste your `CoCoLabValues` into its setup cell and run the cells in order, or use the [Manual Walkthrough](#manual-walkthrough) below.
+
+---
+
+## Repo Layout
+
+```
+Snowflake_AWS_Lakehouse_Skill/   CoCo skill: SKILL.md (execution contract) + phases/0-8
+DataFiles/                       5 CoffeeRUs CSVs (1,000 rows each)
+aws/                             Pre-work CloudFormation stack, Athena load script, trust policy template
+mcp/                             CloudShell scripts: put_secret.sh (Secrets Manager), agentcore/ (Gateway)
+notebooks/                       Self-service notebook, generated from the phase files
+sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
+tools/                           Generators for the notebook and the SQL walkthrough
+architecture/                    Interactive diagram + README image, and the layered version for the deck
+deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
+extras/                          Optional follow-ons after the lab
+```
+
+---
+
+## Manual Walkthrough
+
+If you prefer to run the lab in a Snowsight SQL worksheet, the key steps are below. Replace each `<placeholder>` with the value from your `CoCoLabValues`. Every SQL block, in order, is in [`sql/manual_walkthrough.sql`](sql/manual_walkthrough.sql), and the phase files in `Snowflake_AWS_Lakehouse_Skill/phases/` explain each one.
+
+### Step 1: Integrations and external volume
+
+```sql
+USE ROLE ACCOUNTADMIN;
+
+CREATE CATALOG INTEGRATION IF NOT EXISTS BTL_GLUE_CAT_INT
+  CATALOG_SOURCE = ICEBERG_REST
+  TABLE_FORMAT = ICEBERG
+  CATALOG_NAMESPACE = 'coffeerus_raw'
+  REST_CONFIG = (
+    CATALOG_URI = 'https://glue.<aws_region>.amazonaws.com/iceberg'
+    CATALOG_API_TYPE = AWS_GLUE
+    CATALOG_NAME = '<aws_account_id>'
+    ACCESS_DELEGATION_MODE = EXTERNAL_VOLUME_CREDENTIALS )
+  REST_AUTHENTICATION = (
+    TYPE = SIGV4
+    SIGV4_IAM_ROLE = 'arn:aws:iam::<aws_account_id>:role/<iam_role_name>'
+    SIGV4_SIGNING_REGION = '<aws_region>' )
+  ENABLED = TRUE;
+
+CREATE CATALOG INTEGRATION IF NOT EXISTS BTL_S3T_CAT_INT
+  CATALOG_SOURCE = ICEBERG_REST
+  TABLE_FORMAT = ICEBERG
+  REST_CONFIG = (
+    CATALOG_URI = 'https://s3tables.<aws_region>.amazonaws.com/iceberg'
+    CATALOG_API_TYPE = AWS_S3TABLES
+    CATALOG_NAME = 'arn:aws:s3tables:<aws_region>:<aws_account_id>:bucket/<s3tables_bucket>'
+    ACCESS_DELEGATION_MODE = VENDED_CREDENTIALS )
+  REST_AUTHENTICATION = (
+    TYPE = SIGV4
+    SIGV4_IAM_ROLE = 'arn:aws:iam::<aws_account_id>:role/<iam_role_name>'
+    SIGV4_SIGNING_REGION = '<aws_region>' )
+  ENABLED = TRUE;
+
+CREATE EXTERNAL VOLUME IF NOT EXISTS BTL_EXT_VOL
+  STORAGE_LOCATIONS = ((
+    NAME = 'btl-s3'
+    STORAGE_PROVIDER = 'S3'
+    STORAGE_BASE_URL = 's3://<s3_bucket>/iceberg/'
+    STORAGE_AWS_ROLE_ARN = 'arn:aws:iam::<aws_account_id>:role/<iam_role_name>' ))
+  ALLOW_WRITES = TRUE;
+```
+
+### Step 2: Complete the IAM trust (once)
+
+```sql
+DESC CATALOG INTEGRATION BTL_GLUE_CAT_INT;   -- IAM user ARN + external ID
+DESC CATALOG INTEGRATION BTL_S3T_CAT_INT;    -- IAM user ARN + external ID
+DESC EXTERNAL VOLUME BTL_EXT_VOL;            -- STORAGE_LOCATION_1: STORAGE_AWS_IAM_USER_ARN, STORAGE_AWS_EXTERNAL_ID
+```
+
+Fill [`aws/trust_policy_template.json`](aws/trust_policy_template.json) with those values and set it as the trust policy of the stack's IAM role. Then verify:
+
+```sql
+SELECT SYSTEM$VERIFY_CATALOG_INTEGRATION('BTL_GLUE_CAT_INT');
+SELECT SYSTEM$VERIFY_CATALOG_INTEGRATION('BTL_S3T_CAT_INT');
+SELECT SYSTEM$VERIFY_EXTERNAL_VOLUME('BTL_EXT_VOL');
+```
+
+> Don't `CREATE OR REPLACE` these three objects afterwards: replacing one issues a new external ID and breaks the trust.
+
+### Step 3: Read-only catalog-linked database over Glue
+
+```sql
+CREATE WAREHOUSE IF NOT EXISTS BTL_WH
+  WAREHOUSE_SIZE = 'XSMALL' AUTO_SUSPEND = 60 AUTO_RESUME = TRUE INITIALLY_SUSPENDED = TRUE;
+
+CREATE DATABASE IF NOT EXISTS BTL_RAW_CLD
+  LINKED_CATALOG = (
+    CATALOG = 'BTL_GLUE_CAT_INT',
+    ALLOWED_NAMESPACES = ('coffeerus_raw'),
+    ALLOWED_WRITE_OPERATIONS = NONE )
+  EXTERNAL_VOLUME = 'BTL_EXT_VOL';
+
+SHOW ICEBERG TABLES IN DATABASE BTL_RAW_CLD;   -- 5 tables
+SELECT COUNT(*) FROM BTL_RAW_CLD."coffeerus_raw"."bean_sales_transactions";   -- 1000
+```
+
+### Step 4: Writable catalog-linked database over S3 Tables
+
+```sql
+CREATE DATABASE IF NOT EXISTS BTL_GOLD_CLD
+  LINKED_CATALOG = ( CATALOG = 'BTL_S3T_CAT_INT', ALLOWED_WRITE_OPERATIONS = ALL );
+CREATE SCHEMA IF NOT EXISTS BTL_GOLD_CLD."coffeerus_gold";   -- creates the namespace in S3 Tables
+```
+
+### Step 5: Star schema as Iceberg
+
+Run the two blocks of [`phase_4_star_schema.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md):
+- **Dims:** `DIM_COFFEE` (178 rows), `DIM_CUSTOMER` (6), `DIM_DATE` (31) in `BTL_LAKEHOUSE.CURATED`, as `CREATE OR REPLACE ICEBERG TABLE ... CATALOG = 'SNOWFLAKE' EXTERNAL_VOLUME = 'BTL_EXT_VOL' BASE_LOCATION = 'managed/<table>' AS SELECT ...`
+- **Fact + gold:** `fact_bean_sales` (1,000) and `gold_sales_by_origin_season` (32) in `BTL_GOLD_CLD."coffeerus_gold"`, with `CREATE ICEBERG TABLE (...)` then `INSERT`. CTAS isn't supported for S3 Tables.
+
+Then in Athena, workgroup `btl-lakehouse`:
+
+```sql
+SELECT origin, sum(net_revenue) AS net_revenue, sum(units_sold) AS units_sold
+FROM "s3tablescatalog/<s3tables_bucket>"."coffeerus_gold"."gold_sales_by_origin_season"
+WHERE season = 'Summer' GROUP BY origin ORDER BY net_revenue DESC;
+```
+
+### Step 6: Consistency check (required)
+
+Create `FACT_BEAN_SALES_V`, `BTL_SALES_SV` and `BTL_LAKEHOUSE_AGENT` from [`phase_5_semantic_agent.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_5_semantic_agent.md). Ask the agent **"What were Summer net revenue and units sold by bean origin?"** and compare with:
+
+```sql
+SELECT "coffee_bean_origin" AS origin, ROUND(SUM("net_revenue"), 2) AS net_revenue, SUM("units_sold") AS units_sold
+FROM BTL_RAW_CLD."coffeerus_raw"."bean_sales_transactions"
+WHERE "season" = 'Summer'
+GROUP BY origin ORDER BY net_revenue DESC;
+```
+
+**Pass** only if all 8 origins match exactly. Summer total 79,153.77 / 6,263.
+
+### Step 7: Ask from AWS over MCP
+
+Create the MCP server and `BTL_MCP_ROLE` from [`phase_6_mcp.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_6_mcp.md). The server exposes one tool, the agent, so AWS clients answer through the semantic view and can't run raw SQL:
+
+```sql
+CREATE OR REPLACE MCP SERVER BTL_LAKEHOUSE.CURATED.BTL_LAKEHOUSE_MCP
+  FROM SPECIFICATION $$
+  tools:
+    - title: "CoffeeRUs Lakehouse Analyst"
+      name: "coffeerus_lakehouse_analyst"
+      type: "CORTEX_AGENT_RUN"
+      identifier: "BTL_LAKEHOUSE.CURATED.BTL_LAKEHOUSE_AGENT"
+      description: "Answers CoffeeRUs bean sales questions: net and gross revenue, units and transactions by bean origin, region, bean type, roast, season, channel, age group and date. Data is Apache Iceberg on AWS (S3 Tables + S3)."
+  $$;
+```
+
+Then follow one branch of the phase file:
+- **Amazon Quick:** OAuth integration `BTL_QUICK_OAUTH` and an MCP action connector in Quick. The client ID and secret go into the `btl-lakehouse/quick-oauth` secret.
+- **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 1-day programmatic access token, stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
+
+### Cleanup
+
+See [`phase_8_cleanup.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.md). In short: drop the MCP server, the Phase 6 integration or service user, and `BTL_MCP_ROLE`; drop the agent and semantic view; set `PURGE_ON_DROP_TABLE = TRUE` on `BTL_GOLD_CLD` and drop its tables, schema and database; drop `BTL_LAKEHOUSE` and `BTL_RAW_CLD`; drop both catalog integrations, the external volume and the warehouse. Then delete the Quick connector or the AgentCore gateway, and the `btl-prework` stack. The stack empties its buckets first; its two secrets are deleted immediately, with no recovery window.
+
+---
+
+## Troubleshooting
+
+| Symptom | Likely Cause | Fix |
+|---|---|---|
+| `RawRowCounts` = `error` | The stack couldn't read `DataBaseUrl`, or Athena failed | Check the `SeedData` event in the stack and the seed function's CloudWatch log |
+| Stack fails on `S3TablesCatalog` | S3 Tables integration already on in this Region | Redeploy with **Turn on S3 Tables integration** = `already enabled` |
+| `SYSTEM$VERIFY_*` fails with `sts:AssumeRole` | Trust policy missing an external ID or IAM user ARN | Re-run the `DESC` commands and update the trust policy |
+| Trust worked, then broke | An integration or volume was re-created (new external ID) | Update the trust policy with the new external ID |
+| `SHOW ICEBERG TABLES` empty | Glue permissions, namespace typo, or Lake Formation mode | `SELECT SYSTEM$CATALOG_LINK_STATUS('BTL_RAW_CLD');` |
+| `invalid identifier` on catalog-linked columns | Unquoted or uppercase Glue / S3 Tables names | Quote them: `"coffeerus_raw"."bean_sales_transactions"`, `"net_revenue"` |
+| CTAS fails in `BTL_GOLD_CLD` | Not supported for S3 Tables | `CREATE ICEBERG TABLE` with columns, then `INSERT` |
+| Athena can't see `s3tablescatalog` | Analytics services integration off | **S3** → **Table buckets** → **Enable integration** |
+| Agent answer ≠ SQL | Season derived from dates, or a join fan-out | See the FAIL table in `phase_5_semantic_agent.md` |
+| Quick: `invalid_client`, or queries under the wrong role | A `+` in the client secret, or the user's default role isn't `BTL_MCP_ROLE` | Phase 6: use the `+`-free secret; set the default role for the lab, then restore it |
+| Quick or AgentCore blocked (390422) | The account has a network policy | Phase 6 **Network policy** step, with your administrator's OK |
+
+---
+
+## Resources
+
+- [Configure a catalog integration for AWS Glue Iceberg REST](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-glue)
+- [Configure a catalog integration for Amazon S3 Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-s3tables)
+- [CREATE DATABASE (catalog-linked)](https://docs.snowflake.com/en/sql-reference/sql/create-database-catalog-linked)
+- [CREATE EXTERNAL VOLUME](https://docs.snowflake.com/en/sql-reference/sql/create-external-volume)
+- [CREATE SEMANTIC VIEW](https://docs.snowflake.com/en/sql-reference/sql/create-semantic-view)
+- [Create and manage Cortex Agents](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-manage)
+- [Snowflake-managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp)
+- [Cortex Code documentation](https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code)
+
+CoffeeRUs is a demo brand, and its data is synthetic. If you have questions, reach out to your Snowflake account team.

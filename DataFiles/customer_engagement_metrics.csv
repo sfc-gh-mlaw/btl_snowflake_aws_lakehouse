@@ -1,0 +1,1001 @@
+ENTITY_ID,ENGAGEMENT_ID,CUSTOMER_ID,BEAN_ID,ENGAGEMENT_DATE,PAGE_VIEW,TIME_SPENT_MINUTE,EMAIL_OPEN,CLICK_THROUGH_RATE,REPEAT_PURCHASE_INDICATOR,CUSTOMER_SATISFACTION_SCORE,REFERRAL_COUNT,COFFEE_BEAN_TYPE,COFFEE_BEAN_ORIGIN,ENGAGEMENT_CHANNEL,SEASON
+926,ENG003,CUST007,BEAN005,2025-04-13,0,1.75,6,40.19,false,8,1,blend (common),jamaica (rare),email (common),winter
+46,ENG006,CUST002,BEAN001,2025-07-25,39,27.77,0,17.25,true,5,0,robusta (common),jamaica (rare),in_store (rare),fall
+514,ENG008,CUST002,BEAN002,2025-04-02,23,49.39,0,15.19,false,16,2,robusta (common),ethiopia (common),website (frequent),winter
+748,ENG002,CUST005,BEAN002,2025-06-04,38,0,6,0,false,0,1,arabica (frequent),guatemala (common),mobile_app (common),spring
+652,ENG002,CUST007,BEAN004,2025-06-27,0,22.92,3,25.71,false,0,4,liberica (rare),jamaica (rare),mobile_app (common),spring
+266,ENG001,CUST005,BEAN003,2025-03-15,57,0,2,8.74,false,11,2,blend (common),guatemala (common),email (common),fall
+1267,ENG005,CUST002,BEAN006,2025-02-12,19,46.22,0,7.72,true,6,1,robusta (common),yemen (very rare),in_store (rare),spring
+1281,ENG004,CUST001,BEAN005,2025-07-14,0,13.08,2,18.3,false,5,0,excelsa (rare),yemen (very rare),in_store (rare),winter
+996,ENG007,CUST001,BEAN007,2025-05-18,6,0,8,30.53,false,1,5,liberica (rare),yemen (very rare),email (common),winter
+1183,ENG002,CUST004,BEAN005,2025-02-25,0,1.65,0,3.12,false,7,0,excelsa (rare),yemen (very rare),mobile_app (common),spring
+192,ENG003,CUST008,BEAN006,2025-12-19,37,0,3,20.48,true,4,2,robusta (common),ethiopia (common),in_store (rare),summer
+787,ENG002,CUST003,BEAN002,2025-02-09,24,62.06,14,19,false,12,1,arabica (frequent),colombia (frequent),mobile_app (common),winter
+1179,ENG002,CUST004,BEAN007,2025-06-11,17,0,1,8.23,false,7,0,excelsa (rare),colombia (frequent),social_media (occasional),summer
+1173,ENG007,CUST006,BEAN007,2025-07-01,3,57.48,0,17.67,false,11,2,arabica (frequent),guatemala (common),website (frequent),summer
+25,ENG002,CUST004,BEAN001,2025-07-25,43,19.18,11,45.13,true,8,2,robusta (common),guatemala (common),website (frequent),winter
+438,ENG007,CUST008,BEAN002,2025-04-06,12,8.4,0,7.17,true,20,3,robusta (common),ethiopia (common),in_store (rare),winter
+437,ENG008,CUST001,BEAN002,2025-09-04,38,33.73,0,11.02,true,12,1,liberica (rare),guatemala (common),mobile_app (common),fall
+993,ENG001,CUST003,BEAN007,2025-08-28,32,90.26,10,34.52,true,7,2,blend (common),hawaii (rare),in_store (rare),spring
+784,ENG003,CUST002,BEAN007,2025-08-17,30,32.13,0,19.14,false,8,4,liberica (rare),guatemala (common),social_media (occasional),spring
+73,ENG006,CUST005,BEAN004,2025-07-28,16,0,3,24.83,true,7,3,arabica (frequent),jamaica (rare),in_store (rare),spring
+673,ENG004,CUST001,BEAN005,2025-06-16,106,42.85,3,13.73,false,8,5,blend (common),guatemala (common),email (common),winter
+333,ENG001,CUST005,BEAN004,2025-05-15,0,56.31,0,12.67,true,0,6,blend (common),ethiopia (common),in_store (rare),winter
+868,ENG005,CUST002,BEAN003,2025-03-28,19,33.14,4,6.6,false,5,1,robusta (common),yemen (very rare),website (frequent),winter
+615,ENG001,CUST003,BEAN002,2025-02-02,19,34.06,20,11.26,true,6,1,blend (common),jamaica (rare),email (common),summer
+292,ENG003,CUST003,BEAN003,2025-10-18,9,35.96,30,14.02,false,10,2,liberica (rare),hawaii (rare),in_store (rare),fall
+84,ENG007,CUST005,BEAN003,2025-07-06,23,45.66,6,13.68,true,1,4,robusta (common),guatemala (common),email (common),summer
+123,ENG003,CUST004,BEAN004,2025-11-04,0,29.16,3,0,false,4,4,blend (common),jamaica (rare),in_store (rare),summer
+1032,ENG003,CUST002,BEAN001,2025-02-24,37,25.16,2,0,true,28,2,liberica (rare),hawaii (rare),social_media (occasional),spring
+539,ENG008,CUST007,BEAN002,2025-09-23,2,32.08,0,6.88,false,16,0,robusta (common),ethiopia (common),website (frequent),fall
+1105,ENG002,CUST005,BEAN004,2025-08-14,10,79.89,7,15.47,false,10,0,excelsa (rare),hawaii (rare),email (common),summer
+1210,ENG001,CUST008,BEAN004,2025-05-29,13,26.49,7,15.3,true,4,1,liberica (rare),ethiopia (common),email (common),summer
+936,ENG007,CUST001,BEAN005,2025-11-28,24,48.6,7,0,false,7,1,robusta (common),colombia (frequent),website (frequent),summer
+1233,ENG002,CUST003,BEAN005,2025-10-10,0,28.21,0,10.48,false,1,4,arabica (frequent),colombia (frequent),in_store (rare),summer
+38,ENG005,CUST008,BEAN007,2025-02-15,26,39.04,3,12.41,false,9,0,excelsa (rare),colombia (frequent),social_media (occasional),winter
+175,ENG001,CUST003,BEAN002,2025-06-14,0,39.28,6,14.2,false,15,0,robusta (common),yemen (very rare),website (frequent),winter
+94,ENG003,CUST004,BEAN002,2025-12-14,14,16.06,0,20.03,true,6,1,blend (common),colombia (frequent),social_media (occasional),spring
+592,ENG002,CUST004,BEAN007,2025-09-08,56,24.05,6,10.25,true,14,4,liberica (rare),colombia (frequent),website (frequent),spring
+411,ENG006,CUST006,BEAN008,2025-12-25,44,11.28,9,2.38,false,10,1,excelsa (rare),brazil (frequent),website (frequent),winter
+1088,ENG001,CUST003,BEAN007,2025-09-17,10,40.99,11,15.31,true,5,0,excelsa (rare),guatemala (common),website (frequent),summer
+664,ENG002,CUST005,BEAN008,2025-12-31,22,44.43,3,8.67,false,13,0,robusta (common),jamaica (rare),website (frequent),fall
+987,ENG006,CUST005,BEAN008,2025-05-26,30,78.87,6,21.52,false,8,3,robusta (common),hawaii (rare),social_media (occasional),summer
+374,ENG008,CUST005,BEAN003,2025-12-11,28,0.34,19,5.2,false,6,4,arabica (frequent),hawaii (rare),mobile_app (common),winter
+1156,ENG001,CUST001,BEAN004,2025-03-08,10,33.71,0,14.22,true,5,3,excelsa (rare),brazil (frequent),social_media (occasional),winter
+110,ENG008,CUST005,BEAN002,2025-11-06,14,44.52,11,8.82,false,10,1,liberica (rare),ethiopia (common),website (frequent),summer
+238,ENG003,CUST002,BEAN006,2026-01-02,22,24.51,15,19.67,false,0,2,excelsa (rare),guatemala (common),email (common),fall
+1200,ENG005,CUST006,BEAN001,2025-10-19,0,8.75,0,18.7,false,6,2,excelsa (rare),jamaica (rare),email (common),winter
+1290,ENG008,CUST006,BEAN005,2025-05-13,22,34.7,5,10.2,false,16,0,arabica (frequent),brazil (frequent),social_media (occasional),spring
+1230,ENG001,CUST002,BEAN001,2025-02-25,12,39.69,9,6.36,true,4,3,arabica (frequent),brazil (frequent),in_store (rare),winter
+1038,ENG004,CUST008,BEAN001,2025-07-19,26,48.92,8,37.06,false,8,1,blend (common),brazil (frequent),email (common),winter
+278,ENG008,CUST007,BEAN003,2025-03-21,31,29.91,8,20.98,false,12,3,liberica (rare),yemen (very rare),website (frequent),spring
+1043,ENG006,CUST008,BEAN006,2026-01-01,0,28.88,1,3.52,true,11,1,arabica (frequent),yemen (very rare),mobile_app (common),fall
+131,ENG004,CUST002,BEAN007,2025-10-19,20,47.45,2,22.95,true,9,0,excelsa (rare),yemen (very rare),website (frequent),spring
+807,ENG003,CUST006,BEAN007,2025-07-19,23,39.34,12,0.34,true,12,4,excelsa (rare),ethiopia (common),mobile_app (common),summer
+958,ENG005,CUST002,BEAN006,2025-08-11,19,45.47,10,10.93,true,8,3,liberica (rare),yemen (very rare),website (frequent),summer
+794,ENG007,CUST002,BEAN004,2025-06-24,17,19.71,7,25.75,true,6,0,robusta (common),ethiopia (common),in_store (rare),winter
+125,ENG001,CUST005,BEAN003,2025-07-27,33,23.43,2,7.93,true,7,2,blend (common),yemen (very rare),social_media (occasional),winter
+651,ENG008,CUST003,BEAN001,2025-09-12,6,20.87,4,0,false,8,2,blend (common),ethiopia (common),mobile_app (common),summer
+750,ENG003,CUST004,BEAN001,2025-04-20,29,25.66,6,18.07,false,16,0,blend (common),hawaii (rare),mobile_app (common),winter
+1029,ENG001,CUST007,BEAN005,2025-08-21,0,53.06,17,18.89,true,17,3,liberica (rare),yemen (very rare),website (frequent),fall
+727,ENG002,CUST003,BEAN003,2025-12-31,3,0,7,10.29,false,6,5,excelsa (rare),brazil (frequent),website (frequent),winter
+354,ENG007,CUST004,BEAN002,2025-07-16,28,14.42,5,0,true,2,2,arabica (frequent),guatemala (common),website (frequent),summer
+265,ENG008,CUST003,BEAN004,2025-03-09,0,29.73,7,16.69,true,0,4,liberica (rare),colombia (frequent),email (common),spring
+742,ENG006,CUST001,BEAN006,2025-10-29,31,3.23,0,5.6,false,7,2,robusta (common),ethiopia (common),social_media (occasional),spring
+321,ENG008,CUST002,BEAN002,2025-07-05,16,12.45,8,5.13,true,5,2,arabica (frequent),brazil (frequent),email (common),fall
+782,ENG002,CUST001,BEAN001,2025-07-06,12,56.11,8,21.23,true,8,3,arabica (frequent),brazil (frequent),website (frequent),winter
+59,ENG004,CUST008,BEAN005,2025-07-27,0,0,3,14.6,true,10,2,liberica (rare),guatemala (common),in_store (rare),winter
+217,ENG007,CUST008,BEAN003,2025-02-08,23,12.97,2,23.82,false,9,3,robusta (common),guatemala (common),website (frequent),winter
+799,ENG008,CUST001,BEAN006,2025-03-20,16,35.68,4,7.69,true,7,0,robusta (common),brazil (frequent),in_store (rare),winter
+214,ENG007,CUST003,BEAN004,2025-02-13,32,41.41,7,20.26,false,7,0,liberica (rare),jamaica (rare),in_store (rare),spring
+1076,ENG002,CUST002,BEAN004,2025-11-29,34,13.85,6,19.56,false,12,3,blend (common),yemen (very rare),website (frequent),winter
+1269,ENG002,CUST003,BEAN003,2025-02-08,19,2.21,17,22.61,true,20,0,excelsa (rare),hawaii (rare),in_store (rare),summer
+1289,ENG005,CUST002,BEAN006,2025-05-05,0,0,5,16.12,true,6,2,excelsa (rare),brazil (frequent),website (frequent),summer
+801,ENG004,CUST002,BEAN008,2025-07-15,0,25.85,1,21.66,false,3,7,arabica (frequent),ethiopia (common),social_media (occasional),summer
+204,ENG001,CUST007,BEAN002,2025-07-29,20,96.93,0,20.58,false,10,4,arabica (frequent),guatemala (common),social_media (occasional),winter
+992,ENG004,CUST002,BEAN001,2025-01-20,22,28.38,7,0,false,7,0,liberica (rare),hawaii (rare),in_store (rare),summer
+1133,ENG002,CUST005,BEAN004,2025-12-21,31,19.25,0,6.42,true,9,4,liberica (rare),guatemala (common),in_store (rare),winter
+45,ENG007,CUST008,BEAN001,2025-09-12,11,49.12,10,24.97,true,10,1,blend (common),yemen (very rare),email (common),fall
+462,ENG001,CUST002,BEAN006,2025-05-06,43,19.43,8,10.08,true,5,3,robusta (common),jamaica (rare),social_media (occasional),summer
+1109,ENG005,CUST003,BEAN008,2025-02-07,16,75.74,8,14.24,true,12,1,blend (common),guatemala (common),email (common),spring
+1285,ENG004,CUST007,BEAN008,2025-02-20,7,0,1,23.68,true,13,6,liberica (rare),yemen (very rare),email (common),spring
+972,ENG008,CUST002,BEAN008,2025-12-19,63,0,9,22.32,false,14,2,blend (common),colombia (frequent),website (frequent),summer
+1050,ENG005,CUST005,BEAN006,2025-11-02,15,66.36,0,13.47,true,5,0,arabica (frequent),hawaii (rare),website (frequent),summer
+1069,ENG004,CUST002,BEAN001,2025-05-11,65,0.65,23,22.85,false,16,1,excelsa (rare),hawaii (rare),website (frequent),winter
+312,ENG008,CUST002,BEAN001,2025-09-25,15,35.13,0,15.93,true,9,0,excelsa (rare),guatemala (common),mobile_app (common),winter
+191,ENG004,CUST001,BEAN008,2025-09-16,17,6.25,8,12.61,true,7,0,liberica (rare),colombia (frequent),website (frequent),summer
+503,ENG006,CUST003,BEAN007,2025-07-30,16,41.96,8,24.27,true,7,2,robusta (common),colombia (frequent),email (common),winter
+165,ENG007,CUST005,BEAN002,2025-09-18,0,32.89,0,9.04,false,14,4,liberica (rare),colombia (frequent),social_media (occasional),winter
+1232,ENG003,CUST001,BEAN001,2025-01-28,13,36.31,12,4.57,false,6,3,excelsa (rare),hawaii (rare),website (frequent),spring
+1189,ENG007,CUST007,BEAN004,2025-01-24,0,43.7,5,27.06,false,10,6,arabica (frequent),ethiopia (common),email (common),winter
+723,ENG006,CUST007,BEAN002,2025-02-07,12,20.47,8,32.97,false,16,0,excelsa (rare),colombia (frequent),in_store (rare),spring
+1292,ENG004,CUST007,BEAN005,2025-04-29,0,0,5,0,true,8,2,excelsa (rare),colombia (frequent),social_media (occasional),spring
+1167,ENG007,CUST006,BEAN004,2025-03-13,0,0,4,4.36,false,7,1,liberica (rare),hawaii (rare),email (common),winter
+672,ENG006,CUST002,BEAN008,2025-07-12,0,28.45,4,2.97,true,8,2,excelsa (rare),guatemala (common),social_media (occasional),spring
+1218,ENG008,CUST004,BEAN008,2025-06-22,17,72.83,3,15.02,false,5,0,blend (common),yemen (very rare),email (common),spring
+9,ENG002,CUST007,BEAN003,2025-03-14,61,9.81,3,1.94,true,10,2,arabica (frequent),jamaica (rare),in_store (rare),winter
+315,ENG001,CUST001,BEAN005,2025-05-29,1,42.94,5,7.53,false,11,0,blend (common),hawaii (rare),email (common),winter
+838,ENG005,CUST007,BEAN001,2025-11-01,18,32.3,5,30.32,false,0,0,blend (common),hawaii (rare),website (frequent),winter
+500,ENG002,CUST004,BEAN006,2025-10-14,0,37.55,3,9.91,false,10,2,robusta (common),guatemala (common),website (frequent),winter
+484,ENG004,CUST001,BEAN008,2025-06-12,18,5.58,19,18.43,false,5,2,excelsa (rare),hawaii (rare),mobile_app (common),summer
+1256,ENG008,CUST003,BEAN001,2026-01-11,0,21.97,8,27.4,false,4,0,excelsa (rare),ethiopia (common),website (frequent),winter
+891,ENG001,CUST002,BEAN005,2025-06-04,0,21.39,9,32.25,true,5,3,excelsa (rare),brazil (frequent),mobile_app (common),spring
+1062,ENG003,CUST001,BEAN004,2026-01-15,0,38.48,2,24.81,true,4,0,arabica (frequent),colombia (frequent),social_media (occasional),winter
+629,ENG006,CUST004,BEAN002,2025-09-25,0,22.96,9,9.84,true,7,2,excelsa (rare),brazil (frequent),mobile_app (common),summer
+785,ENG008,CUST007,BEAN008,2025-09-01,10,30.8,7,18.8,true,9,2,blend (common),hawaii (rare),email (common),winter
+1250,ENG005,CUST005,BEAN004,2026-01-01,24,52.84,0,28.32,true,8,1,robusta (common),brazil (frequent),social_media (occasional),summer
+1120,ENG004,CUST003,BEAN002,2025-06-24,10,58.21,7,16.44,false,6,3,arabica (frequent),guatemala (common),mobile_app (common),spring
+359,ENG004,CUST008,BEAN005,2025-04-24,18,13.02,3,32.61,true,3,0,excelsa (rare),colombia (frequent),mobile_app (common),summer
+735,ENG004,CUST008,BEAN008,2025-06-11,8,35.31,4,26.57,true,4,0,excelsa (rare),ethiopia (common),social_media (occasional),summer
+314,ENG008,CUST003,BEAN002,2025-02-15,0,26.42,13,4.78,false,11,1,excelsa (rare),hawaii (rare),in_store (rare),fall
+701,ENG002,CUST004,BEAN006,2025-06-10,14,15.97,12,21.84,false,5,4,excelsa (rare),guatemala (common),email (common),fall
+448,ENG001,CUST007,BEAN007,2026-01-07,32,0.58,18,25.7,false,0,0,liberica (rare),ethiopia (common),social_media (occasional),summer
+168,ENG007,CUST004,BEAN002,2025-06-17,0,54.43,2,25.2,true,14,0,robusta (common),guatemala (common),website (frequent),fall
+1246,ENG006,CUST003,BEAN002,2025-12-08,39,20.41,22,23.23,true,5,0,excelsa (rare),ethiopia (common),mobile_app (common),fall
+1052,ENG006,CUST003,BEAN003,2025-04-21,25,24.46,0,15.99,false,0,9,excelsa (rare),brazil (frequent),mobile_app (common),summer
+144,ENG001,CUST008,BEAN008,2025-12-10,0,36.07,1,13.63,false,8,0,blend (common),yemen (very rare),mobile_app (common),summer
+393,ENG001,CUST001,BEAN006,2025-10-28,57,18.07,6,27.92,false,16,11,robusta (common),guatemala (common),website (frequent),fall
+48,ENG002,CUST003,BEAN002,2025-05-01,0,11.01,3,11.35,false,9,1,arabica (frequent),brazil (frequent),in_store (rare),spring
+1153,ENG003,CUST001,BEAN005,2025-01-28,6,0,0,20.86,false,6,0,liberica (rare),guatemala (common),email (common),spring
+1252,ENG003,CUST006,BEAN008,2026-01-06,17,66.45,9,8.13,false,9,1,arabica (frequent),yemen (very rare),in_store (rare),winter
+132,ENG006,CUST001,BEAN008,2025-10-04,0,30.02,11,0,false,5,1,arabica (frequent),hawaii (rare),mobile_app (common),summer
+1235,ENG006,CUST006,BEAN006,2025-08-01,20,41.13,3,14.48,false,19,3,arabica (frequent),hawaii (rare),website (frequent),spring
+3,ENG001,CUST005,BEAN004,2025-09-03,13,0,4,6.37,true,1,0,excelsa (rare),hawaii (rare),mobile_app (common),winter
+658,ENG003,CUST008,BEAN006,2025-04-23,0,27.03,4,34.69,true,5,0,blend (common),brazil (frequent),in_store (rare),spring
+869,ENG007,CUST003,BEAN004,2025-04-06,35,26.15,22,14.39,false,11,4,liberica (rare),colombia (frequent),mobile_app (common),spring
+560,ENG002,CUST003,BEAN003,2025-10-11,76,13.32,0,29.49,false,7,1,arabica (frequent),ethiopia (common),in_store (rare),spring
+19,ENG004,CUST005,BEAN008,2025-07-09,41,28.39,3,0,true,5,4,robusta (common),hawaii (rare),website (frequent),winter
+552,ENG002,CUST003,BEAN006,2025-11-19,0,35.35,0,27.69,false,5,0,liberica (rare),brazil (frequent),mobile_app (common),fall
+234,ENG005,CUST005,BEAN002,2025-12-04,30,0,7,8.78,true,10,5,robusta (common),guatemala (common),social_media (occasional),fall
+889,ENG002,CUST001,BEAN007,2025-10-15,27,32.44,0,6.79,true,3,0,blend (common),ethiopia (common),social_media (occasional),fall
+216,ENG001,CUST008,BEAN003,2025-10-15,21,46.1,3,14.58,true,7,5,robusta (common),brazil (frequent),mobile_app (common),winter
+937,ENG006,CUST002,BEAN002,2025-01-19,12,33.47,2,12.58,false,10,0,robusta (common),yemen (very rare),social_media (occasional),fall
+1221,ENG003,CUST003,BEAN004,2025-04-12,31,61.8,3,10.57,true,20,1,liberica (rare),colombia (frequent),social_media (occasional),fall
+1277,ENG005,CUST004,BEAN002,2025-05-18,4,21.65,7,21.51,false,9,2,liberica (rare),hawaii (rare),website (frequent),spring
+1022,ENG002,CUST007,BEAN007,2025-09-21,0,41.67,0,35.64,false,9,3,arabica (frequent),yemen (very rare),website (frequent),winter
+950,ENG007,CUST008,BEAN006,2025-02-26,8,22.99,3,18.45,false,14,8,arabica (frequent),guatemala (common),website (frequent),fall
+33,ENG008,CUST002,BEAN001,2025-03-02,33,4.19,7,28.58,false,10,3,robusta (common),colombia (frequent),mobile_app (common),fall
+1065,ENG007,CUST008,BEAN001,2025-04-28,24,54.93,6,42.33,true,5,0,blend (common),colombia (frequent),social_media (occasional),spring
+913,ENG004,CUST008,BEAN005,2025-03-02,35,34.79,3,34.77,false,10,2,robusta (common),brazil (frequent),in_store (rare),spring
+890,ENG006,CUST006,BEAN001,2025-12-20,0,27.57,0,18.3,true,11,0,liberica (rare),yemen (very rare),mobile_app (common),winter
+1242,ENG003,CUST007,BEAN005,2025-01-27,0,57.64,4,0,true,7,0,excelsa (rare),jamaica (rare),social_media (occasional),summer
+505,ENG007,CUST003,BEAN005,2025-08-16,18,23.94,1,14.26,true,7,5,arabica (frequent),yemen (very rare),social_media (occasional),winter
+877,ENG001,CUST002,BEAN007,2026-01-08,13,6.24,5,15.65,true,15,2,blend (common),jamaica (rare),mobile_app (common),summer
+553,ENG004,CUST006,BEAN004,2025-06-04,9,23.88,0,18.82,false,10,2,blend (common),brazil (frequent),website (frequent),winter
+1271,ENG001,CUST003,BEAN008,2025-11-14,34,22.85,10,12.94,true,10,1,blend (common),hawaii (rare),mobile_app (common),summer
+576,ENG005,CUST003,BEAN002,2025-10-02,13,16.93,6,36.17,false,5,2,liberica (rare),ethiopia (common),in_store (rare),spring
+379,ENG004,CUST008,BEAN006,2025-11-16,38,62.85,12,0,false,11,2,robusta (common),hawaii (rare),social_media (occasional),summer
+141,ENG005,CUST003,BEAN007,2025-07-28,5,29.05,7,8.28,false,7,7,liberica (rare),yemen (very rare),mobile_app (common),summer
+1164,ENG001,CUST004,BEAN005,2025-02-20,15,64.93,9,0,true,6,3,blend (common),colombia (frequent),mobile_app (common),spring
+1124,ENG004,CUST001,BEAN002,2025-08-03,9,22.1,6,10.68,true,9,5,arabica (frequent),jamaica (rare),in_store (rare),fall
+894,ENG003,CUST002,BEAN001,2025-04-11,14,75.93,5,0,true,0,3,arabica (frequent),guatemala (common),in_store (rare),winter
+324,ENG001,CUST006,BEAN002,2025-07-14,12,0.68,8,10.69,true,11,0,blend (common),ethiopia (common),website (frequent),summer
+934,ENG008,CUST004,BEAN001,2025-10-31,0,56.38,0,16.73,false,7,1,robusta (common),guatemala (common),mobile_app (common),spring
+710,ENG008,CUST004,BEAN001,2025-11-28,0,0,14,9.83,false,6,1,liberica (rare),yemen (very rare),email (common),fall
+151,ENG004,CUST004,BEAN006,2025-06-20,0,24.69,6,7.72,true,8,5,excelsa (rare),brazil (frequent),social_media (occasional),winter
+276,ENG008,CUST005,BEAN001,2025-08-06,12,37.56,0,32.11,true,11,4,blend (common),colombia (frequent),mobile_app (common),fall
+1182,ENG003,CUST002,BEAN003,2025-04-27,4,50.79,7,18.52,false,8,2,blend (common),yemen (very rare),website (frequent),winter
+21,ENG008,CUST001,BEAN007,2025-09-23,8,46.02,5,20.67,false,13,3,arabica (frequent),colombia (frequent),email (common),winter
+1031,ENG005,CUST006,BEAN002,2025-08-08,17,42.82,6,20.16,false,7,0,liberica (rare),hawaii (rare),email (common),winter
+1054,ENG006,CUST003,BEAN008,2025-11-29,6,19.69,6,26.77,true,8,0,arabica (frequent),guatemala (common),mobile_app (common),summer
+1212,ENG008,CUST004,BEAN002,2025-11-27,28,26.4,9,20.13,false,13,3,liberica (rare),colombia (frequent),email (common),summer
+99,ENG003,CUST007,BEAN002,2025-12-27,22,61.39,7,2.14,true,12,1,blend (common),jamaica (rare),mobile_app (common),fall
+694,ENG003,CUST007,BEAN003,2025-10-26,1,41.12,8,33.08,true,13,4,blend (common),jamaica (rare),mobile_app (common),fall
+813,ENG004,CUST005,BEAN005,2025-09-30,38,42.55,5,0,true,6,0,liberica (rare),yemen (very rare),website (frequent),summer
+1012,ENG004,CUST002,BEAN005,2025-10-29,13,40.93,8,37.99,false,9,4,blend (common),yemen (very rare),email (common),summer
+177,ENG001,CUST008,BEAN005,2025-01-17,0,44.6,0,0.34,true,8,0,robusta (common),ethiopia (common),website (frequent),winter
+250,ENG002,CUST002,BEAN001,2025-05-11,39,44.37,0,6.88,true,10,8,excelsa (rare),colombia (frequent),email (common),fall
+632,ENG007,CUST003,BEAN008,2025-01-25,58,31.43,10,9.91,false,13,1,blend (common),colombia (frequent),mobile_app (common),summer
+619,ENG002,CUST001,BEAN005,2025-12-04,15,11.4,6,26.1,true,7,0,excelsa (rare),yemen (very rare),in_store (rare),summer
+70,ENG004,CUST007,BEAN002,2025-10-03,3,18.18,0,10.45,false,9,0,excelsa (rare),yemen (very rare),mobile_app (common),spring
+1197,ENG005,CUST007,BEAN002,2025-04-07,13,25.85,12,0,true,6,3,arabica (frequent),guatemala (common),mobile_app (common),fall
+780,ENG002,CUST008,BEAN001,2025-11-09,9,24.84,15,0.12,true,10,1,arabica (frequent),yemen (very rare),social_media (occasional),spring
+1074,ENG005,CUST007,BEAN001,2025-05-13,6,12.73,1,11.99,true,9,0,robusta (common),yemen (very rare),social_media (occasional),winter
+211,ENG006,CUST005,BEAN003,2025-08-06,6,52.36,4,35.21,true,3,0,blend (common),brazil (frequent),website (frequent),summer
+348,ENG007,CUST007,BEAN008,2025-01-23,26,37.83,3,0,false,4,6,blend (common),hawaii (rare),social_media (occasional),winter
+302,ENG002,CUST002,BEAN005,2025-05-11,0,32.97,7,30.8,false,11,0,liberica (rare),guatemala (common),mobile_app (common),winter
+433,ENG005,CUST001,BEAN003,2025-03-07,0,42.54,15,12.31,true,12,0,robusta (common),hawaii (rare),website (frequent),winter
+1116,ENG001,CUST002,BEAN004,2025-05-02,0,0,18,8.52,true,5,3,blend (common),yemen (very rare),in_store (rare),winter
+394,ENG007,CUST007,BEAN007,2025-09-05,16,5.81,2,28.49,false,8,0,robusta (common),brazil (frequent),website (frequent),summer
+254,ENG002,CUST007,BEAN006,2025-06-16,29,32.33,0,25.05,false,8,0,excelsa (rare),ethiopia (common),in_store (rare),summer
+959,ENG003,CUST006,BEAN004,2025-02-05,0,53.66,4,22.79,false,0,2,liberica (rare),hawaii (rare),website (frequent),winter
+915,ENG005,CUST001,BEAN004,2025-06-09,21,49.4,8,24.63,true,6,1,blend (common),guatemala (common),mobile_app (common),summer
+169,ENG002,CUST007,BEAN007,2025-09-30,16,100,4,15.3,false,14,1,liberica (rare),brazil (frequent),mobile_app (common),winter
+708,ENG008,CUST004,BEAN002,2025-05-01,39,47.81,19,1.39,false,8,6,arabica (frequent),yemen (very rare),email (common),fall
+781,ENG004,CUST004,BEAN003,2025-12-14,10,15.65,5,11.12,true,8,5,excelsa (rare),hawaii (rare),social_media (occasional),fall
+1266,ENG002,CUST004,BEAN005,2025-09-14,12,6.16,8,10.7,false,10,1,excelsa (rare),jamaica (rare),email (common),summer
+847,ENG006,CUST006,BEAN008,2025-09-30,83,22.07,8,16.4,false,14,1,excelsa (rare),colombia (frequent),mobile_app (common),fall
+1079,ENG008,CUST005,BEAN007,2025-08-10,0,40.98,7,0.63,false,7,5,arabica (frequent),yemen (very rare),mobile_app (common),winter
+1034,ENG007,CUST008,BEAN005,2025-09-04,23,28.51,11,23.19,false,13,2,excelsa (rare),colombia (frequent),email (common),spring
+1157,ENG001,CUST008,BEAN008,2025-04-04,0,21.86,6,14.22,true,0,1,excelsa (rare),hawaii (rare),email (common),spring
+1099,ENG006,CUST007,BEAN001,2025-09-12,15,64.31,0,6.78,true,4,0,blend (common),colombia (frequent),email (common),summer
+797,ENG003,CUST001,BEAN002,2025-07-04,35,4.01,0,18.22,true,10,2,excelsa (rare),yemen (very rare),email (common),winter
+1028,ENG003,CUST003,BEAN002,2025-11-22,28,56.64,3,27.78,true,8,0,robusta (common),ethiopia (common),mobile_app (common),spring
+370,ENG008,CUST005,BEAN004,2026-01-05,2,69.34,5,9.81,false,6,0,robusta (common),yemen (very rare),social_media (occasional),summer
+786,ENG001,CUST007,BEAN005,2025-03-22,36,37.07,13,27.39,true,9,0,arabica (frequent),hawaii (rare),social_media (occasional),summer
+142,ENG003,CUST003,BEAN005,2025-07-08,0,32.89,13,35.73,true,11,1,liberica (rare),ethiopia (common),email (common),winter
+1140,ENG004,CUST008,BEAN006,2025-04-11,1,43.68,4,18.9,true,7,1,liberica (rare),jamaica (rare),website (frequent),spring
+1021,ENG002,CUST001,BEAN008,2025-01-20,27,16.83,9,0,false,2,0,excelsa (rare),brazil (frequent),in_store (rare),spring
+195,ENG004,CUST001,BEAN001,2025-07-25,13,44.12,13,3.45,false,2,3,blend (common),colombia (frequent),email (common),summer
+474,ENG005,CUST008,BEAN002,2025-09-27,19,46.37,0,19.85,true,8,4,robusta (common),colombia (frequent),website (frequent),winter
+682,ENG008,CUST003,BEAN002,2025-06-01,17,0,0,15.2,true,5,1,blend (common),colombia (frequent),social_media (occasional),winter
+174,ENG006,CUST002,BEAN006,2025-09-11,35,14.81,10,11.53,true,8,3,liberica (rare),colombia (frequent),website (frequent),winter
+510,ENG005,CUST003,BEAN007,2025-06-05,7,0,19,11.89,true,12,2,blend (common),guatemala (common),mobile_app (common),winter
+685,ENG003,CUST005,BEAN002,2025-05-20,0,66.92,10,33.08,true,8,2,robusta (common),hawaii (rare),mobile_app (common),summer
+820,ENG004,CUST003,BEAN008,2025-09-15,30,66.54,0,22.21,true,11,3,excelsa (rare),yemen (very rare),in_store (rare),fall
+149,ENG006,CUST008,BEAN007,2025-02-17,25,1.55,3,7.45,true,9,2,blend (common),brazil (frequent),email (common),summer
+102,ENG007,CUST005,BEAN005,2025-11-23,8,0,10,20.21,true,9,6,arabica (frequent),colombia (frequent),mobile_app (common),winter
+811,ENG005,CUST003,BEAN001,2025-08-18,40,41.1,4,9.48,false,13,0,robusta (common),jamaica (rare),in_store (rare),winter
+323,ENG002,CUST005,BEAN001,2025-10-03,18,39.62,5,7.82,false,7,3,excelsa (rare),yemen (very rare),mobile_app (common),summer
+827,ENG004,CUST005,BEAN004,2025-07-26,50,31.27,11,0,false,3,0,excelsa (rare),guatemala (common),email (common),fall
+643,ENG005,CUST002,BEAN002,2025-11-05,0,89.96,0,4.29,true,5,2,robusta (common),brazil (frequent),website (frequent),spring
+1211,ENG002,CUST001,BEAN002,2025-08-24,24,5.28,4,12.36,false,3,0,arabica (frequent),ethiopia (common),social_media (occasional),summer
+925,ENG003,CUST008,BEAN004,2025-12-17,40,33.68,8,20.32,true,20,2,excelsa (rare),ethiopia (common),email (common),winter
+692,ENG003,CUST004,BEAN001,2025-08-17,7,39.26,1,28.35,false,9,0,excelsa (rare),colombia (frequent),email (common),winter
+852,ENG007,CUST003,BEAN008,2025-05-11,42,20,4,28.91,false,13,2,blend (common),hawaii (rare),website (frequent),spring
+709,ENG008,CUST004,BEAN005,2025-09-20,0,32.47,1,20.49,true,3,0,liberica (rare),colombia (frequent),website (frequent),spring
+963,ENG003,CUST008,BEAN001,2025-10-27,16,14.09,6,23.3,true,6,3,robusta (common),guatemala (common),mobile_app (common),winter
+953,ENG001,CUST004,BEAN008,2025-12-22,0,58,1,12.14,false,8,4,liberica (rare),ethiopia (common),social_media (occasional),fall
+1049,ENG008,CUST006,BEAN002,2025-10-29,0,23.27,11,5.91,true,10,1,arabica (frequent),brazil (frequent),in_store (rare),summer
+133,ENG004,CUST002,BEAN008,2025-10-25,1,32.21,10,10.97,true,8,2,liberica (rare),jamaica (rare),in_store (rare),summer
+1187,ENG005,CUST001,BEAN007,2025-09-28,21,18.81,6,1.24,true,8,4,robusta (common),colombia (frequent),website (frequent),spring
+618,ENG001,CUST007,BEAN001,2025-05-30,12,36.6,2,4.08,true,2,4,robusta (common),colombia (frequent),mobile_app (common),spring
+467,ENG008,CUST002,BEAN004,2025-06-22,0,12.4,8,11.77,true,14,3,excelsa (rare),hawaii (rare),social_media (occasional),spring
+1104,ENG002,CUST004,BEAN005,2025-06-01,36,28.64,14,0,false,8,0,arabica (frequent),ethiopia (common),mobile_app (common),summer
+260,ENG002,CUST005,BEAN002,2025-07-05,0,30.68,0,14.75,true,16,0,blend (common),brazil (frequent),mobile_app (common),summer
+1177,ENG003,CUST006,BEAN002,2025-03-14,18,18.42,12,19.77,false,11,2,blend (common),guatemala (common),email (common),summer
+641,ENG005,CUST005,BEAN008,2025-04-25,7,2.05,0,6.37,true,0,0,arabica (frequent),guatemala (common),in_store (rare),spring
+604,ENG003,CUST003,BEAN004,2025-04-13,1,32.38,7,23.19,true,1,0,arabica (frequent),jamaica (rare),website (frequent),summer
+504,ENG005,CUST005,BEAN006,2025-04-20,45,0,5,0,false,2,8,arabica (frequent),colombia (frequent),in_store (rare),summer
+867,ENG007,CUST004,BEAN006,2025-10-11,0,2.23,5,19.86,true,7,3,liberica (rare),jamaica (rare),in_store (rare),spring
+1279,ENG005,CUST002,BEAN004,2026-01-13,27,29.54,8,12.22,false,23,1,blend (common),jamaica (rare),mobile_app (common),summer
+1166,ENG004,CUST008,BEAN004,2025-09-25,10,39.96,6,32.04,false,0,4,excelsa (rare),brazil (frequent),mobile_app (common),winter
+752,ENG005,CUST004,BEAN007,2025-05-14,83,27.85,7,10.25,false,5,0,arabica (frequent),guatemala (common),website (frequent),summer
+387,ENG004,CUST004,BEAN006,2025-10-11,25,35.42,7,20.04,true,3,1,arabica (frequent),hawaii (rare),social_media (occasional),spring
+722,ENG006,CUST003,BEAN001,2025-12-25,9,63.82,14,16.99,true,6,1,liberica (rare),colombia (frequent),email (common),summer
+1227,ENG002,CUST001,BEAN002,2025-04-06,47,51.95,4,13.83,true,8,2,blend (common),hawaii (rare),email (common),summer
+377,ENG003,CUST007,BEAN005,2025-08-17,0,6.65,10,0,true,14,3,liberica (rare),yemen (very rare),mobile_app (common),winter
+1128,ENG007,CUST002,BEAN001,2025-05-01,2,35.76,1,0,true,6,4,liberica (rare),jamaica (rare),social_media (occasional),spring
+676,ENG003,CUST008,BEAN001,2025-01-17,13,0,0,16.42,false,8,11,excelsa (rare),guatemala (common),social_media (occasional),spring
+621,ENG005,CUST001,BEAN004,2025-12-07,10,6.02,3,12.15,false,0,2,arabica (frequent),ethiopia (common),website (frequent),winter
+506,ENG001,CUST003,BEAN008,2025-09-27,9,41.6,0,14.25,false,10,1,robusta (common),guatemala (common),social_media (occasional),fall
+792,ENG007,CUST008,BEAN003,2025-04-20,11,11,9,6.36,false,4,5,arabica (frequent),guatemala (common),in_store (rare),fall
+900,ENG004,CUST006,BEAN003,2025-01-20,0,42.7,1,24.07,true,7,0,excelsa (rare),jamaica (rare),mobile_app (common),fall
+1274,ENG004,CUST001,BEAN004,2026-01-04,8,57.35,4,7.26,true,21,4,excelsa (rare),hawaii (rare),in_store (rare),summer
+126,ENG005,CUST008,BEAN007,2025-08-15,27,36.71,15,16.89,true,9,1,blend (common),yemen (very rare),mobile_app (common),summer
+895,ENG003,CUST003,BEAN003,2025-09-10,62,58.52,3,15.39,false,9,1,liberica (rare),colombia (frequent),in_store (rare),summer
+1263,ENG005,CUST004,BEAN003,2025-03-20,23,2.59,9,0,false,9,3,robusta (common),jamaica (rare),website (frequent),fall
+541,ENG008,CUST002,BEAN005,2025-11-13,31,53.62,9,11.06,true,9,2,excelsa (rare),jamaica (rare),social_media (occasional),winter
+635,ENG008,CUST002,BEAN006,2025-07-25,14,3.38,4,9.31,false,7,0,robusta (common),hawaii (rare),email (common),fall
+50,ENG001,CUST005,BEAN008,2025-08-02,16,0,5,0,true,10,7,blend (common),ethiopia (common),email (common),spring
+304,ENG002,CUST002,BEAN003,2025-04-12,0,31.55,3,19.05,true,10,1,liberica (rare),colombia (frequent),social_media (occasional),winter
+1195,ENG001,CUST004,BEAN006,2025-04-07,3,59.44,2,19.13,false,9,0,robusta (common),ethiopia (common),in_store (rare),winter
+1191,ENG006,CUST002,BEAN008,2025-05-17,3,0,0,12.79,false,8,4,liberica (rare),jamaica (rare),website (frequent),fall
+152,ENG006,CUST004,BEAN001,2025-07-27,2,47.54,2,9.77,true,9,1,excelsa (rare),hawaii (rare),social_media (occasional),summer
+1004,ENG001,CUST004,BEAN006,2025-07-07,6,65.9,0,0,true,7,10,excelsa (rare),ethiopia (common),in_store (rare),summer
+1117,ENG001,CUST002,BEAN006,2025-09-25,6,57.47,6,14.4,true,7,6,robusta (common),guatemala (common),email (common),fall
+888,ENG007,CUST008,BEAN003,2025-11-26,12,58.45,4,26.51,false,9,6,robusta (common),guatemala (common),social_media (occasional),summer
+268,ENG002,CUST006,BEAN007,2025-06-19,16,17.94,12,9.9,false,11,3,blend (common),brazil (frequent),in_store (rare),summer
+466,ENG006,CUST001,BEAN007,2025-12-18,26,34.16,6,13.15,true,6,3,liberica (rare),colombia (frequent),email (common),winter
+656,ENG007,CUST006,BEAN003,2026-01-14,17,0,10,3.28,false,8,4,robusta (common),yemen (very rare),mobile_app (common),fall
+185,ENG007,CUST005,BEAN002,2025-05-12,0,33.72,10,0.72,true,6,7,arabica (frequent),brazil (frequent),in_store (rare),fall
+533,ENG006,CUST006,BEAN004,2025-03-30,21,0,10,4.38,false,4,0,blend (common),ethiopia (common),email (common),fall
+1035,ENG006,CUST002,BEAN001,2025-12-26,0,21.94,6,7.86,true,1,1,liberica (rare),guatemala (common),website (frequent),summer
+1286,ENG007,CUST002,BEAN007,2025-11-27,61,7.42,2,7.14,false,9,1,liberica (rare),guatemala (common),email (common),spring
+902,ENG007,CUST008,BEAN005,2025-02-15,8,26.92,10,17.38,true,9,1,arabica (frequent),ethiopia (common),mobile_app (common),spring
+1087,ENG002,CUST001,BEAN008,2025-06-08,32,26.13,4,9.17,false,8,4,arabica (frequent),guatemala (common),website (frequent),summer
+1135,ENG005,CUST005,BEAN008,2025-07-31,5,45.27,11,0,true,8,2,liberica (rare),hawaii (rare),in_store (rare),summer
+496,ENG001,CUST003,BEAN001,2025-03-01,0,0,10,25.21,false,11,0,robusta (common),brazil (frequent),social_media (occasional),winter
+671,ENG007,CUST005,BEAN004,2026-01-11,50,11.26,5,9.26,true,14,5,arabica (frequent),brazil (frequent),mobile_app (common),winter
+421,ENG005,CUST002,BEAN005,2025-10-07,13,42.14,0,13.1,true,5,3,excelsa (rare),jamaica (rare),in_store (rare),winter
+153,ENG008,CUST006,BEAN006,2025-08-06,26,18.62,8,12.76,true,9,0,arabica (frequent),hawaii (rare),in_store (rare),winter
+753,ENG008,CUST003,BEAN005,2025-09-10,33,29.87,11,29.31,true,9,1,excelsa (rare),guatemala (common),website (frequent),fall
+1082,ENG002,CUST001,BEAN006,2025-08-27,13,26.49,9,22.79,true,7,3,blend (common),brazil (frequent),email (common),spring
+413,ENG006,CUST001,BEAN002,2025-03-10,8,0,1,0,false,8,7,robusta (common),guatemala (common),email (common),summer
+1262,ENG002,CUST002,BEAN001,2025-08-29,19,0,0,33.58,false,4,0,robusta (common),jamaica (rare),email (common),summer
+620,ENG004,CUST005,BEAN008,2025-06-21,0,11.58,0,5.32,true,5,0,excelsa (rare),brazil (frequent),in_store (rare),summer
+1067,ENG001,CUST006,BEAN002,2025-05-20,0,70.18,1,8.87,false,18,3,blend (common),guatemala (common),mobile_app (common),winter
+2,ENG003,CUST003,BEAN006,2026-01-14,20,38.77,3,33.93,false,9,0,excelsa (rare),yemen (very rare),email (common),fall
+912,ENG002,CUST005,BEAN006,2025-05-08,0,43.74,9,0.21,true,0,4,arabica (frequent),yemen (very rare),website (frequent),spring
+707,ENG006,CUST005,BEAN004,2025-08-16,17,38.51,3,3.83,false,7,2,excelsa (rare),jamaica (rare),mobile_app (common),spring
+771,ENG002,CUST007,BEAN008,2025-06-02,41,58.18,9,14.54,true,2,1,arabica (frequent),guatemala (common),email (common),spring
+823,ENG004,CUST006,BEAN007,2025-11-17,18,57.56,3,11.57,true,10,5,liberica (rare),guatemala (common),website (frequent),spring
+1149,ENG007,CUST001,BEAN008,2025-07-20,0,58.18,3,28.08,false,3,1,arabica (frequent),hawaii (rare),website (frequent),winter
+657,ENG001,CUST005,BEAN005,2025-07-03,28,29.33,4,18.08,true,10,1,excelsa (rare),ethiopia (common),social_media (occasional),fall
+1295,ENG002,CUST007,BEAN005,2025-11-02,55,31.11,5,5.49,false,5,2,blend (common),hawaii (rare),email (common),fall
+562,ENG003,CUST001,BEAN006,2025-02-02,21,12.91,17,34.18,true,9,0,blend (common),brazil (frequent),mobile_app (common),winter
+1184,ENG004,CUST006,BEAN005,2025-08-02,32,51.85,0,16.45,false,7,2,blend (common),guatemala (common),in_store (rare),winter
+406,ENG006,CUST007,BEAN002,2025-10-27,38,36.36,0,22.73,true,5,0,arabica (frequent),colombia (frequent),in_store (rare),winter
+463,ENG008,CUST002,BEAN001,2025-12-02,10,11.06,4,22.69,false,7,0,robusta (common),ethiopia (common),email (common),summer
+1238,ENG001,CUST002,BEAN005,2025-03-18,1,24.39,0,27.45,false,8,0,liberica (rare),guatemala (common),social_media (occasional),winter
+740,ENG008,CUST008,BEAN003,2025-03-10,24,46.79,1,12.73,true,13,0,blend (common),hawaii (rare),social_media (occasional),spring
+1257,ENG004,CUST003,BEAN002,2025-12-02,56,39.71,3,7.37,true,18,4,arabica (frequent),jamaica (rare),website (frequent),summer
+148,ENG008,CUST002,BEAN004,2025-06-29,0,29.79,3,27.18,false,7,0,arabica (frequent),yemen (very rare),mobile_app (common),winter
+1015,ENG007,CUST003,BEAN002,2025-04-24,63,37.69,11,10.04,false,2,0,arabica (frequent),yemen (very rare),mobile_app (common),spring
+1298,ENG006,CUST001,BEAN002,2025-10-26,0,71.61,6,32.77,true,4,5,liberica (rare),guatemala (common),website (frequent),spring
+1282,ENG004,CUST001,BEAN003,2025-05-02,34,0,8,4.83,true,0,3,robusta (common),brazil (frequent),in_store (rare),fall
+499,ENG005,CUST006,BEAN001,2025-10-17,12,40.07,0,22.92,true,11,1,blend (common),guatemala (common),email (common),winter
+279,ENG007,CUST005,BEAN004,2025-01-20,26,35.75,0,22.38,true,8,1,blend (common),ethiopia (common),email (common),winter
+309,ENG006,CUST004,BEAN003,2025-12-14,14,20.07,1,0,true,3,2,liberica (rare),ethiopia (common),mobile_app (common),spring
+1154,ENG002,CUST005,BEAN006,2025-07-27,19,30.09,10,35.7,false,5,4,blend (common),colombia (frequent),email (common),spring
+667,ENG001,CUST006,BEAN004,2025-01-24,20,57.31,10,15.4,false,17,3,robusta (common),colombia (frequent),website (frequent),winter
+734,ENG001,CUST001,BEAN007,2025-11-20,13,18.11,8,9.33,true,9,1,blend (common),brazil (frequent),social_media (occasional),fall
+772,ENG007,CUST002,BEAN003,2025-12-14,30,4.53,0,21.1,false,4,0,excelsa (rare),jamaica (rare),email (common),winter
+456,ENG005,CUST001,BEAN004,2025-04-23,48,45.94,8,34.4,false,10,1,liberica (rare),guatemala (common),social_media (occasional),summer
+502,ENG002,CUST008,BEAN004,2025-06-04,34,16.63,0,3.63,false,20,4,robusta (common),guatemala (common),social_media (occasional),winter
+449,ENG003,CUST006,BEAN006,2025-12-19,0,27.22,0,6.64,false,8,0,blend (common),guatemala (common),email (common),spring
+1185,ENG007,CUST003,BEAN006,2025-07-19,13,21.56,5,24.09,true,6,0,liberica (rare),jamaica (rare),in_store (rare),winter
+662,ENG002,CUST001,BEAN002,2025-06-25,5,15.72,5,2.34,false,4,0,arabica (frequent),ethiopia (common),website (frequent),fall
+293,ENG007,CUST006,BEAN005,2025-12-14,21,34.56,3,18.35,true,5,0,excelsa (rare),brazil (frequent),email (common),winter
+1025,ENG001,CUST004,BEAN007,2025-02-16,41,18.24,6,22.17,true,0,0,arabica (frequent),colombia (frequent),social_media (occasional),summer
+101,ENG002,CUST001,BEAN002,2025-10-08,33,1.79,0,2.04,false,0,0,blend (common),jamaica (rare),social_media (occasional),fall
+829,ENG001,CUST005,BEAN003,2025-05-30,29,13.24,0,22.28,true,5,1,arabica (frequent),guatemala (common),social_media (occasional),winter
+263,ENG005,CUST001,BEAN005,2025-06-01,3,42,5,16.54,true,5,0,blend (common),hawaii (rare),email (common),winter
+74,ENG001,CUST006,BEAN002,2025-10-09,4,15.73,6,24.45,false,13,3,arabica (frequent),hawaii (rare),website (frequent),spring
+176,ENG002,CUST007,BEAN004,2025-07-31,13,42.42,5,23.74,true,4,0,arabica (frequent),ethiopia (common),website (frequent),fall
+299,ENG008,CUST003,BEAN008,2026-01-03,15,21.57,3,41.05,false,6,3,blend (common),guatemala (common),in_store (rare),winter
+681,ENG001,CUST007,BEAN005,2025-10-21,32,7.11,7,5.1,false,6,2,robusta (common),guatemala (common),website (frequent),summer
+53,ENG002,CUST001,BEAN001,2025-12-12,20,24.33,0,15.94,false,18,0,robusta (common),yemen (very rare),email (common),winter
+809,ENG004,CUST001,BEAN006,2025-03-02,0,35.85,1,15.86,true,14,2,arabica (frequent),ethiopia (common),email (common),winter
+87,ENG007,CUST008,BEAN001,2025-08-19,25,26.86,4,9.88,false,7,4,blend (common),yemen (very rare),social_media (occasional),winter
+450,ENG001,CUST005,BEAN007,2025-03-18,0,20.17,0,28.72,true,12,0,blend (common),colombia (frequent),website (frequent),winter
+1011,ENG008,CUST007,BEAN008,2025-10-08,0,47.95,20,0,true,9,2,blend (common),jamaica (rare),mobile_app (common),spring
+417,ENG007,CUST007,BEAN005,2025-12-10,20,65.46,6,14.19,true,5,3,robusta (common),guatemala (common),in_store (rare),winter
+1130,ENG003,CUST006,BEAN004,2025-12-03,31,16.41,3,23.82,true,5,5,excelsa (rare),yemen (very rare),email (common),winter
+6,ENG007,CUST003,BEAN005,2025-06-29,71,54.17,7,19.05,false,0,0,arabica (frequent),brazil (frequent),social_media (occasional),summer
+695,ENG008,CUST006,BEAN008,2025-10-08,25,43.43,8,26.07,true,2,2,robusta (common),jamaica (rare),social_media (occasional),fall
+280,ENG004,CUST005,BEAN003,2025-04-08,14,32.36,5,0,true,9,0,blend (common),hawaii (rare),in_store (rare),spring
+283,ENG008,CUST007,BEAN001,2025-06-14,13,37.29,0,12.36,true,7,0,liberica (rare),guatemala (common),email (common),spring
+339,ENG006,CUST005,BEAN004,2025-06-23,10,7.87,8,12.48,true,5,2,robusta (common),brazil (frequent),mobile_app (common),fall
+1178,ENG005,CUST007,BEAN008,2025-04-29,15,10.32,9,6.07,true,10,5,liberica (rare),ethiopia (common),social_media (occasional),winter
+1288,ENG003,CUST007,BEAN008,2025-06-18,31,42.24,11,15.91,false,0,0,liberica (rare),jamaica (rare),website (frequent),winter
+625,ENG006,CUST005,BEAN006,2025-10-11,26,35.97,1,0,false,10,5,excelsa (rare),guatemala (common),mobile_app (common),fall
+307,ENG001,CUST006,BEAN007,2025-06-23,5,32.13,0,9.24,false,14,0,blend (common),ethiopia (common),mobile_app (common),winter
+369,ENG004,CUST005,BEAN008,2025-05-09,10,43.45,8,2.31,false,10,0,liberica (rare),yemen (very rare),in_store (rare),winter
+22,ENG003,CUST006,BEAN003,2025-08-01,25,30.88,5,0,true,14,1,liberica (rare),brazil (frequent),email (common),fall
+1216,ENG003,CUST006,BEAN005,2025-07-10,32,20.11,4,20.11,false,0,2,robusta (common),brazil (frequent),website (frequent),spring
+729,ENG005,CUST007,BEAN004,2025-04-08,12,0,10,1.78,true,13,1,blend (common),hawaii (rare),website (frequent),spring
+1160,ENG002,CUST003,BEAN004,2025-10-04,12,8.62,1,2.69,true,7,2,excelsa (rare),colombia (frequent),website (frequent),fall
+917,ENG005,CUST008,BEAN004,2025-09-26,18,36.16,5,22.74,false,8,1,arabica (frequent),guatemala (common),mobile_app (common),spring
+582,ENG005,CUST001,BEAN004,2025-07-01,8,90.44,4,20.85,false,0,3,robusta (common),hawaii (rare),email (common),winter
+330,ENG005,CUST002,BEAN004,2026-01-05,0,50.56,0,30.66,true,6,1,blend (common),colombia (frequent),in_store (rare),fall
+790,ENG003,CUST005,BEAN002,2025-10-30,42,14.19,0,10.87,false,7,0,robusta (common),ethiopia (common),mobile_app (common),winter
+1144,ENG001,CUST008,BEAN004,2025-02-01,63,21.91,4,26.13,false,8,0,excelsa (rare),hawaii (rare),website (frequent),summer
+493,ENG007,CUST007,BEAN001,2025-05-16,14,14.66,0,23.28,false,6,0,blend (common),colombia (frequent),mobile_app (common),summer
+107,ENG003,CUST007,BEAN002,2025-07-08,57,29.68,5,15.27,false,9,1,blend (common),yemen (very rare),email (common),spring
+614,ENG004,CUST008,BEAN004,2025-04-16,13,0,6,28.47,false,12,2,arabica (frequent),guatemala (common),in_store (rare),fall
+810,ENG003,CUST004,BEAN003,2025-07-24,11,16.83,7,1.79,true,11,3,liberica (rare),hawaii (rare),email (common),spring
+882,ENG007,CUST005,BEAN001,2025-03-14,33,3.24,6,7.32,true,10,2,blend (common),brazil (frequent),social_media (occasional),summer
+1061,ENG008,CUST002,BEAN004,2025-06-15,15,30.94,9,18.01,false,5,0,arabica (frequent),yemen (very rare),email (common),fall
+990,ENG002,CUST008,BEAN007,2025-06-30,55,25.37,1,28.52,true,15,7,robusta (common),ethiopia (common),website (frequent),winter
+1123,ENG007,CUST007,BEAN001,2025-04-13,47,18.37,17,0,false,9,7,arabica (frequent),jamaica (rare),in_store (rare),summer
+475,ENG008,CUST003,BEAN004,2025-05-10,17,0,1,22.8,false,13,4,blend (common),yemen (very rare),email (common),spring
+919,ENG001,CUST006,BEAN005,2025-07-01,5,47.98,0,38.37,false,5,1,arabica (frequent),jamaica (rare),website (frequent),fall
+1063,ENG002,CUST006,BEAN004,2025-09-04,38,35.75,4,14.61,false,7,2,blend (common),yemen (very rare),email (common),fall
+457,ENG008,CUST006,BEAN004,2026-01-15,17,39.96,1,10.89,false,10,1,liberica (rare),ethiopia (common),social_media (occasional),winter
+945,ENG002,CUST001,BEAN001,2026-01-13,11,8.24,0,31.48,true,10,2,blend (common),jamaica (rare),in_store (rare),fall
+589,ENG002,CUST008,BEAN005,2025-04-19,21,10.17,13,6.03,true,9,3,blend (common),brazil (frequent),social_media (occasional),spring
+1090,ENG001,CUST006,BEAN001,2025-07-08,0,0,7,7.32,true,0,1,arabica (frequent),brazil (frequent),social_media (occasional),winter
+363,ENG005,CUST008,BEAN002,2025-05-06,2,30.79,8,0.51,true,13,1,blend (common),guatemala (common),email (common),spring
+298,ENG007,CUST002,BEAN006,2025-06-25,27,34.86,0,0,true,11,0,excelsa (rare),yemen (very rare),social_media (occasional),summer
+36,ENG004,CUST008,BEAN007,2025-01-15,0,12.55,0,6.67,true,7,1,blend (common),yemen (very rare),in_store (rare),winter
+252,ENG007,CUST007,BEAN001,2025-08-30,19,8.82,9,16.69,true,5,2,arabica (frequent),brazil (frequent),email (common),summer
+674,ENG006,CUST006,BEAN002,2025-07-24,2,32.3,5,0,true,5,0,arabica (frequent),guatemala (common),in_store (rare),winter
+1007,ENG006,CUST002,BEAN005,2025-04-20,17,42.41,6,6.2,false,7,2,arabica (frequent),yemen (very rare),email (common),summer
+967,ENG006,CUST004,BEAN006,2025-06-23,0,60.86,3,9.16,false,8,0,liberica (rare),colombia (frequent),social_media (occasional),fall
+1253,ENG004,CUST005,BEAN003,2025-08-01,33,47.45,4,16.07,true,19,2,robusta (common),brazil (frequent),in_store (rare),winter
+1005,ENG008,CUST008,BEAN007,2025-02-15,26,55.17,4,15.46,false,14,3,robusta (common),yemen (very rare),website (frequent),summer
+669,ENG002,CUST007,BEAN006,2025-06-28,33,9.88,0,27.1,false,1,1,excelsa (rare),colombia (frequent),email (common),winter
+202,ENG005,CUST004,BEAN005,2025-11-23,18,39.34,0,2.78,true,8,3,liberica (rare),yemen (very rare),in_store (rare),spring
+372,ENG006,CUST005,BEAN003,2025-06-12,3,31.72,12,12.92,true,10,2,liberica (rare),ethiopia (common),mobile_app (common),summer
+522,ENG007,CUST001,BEAN006,2025-05-06,56,22.49,0,25.6,false,7,0,excelsa (rare),colombia (frequent),in_store (rare),summer
+947,ENG002,CUST002,BEAN007,2025-01-28,34,19.06,0,9.25,false,12,1,robusta (common),guatemala (common),mobile_app (common),fall
+1254,ENG002,CUST001,BEAN001,2025-09-24,49,46.9,3,18.65,true,9,0,liberica (rare),brazil (frequent),website (frequent),summer
+122,ENG004,CUST003,BEAN002,2025-06-29,4,0,4,5.03,false,10,4,arabica (frequent),hawaii (rare),in_store (rare),fall
+529,ENG005,CUST006,BEAN002,2025-04-28,30,47.23,10,21.06,true,9,5,blend (common),colombia (frequent),in_store (rare),winter
+885,ENG006,CUST001,BEAN004,2025-03-22,0,15.06,11,10.97,true,10,2,blend (common),guatemala (common),website (frequent),fall
+1141,ENG006,CUST001,BEAN006,2025-10-24,25,64.66,1,26.17,true,6,5,arabica (frequent),hawaii (rare),website (frequent),spring
+1223,ENG004,CUST005,BEAN008,2025-12-19,10,14.02,3,24.45,true,3,4,liberica (rare),yemen (very rare),email (common),winter
+933,ENG007,CUST007,BEAN006,2025-05-30,7,25.62,2,18.43,false,8,3,arabica (frequent),colombia (frequent),mobile_app (common),winter
+1068,ENG007,CUST004,BEAN007,2025-01-28,11,23.77,6,20.48,true,7,2,liberica (rare),ethiopia (common),in_store (rare),fall
+345,ENG006,CUST004,BEAN008,2025-07-01,41,29.48,9,13.52,false,6,3,liberica (rare),colombia (frequent),social_media (occasional),winter
+1168,ENG005,CUST008,BEAN006,2025-11-16,0,38.97,19,9.58,true,6,2,excelsa (rare),jamaica (rare),email (common),winter
+251,ENG002,CUST002,BEAN007,2025-10-02,15,59.5,2,25.59,false,7,0,excelsa (rare),ethiopia (common),mobile_app (common),fall
+741,ENG002,CUST001,BEAN003,2025-05-29,15,48.58,5,29.01,true,7,1,arabica (frequent),ethiopia (common),social_media (occasional),summer
+704,ENG004,CUST006,BEAN008,2025-02-21,28,0,3,17.82,true,8,6,liberica (rare),hawaii (rare),email (common),spring
+288,ENG008,CUST005,BEAN005,2025-05-16,5,26.79,8,26.07,true,9,4,blend (common),colombia (frequent),email (common),summer
+1228,ENG005,CUST006,BEAN003,2025-09-18,38,34.38,4,0,false,7,1,liberica (rare),hawaii (rare),social_media (occasional),summer
+23,ENG008,CUST004,BEAN006,2025-08-18,34,17.53,3,8.2,false,8,4,robusta (common),hawaii (rare),email (common),fall
+849,ENG003,CUST006,BEAN004,2025-04-03,22,18.78,4,7.7,false,10,1,liberica (rare),guatemala (common),website (frequent),winter
+744,ENG005,CUST008,BEAN005,2025-07-15,17,0,0,25.84,false,8,0,robusta (common),jamaica (rare),email (common),fall
+920,ENG008,CUST004,BEAN007,2025-10-01,23,21.88,11,32.59,true,3,2,robusta (common),jamaica (rare),mobile_app (common),spring
+513,ENG007,CUST007,BEAN002,2025-11-22,48,21,15,31.01,false,9,2,liberica (rare),ethiopia (common),mobile_app (common),fall
+1102,ENG004,CUST005,BEAN005,2025-12-01,8,21.16,6,19.09,true,7,1,arabica (frequent),hawaii (rare),mobile_app (common),winter
+556,ENG006,CUST005,BEAN004,2025-05-03,28,27.63,0,9.59,true,4,1,blend (common),ethiopia (common),social_media (occasional),summer
+67,ENG008,CUST002,BEAN003,2025-11-21,10,52.49,4,7.32,true,7,0,robusta (common),jamaica (rare),in_store (rare),winter
+1245,ENG005,CUST008,BEAN007,2025-10-25,8,16.24,2,38.82,true,4,0,liberica (rare),guatemala (common),website (frequent),winter
+1125,ENG008,CUST006,BEAN005,2025-08-28,0,43.08,3,19.88,true,13,0,liberica (rare),hawaii (rare),email (common),winter
+542,ENG005,CUST008,BEAN004,2025-03-30,6,17.44,5,4.06,false,1,3,excelsa (rare),yemen (very rare),in_store (rare),spring
+779,ENG002,CUST001,BEAN003,2025-08-24,24,41.02,5,0,false,12,4,blend (common),guatemala (common),email (common),spring
+143,ENG004,CUST008,BEAN008,2025-12-12,5,28.06,3,18.43,true,8,0,robusta (common),jamaica (rare),mobile_app (common),summer
+679,ENG004,CUST008,BEAN007,2025-07-29,12,64.3,5,17.95,true,9,0,liberica (rare),ethiopia (common),social_media (occasional),winter
+128,ENG005,CUST002,BEAN008,2025-04-06,0,43.61,3,27.49,false,6,3,liberica (rare),ethiopia (common),mobile_app (common),winter
+180,ENG004,CUST002,BEAN001,2025-02-11,0,23.85,8,15.61,false,12,4,robusta (common),yemen (very rare),email (common),summer
+51,ENG005,CUST002,BEAN005,2025-05-08,17,24.59,0,12.74,false,1,4,excelsa (rare),ethiopia (common),website (frequent),spring
+696,ENG006,CUST006,BEAN002,2025-12-18,5,74.68,0,9.85,false,0,3,excelsa (rare),jamaica (rare),mobile_app (common),spring
+978,ENG005,CUST002,BEAN006,2025-05-22,3,0,2,27.04,true,10,4,liberica (rare),ethiopia (common),in_store (rare),summer
+343,ENG004,CUST008,BEAN008,2025-08-26,26,37.77,7,3.51,true,16,2,blend (common),jamaica (rare),mobile_app (common),fall
+163,ENG004,CUST006,BEAN007,2025-10-19,9,2.15,4,20.04,true,3,5,blend (common),guatemala (common),website (frequent),summer
+452,ENG001,CUST005,BEAN008,2025-03-21,62,50.75,4,16.45,false,8,3,robusta (common),colombia (frequent),website (frequent),summer
+546,ENG001,CUST004,BEAN006,2025-04-03,23,11.39,7,20.29,false,16,3,arabica (frequent),jamaica (rare),social_media (occasional),spring
+261,ENG007,CUST006,BEAN002,2025-08-14,10,71.51,6,0,false,6,4,blend (common),ethiopia (common),website (frequent),summer
+1040,ENG001,CUST003,BEAN008,2026-01-07,18,0,14,14.66,true,1,3,arabica (frequent),jamaica (rare),in_store (rare),spring
+76,ENG004,CUST004,BEAN002,2025-04-06,0,17.26,8,24.31,true,9,2,arabica (frequent),hawaii (rare),email (common),fall
+1234,ENG002,CUST007,BEAN003,2026-01-08,19,29.45,0,2.08,false,9,2,liberica (rare),brazil (frequent),email (common),fall
+1138,ENG003,CUST001,BEAN006,2025-03-26,28,18.17,4,8.37,true,13,0,arabica (frequent),jamaica (rare),email (common),winter
+716,ENG002,CUST008,BEAN006,2025-06-06,37,72.28,0,13.53,false,8,4,liberica (rare),brazil (frequent),email (common),winter
+516,ENG003,CUST007,BEAN002,2025-04-29,5,33.05,9,10.84,true,2,6,arabica (frequent),guatemala (common),in_store (rare),winter
+1209,ENG006,CUST001,BEAN006,2026-01-14,15,10.04,2,28.68,false,0,0,robusta (common),brazil (frequent),mobile_app (common),winter
+899,ENG003,CUST003,BEAN001,2025-10-20,25,10.22,7,28.52,false,2,1,excelsa (rare),colombia (frequent),mobile_app (common),winter
+1053,ENG008,CUST005,BEAN003,2025-01-20,11,58.01,13,13.78,true,9,3,blend (common),colombia (frequent),website (frequent),fall
+1268,ENG006,CUST002,BEAN004,2025-11-07,76,40.35,2,6.71,true,2,1,excelsa (rare),colombia (frequent),email (common),fall
+549,ENG007,CUST008,BEAN004,2025-12-26,18,21.68,7,30.5,true,9,2,blend (common),jamaica (rare),social_media (occasional),winter
+1196,ENG004,CUST003,BEAN004,2025-08-24,46,38.56,7,14.83,false,4,2,robusta (common),ethiopia (common),email (common),winter
+1220,ENG006,CUST003,BEAN002,2025-05-02,32,34.04,3,21.87,true,11,0,robusta (common),jamaica (rare),social_media (occasional),winter
+1213,ENG005,CUST004,BEAN005,2025-12-30,0,50.42,5,0.94,true,7,0,blend (common),jamaica (rare),website (frequent),fall
+472,ENG003,CUST004,BEAN008,2025-07-27,17,12.26,0,18.44,true,15,8,blend (common),yemen (very rare),website (frequent),winter
+526,ENG008,CUST005,BEAN003,2025-03-16,20,44.34,8,0,true,7,1,arabica (frequent),hawaii (rare),social_media (occasional),spring
+1037,ENG005,CUST005,BEAN004,2025-09-01,10,54.16,1,33.99,true,9,1,excelsa (rare),guatemala (common),website (frequent),summer
+114,ENG008,CUST005,BEAN006,2025-03-16,27,0,8,0,false,6,0,excelsa (rare),jamaica (rare),website (frequent),fall
+258,ENG002,CUST002,BEAN003,2026-01-08,30,6.81,7,11.72,false,7,5,arabica (frequent),guatemala (common),in_store (rare),summer
+400,ENG003,CUST001,BEAN008,2025-02-21,30,7.91,0,13.81,true,7,3,liberica (rare),yemen (very rare),in_store (rare),winter
+598,ENG001,CUST001,BEAN003,2025-03-12,13,36.96,6,0,false,15,2,arabica (frequent),colombia (frequent),social_media (occasional),spring
+385,ENG003,CUST002,BEAN005,2025-03-29,1,22.26,9,32.17,false,7,3,blend (common),brazil (frequent),mobile_app (common),winter
+586,ENG004,CUST007,BEAN008,2025-08-01,8,0,2,12.33,false,7,0,arabica (frequent),brazil (frequent),social_media (occasional),spring
+818,ENG002,CUST005,BEAN006,2025-10-17,17,57.64,17,25.72,true,4,2,blend (common),hawaii (rare),social_media (occasional),spring
+96,ENG005,CUST005,BEAN006,2025-02-11,21,54.35,6,13.11,true,15,1,liberica (rare),brazil (frequent),email (common),spring
+43,ENG004,CUST001,BEAN001,2025-07-03,11,30.1,8,37.74,false,5,1,excelsa (rare),yemen (very rare),website (frequent),fall
+984,ENG003,CUST003,BEAN001,2025-01-25,69,45.1,0,8.34,true,11,4,blend (common),hawaii (rare),website (frequent),winter
+277,ENG007,CUST007,BEAN003,2025-05-11,25,17.75,1,5.6,false,4,4,blend (common),ethiopia (common),social_media (occasional),spring
+353,ENG005,CUST005,BEAN007,2025-10-27,0,52.07,12,5.53,true,6,2,liberica (rare),yemen (very rare),email (common),spring
+1101,ENG004,CUST002,BEAN005,2025-10-22,9,8.74,4,14.07,false,8,3,liberica (rare),ethiopia (common),email (common),summer
+78,ENG004,CUST002,BEAN008,2025-05-26,24,39.4,6,13.5,true,7,3,robusta (common),guatemala (common),social_media (occasional),winter
+296,ENG001,CUST006,BEAN008,2025-07-16,14,10.85,4,21.33,false,10,2,excelsa (rare),jamaica (rare),mobile_app (common),spring
+15,ENG002,CUST008,BEAN006,2025-02-21,16,0,8,12.25,true,9,1,arabica (frequent),guatemala (common),website (frequent),fall
+1020,ENG001,CUST002,BEAN006,2025-06-15,9,16.24,12,36.72,true,8,1,excelsa (rare),brazil (frequent),in_store (rare),winter
+540,ENG002,CUST008,BEAN001,2025-06-22,28,0,9,35,true,16,1,excelsa (rare),brazil (frequent),website (frequent),winter
+930,ENG001,CUST003,BEAN007,2025-07-01,0,2.08,1,24.86,false,11,3,excelsa (rare),guatemala (common),in_store (rare),summer
+190,ENG006,CUST001,BEAN008,2025-05-24,0,0,0,36.21,true,13,1,arabica (frequent),yemen (very rare),email (common),summer
+77,ENG006,CUST006,BEAN005,2025-04-11,17,52,0,0,false,10,4,liberica (rare),brazil (frequent),social_media (occasional),fall
+805,ENG002,CUST006,BEAN004,2025-11-06,16,26.79,0,9.23,true,8,2,blend (common),ethiopia (common),in_store (rare),fall
+995,ENG007,CUST008,BEAN006,2025-04-25,0,55.42,0,25.73,false,14,3,arabica (frequent),colombia (frequent),in_store (rare),winter
+1075,ENG001,CUST006,BEAN001,2026-01-01,5,0,8,20.87,true,15,2,excelsa (rare),jamaica (rare),website (frequent),fall
+1041,ENG006,CUST007,BEAN005,2025-02-28,5,0,7,18.74,false,3,4,robusta (common),jamaica (rare),in_store (rare),summer
+587,ENG002,CUST005,BEAN001,2025-07-07,85,38.07,5,25.16,true,1,4,excelsa (rare),brazil (frequent),in_store (rare),spring
+267,ENG005,CUST006,BEAN001,2025-04-13,4,15.5,0,3.82,true,0,0,liberica (rare),brazil (frequent),mobile_app (common),winter
+743,ENG006,CUST003,BEAN007,2025-12-29,18,56.12,14,6.96,true,18,5,liberica (rare),brazil (frequent),website (frequent),summer
+1243,ENG002,CUST007,BEAN008,2025-01-17,14,30.5,5,21.56,false,8,2,liberica (rare),brazil (frequent),website (frequent),winter
+644,ENG003,CUST005,BEAN003,2025-08-23,35,44.38,0,20.49,false,9,0,blend (common),yemen (very rare),mobile_app (common),spring
+1293,ENG008,CUST002,BEAN002,2025-01-19,21,37.14,4,17.53,true,9,0,robusta (common),guatemala (common),website (frequent),spring
+150,ENG008,CUST006,BEAN001,2025-07-23,9,45.76,1,10.43,false,8,3,excelsa (rare),guatemala (common),mobile_app (common),winter
+739,ENG002,CUST002,BEAN001,2025-06-17,21,14.7,15,20.33,false,6,0,liberica (rare),jamaica (rare),social_media (occasional),summer
+68,ENG003,CUST006,BEAN006,2025-09-27,38,14.81,4,3.02,false,8,1,arabica (frequent),jamaica (rare),website (frequent),summer
+1204,ENG001,CUST005,BEAN008,2025-10-31,40,46.43,7,23.38,true,5,4,liberica (rare),ethiopia (common),website (frequent),fall
+938,ENG004,CUST008,BEAN003,2025-09-21,28,56.53,8,30.88,true,8,1,excelsa (rare),jamaica (rare),in_store (rare),fall
+941,ENG001,CUST006,BEAN006,2025-08-15,19,36.28,0,9.7,true,15,4,arabica (frequent),guatemala (common),website (frequent),winter
+845,ENG002,CUST002,BEAN002,2025-04-04,38,21.85,9,18.12,false,0,4,robusta (common),colombia (frequent),mobile_app (common),fall
+118,ENG003,CUST002,BEAN007,2025-08-28,16,4.38,4,3.22,false,6,2,excelsa (rare),guatemala (common),social_media (occasional),fall
+1143,ENG005,CUST008,BEAN001,2025-07-16,2,56.75,2,0,true,9,0,robusta (common),jamaica (rare),website (frequent),spring
+317,ENG008,CUST006,BEAN004,2025-06-25,0,43.25,8,9.64,true,8,4,blend (common),ethiopia (common),email (common),summer
+561,ENG007,CUST007,BEAN005,2025-04-29,56,29.46,2,5.04,false,13,7,arabica (frequent),jamaica (rare),in_store (rare),fall
+157,ENG008,CUST003,BEAN004,2025-11-30,22,0,0,32.17,true,8,3,excelsa (rare),brazil (frequent),in_store (rare),fall
+507,ENG005,CUST003,BEAN005,2025-09-11,36,73.93,0,1.91,false,4,1,liberica (rare),yemen (very rare),website (frequent),summer
+395,ENG006,CUST003,BEAN003,2025-02-25,26,0.44,6,23.42,true,8,0,robusta (common),colombia (frequent),in_store (rare),spring
+1251,ENG004,CUST008,BEAN005,2025-11-04,23,55.96,12,0.39,true,7,0,robusta (common),brazil (frequent),email (common),fall
+689,ENG006,CUST004,BEAN001,2025-03-02,9,21.23,1,12.8,false,6,3,liberica (rare),jamaica (rare),website (frequent),summer
+42,ENG004,CUST006,BEAN001,2025-08-06,9,37.1,0,35.97,false,5,1,robusta (common),brazil (frequent),website (frequent),spring
+1078,ENG003,CUST004,BEAN002,2025-12-17,24,0,19,33.55,true,9,6,liberica (rare),ethiopia (common),in_store (rare),fall
+497,ENG004,CUST006,BEAN004,2025-06-22,43,0,8,10.04,true,8,5,robusta (common),brazil (frequent),website (frequent),winter
+1098,ENG007,CUST007,BEAN001,2025-08-03,30,68.85,23,35.01,false,0,1,robusta (common),guatemala (common),social_media (occasional),fall
+607,ENG007,CUST005,BEAN003,2025-09-05,12,0,6,7.89,true,9,2,arabica (frequent),hawaii (rare),social_media (occasional),fall
+1112,ENG008,CUST008,BEAN008,2025-04-25,0,16.51,6,1.94,true,3,4,blend (common),yemen (very rare),in_store (rare),winter
+1278,ENG001,CUST006,BEAN007,2025-07-20,0,16.05,2,12.64,true,12,3,excelsa (rare),yemen (very rare),in_store (rare),spring
+668,ENG008,CUST005,BEAN002,2025-03-10,41,29.08,3,21.42,false,7,6,robusta (common),brazil (frequent),email (common),fall
+17,ENG004,CUST006,BEAN007,2025-06-22,0,26.57,8,24.1,false,7,7,arabica (frequent),brazil (frequent),mobile_app (common),spring
+350,ENG001,CUST003,BEAN008,2025-10-15,11,7.83,0,13.8,true,5,2,arabica (frequent),yemen (very rare),website (frequent),winter
+199,ENG005,CUST007,BEAN004,2025-06-02,68,43.05,6,7.85,false,1,3,blend (common),colombia (frequent),in_store (rare),summer
+344,ENG006,CUST005,BEAN002,2025-04-25,30,0,0,26.33,false,5,1,arabica (frequent),hawaii (rare),social_media (occasional),spring
+392,ENG001,CUST004,BEAN001,2025-02-20,15,7.55,3,7.02,false,12,1,blend (common),hawaii (rare),social_media (occasional),spring
+1169,ENG008,CUST007,BEAN007,2025-02-06,25,70.69,1,19.65,true,9,0,arabica (frequent),brazil (frequent),website (frequent),fall
+242,ENG003,CUST004,BEAN004,2025-06-28,0,0,5,21.71,false,5,1,excelsa (rare),hawaii (rare),in_store (rare),summer
+1134,ENG003,CUST007,BEAN006,2025-06-25,4,9.46,14,11.75,false,9,2,excelsa (rare),ethiopia (common),email (common),winter
+825,ENG001,CUST002,BEAN003,2025-11-17,0,76.72,7,4.59,true,6,0,robusta (common),hawaii (rare),in_store (rare),spring
+71,ENG002,CUST008,BEAN002,2025-06-06,15,0,0,20.05,false,2,0,arabica (frequent),colombia (frequent),email (common),winter
+1019,ENG003,CUST005,BEAN006,2025-03-01,16,22.63,9,27,false,8,2,excelsa (rare),yemen (very rare),social_media (occasional),winter
+346,ENG005,CUST005,BEAN001,2025-02-14,7,5.21,11,5.46,false,8,1,liberica (rare),colombia (frequent),in_store (rare),spring
+1165,ENG001,CUST001,BEAN006,2025-11-21,19,33.63,6,16.95,false,7,3,blend (common),brazil (frequent),website (frequent),summer
+90,ENG006,CUST003,BEAN007,2025-11-12,6,93.64,7,19.76,true,8,3,robusta (common),hawaii (rare),email (common),summer
+650,ENG003,CUST007,BEAN005,2025-09-23,17,32.79,3,24.66,false,19,2,blend (common),ethiopia (common),email (common),winter
+1261,ENG007,CUST007,BEAN003,2025-08-26,5,17.19,5,15.58,false,8,0,liberica (rare),ethiopia (common),mobile_app (common),fall
+910,ENG001,CUST004,BEAN007,2025-12-03,31,29.02,3,22.25,false,7,0,blend (common),guatemala (common),social_media (occasional),spring
+336,ENG004,CUST004,BEAN001,2025-04-08,5,44.21,0,16.4,true,4,7,liberica (rare),hawaii (rare),website (frequent),fall
+602,ENG003,CUST004,BEAN007,2026-01-09,0,19.26,9,0,false,13,0,arabica (frequent),ethiopia (common),in_store (rare),spring
+569,ENG004,CUST008,BEAN008,2025-07-26,26,19.58,10,37.52,true,11,3,excelsa (rare),yemen (very rare),email (common),spring
+871,ENG004,CUST003,BEAN006,2025-05-12,10,49.49,5,17.07,false,0,0,blend (common),brazil (frequent),mobile_app (common),fall
+774,ENG007,CUST005,BEAN007,2025-09-21,56,23.55,7,24.62,true,7,1,robusta (common),brazil (frequent),mobile_app (common),spring
+508,ENG008,CUST002,BEAN004,2025-03-05,1,35.32,5,9.77,true,14,1,arabica (frequent),jamaica (rare),in_store (rare),spring
+839,ENG006,CUST003,BEAN002,2025-10-22,25,13.94,11,11.88,false,13,4,liberica (rare),jamaica (rare),email (common),winter
+698,ENG004,CUST008,BEAN003,2025-05-04,24,28.08,1,12.99,true,6,4,liberica (rare),yemen (very rare),in_store (rare),fall
+770,ENG001,CUST008,BEAN001,2025-02-26,0,22.73,4,4.76,true,11,2,arabica (frequent),hawaii (rare),email (common),winter
+1070,ENG002,CUST004,BEAN008,2025-02-17,7,68.07,2,0,true,7,2,excelsa (rare),jamaica (rare),in_store (rare),summer
+583,ENG002,CUST007,BEAN004,2026-01-03,0,51.65,0,6.12,true,8,1,robusta (common),hawaii (rare),mobile_app (common),spring
+876,ENG004,CUST008,BEAN002,2025-03-12,24,44.57,5,15.49,true,9,2,liberica (rare),yemen (very rare),in_store (rare),winter
+1056,ENG005,CUST005,BEAN004,2025-12-10,22,18.02,6,24.79,false,5,0,excelsa (rare),yemen (very rare),in_store (rare),spring
+713,ENG001,CUST004,BEAN004,2025-06-19,14,38.85,5,0,true,6,2,liberica (rare),guatemala (common),website (frequent),fall
+850,ENG001,CUST001,BEAN007,2025-11-01,4,37.38,0,1.94,true,0,4,blend (common),guatemala (common),email (common),winter
+901,ENG001,CUST002,BEAN003,2025-05-02,26,33.71,9,8.69,true,3,1,liberica (rare),brazil (frequent),website (frequent),fall
+308,ENG004,CUST005,BEAN008,2025-03-17,67,10.9,4,8.2,true,9,1,liberica (rare),guatemala (common),social_media (occasional),spring
+1103,ENG003,CUST003,BEAN007,2025-09-24,21,24.95,8,24.96,true,6,0,liberica (rare),guatemala (common),in_store (rare),fall
+1249,ENG001,CUST004,BEAN007,2025-11-13,10,12.82,4,20.85,false,7,2,robusta (common),hawaii (rare),in_store (rare),summer
+1024,ENG001,CUST002,BEAN003,2025-12-24,49,21.38,0,0,true,9,7,blend (common),guatemala (common),in_store (rare),winter
+108,ENG001,CUST008,BEAN004,2025-06-19,25,27.28,5,19.12,true,18,0,excelsa (rare),guatemala (common),in_store (rare),summer
+327,ENG003,CUST006,BEAN005,2025-04-22,25,34.5,8,14.36,false,0,0,robusta (common),colombia (frequent),mobile_app (common),winter
+1108,ENG002,CUST004,BEAN008,2025-05-10,0,45.12,8,8.52,true,8,6,robusta (common),brazil (frequent),email (common),summer
+69,ENG008,CUST004,BEAN006,2025-02-12,24,18.5,6,14.33,true,3,13,arabica (frequent),brazil (frequent),social_media (occasional),summer
+795,ENG002,CUST005,BEAN002,2025-04-20,18,24.37,2,15.85,false,7,2,excelsa (rare),brazil (frequent),website (frequent),fall
+574,ENG005,CUST008,BEAN008,2025-11-07,7,50.57,6,4.59,false,8,2,blend (common),brazil (frequent),in_store (rare),summer
+1208,ENG004,CUST002,BEAN006,2025-09-26,13,19.37,0,0,true,9,0,robusta (common),yemen (very rare),website (frequent),spring
+687,ENG006,CUST003,BEAN006,2025-10-29,31,49.84,2,24.63,false,10,2,excelsa (rare),guatemala (common),in_store (rare),winter
+1219,ENG007,CUST007,BEAN005,2025-07-11,28,0,0,40.12,true,7,2,excelsa (rare),hawaii (rare),in_store (rare),fall
+488,ENG007,CUST003,BEAN006,2025-04-24,32,53.67,13,8.44,false,9,0,robusta (common),guatemala (common),website (frequent),summer
+418,ENG003,CUST008,BEAN004,2025-07-13,0,16.32,10,4.15,true,5,0,robusta (common),ethiopia (common),in_store (rare),winter
+665,ENG008,CUST004,BEAN008,2025-10-13,33,0,0,0,false,7,4,liberica (rare),yemen (very rare),social_media (occasional),summer
+489,ENG008,CUST001,BEAN008,2025-03-28,13,2.43,3,11.9,false,7,0,robusta (common),brazil (frequent),website (frequent),winter
+403,ENG001,CUST004,BEAN006,2025-06-15,3,61.23,12,4.53,false,7,0,liberica (rare),guatemala (common),website (frequent),fall
+1033,ENG006,CUST008,BEAN002,2025-10-01,36,8.86,12,19.9,true,8,4,arabica (frequent),yemen (very rare),website (frequent),winter
+24,ENG004,CUST001,BEAN002,2025-08-25,0,28.51,3,12.12,true,9,5,blend (common),jamaica (rare),in_store (rare),summer
+29,ENG007,CUST003,BEAN006,2025-09-07,9,20.16,6,15.73,true,14,4,arabica (frequent),colombia (frequent),in_store (rare),fall
+100,ENG004,CUST008,BEAN005,2025-06-01,27,43.84,0,32.98,false,8,2,liberica (rare),yemen (very rare),mobile_app (common),winter
+564,ENG004,CUST008,BEAN002,2025-06-24,48,18.6,11,22.57,false,4,0,arabica (frequent),ethiopia (common),social_media (occasional),fall
+1111,ENG004,CUST005,BEAN002,2025-04-12,0,30.03,6,9.91,true,6,0,excelsa (rare),ethiopia (common),website (frequent),winter
+10,ENG001,CUST005,BEAN006,2025-09-12,11,15.59,19,7.93,false,13,1,liberica (rare),jamaica (rare),mobile_app (common),summer
+337,ENG005,CUST001,BEAN002,2025-02-07,22,27.94,2,46.34,false,7,6,blend (common),ethiopia (common),social_media (occasional),summer
+1145,ENG003,CUST002,BEAN005,2025-10-01,12,0,16,19.48,false,0,2,arabica (frequent),colombia (frequent),mobile_app (common),fall
+347,ENG001,CUST004,BEAN008,2025-06-09,43,77.91,0,27.02,true,0,3,liberica (rare),colombia (frequent),mobile_app (common),spring
+535,ENG005,CUST001,BEAN002,2025-11-12,12,12.96,5,23.73,false,9,10,robusta (common),jamaica (rare),website (frequent),fall
+732,ENG005,CUST008,BEAN008,2025-07-09,18,14.49,4,12.71,false,18,6,liberica (rare),ethiopia (common),in_store (rare),summer
+1152,ENG004,CUST001,BEAN008,2025-12-03,0,5.96,0,31.03,true,1,0,liberica (rare),brazil (frequent),in_store (rare),summer
+844,ENG008,CUST002,BEAN004,2025-03-14,0,23.79,7,11.47,true,11,2,liberica (rare),hawaii (rare),website (frequent),summer
+699,ENG005,CUST001,BEAN004,2025-12-31,0,38.51,1,24.88,false,6,3,liberica (rare),yemen (very rare),email (common),spring
+274,ENG006,CUST004,BEAN004,2025-06-14,22,65.73,8,11.24,false,24,2,robusta (common),hawaii (rare),in_store (rare),summer
+366,ENG001,CUST008,BEAN007,2025-07-15,8,0,6,15,false,5,2,excelsa (rare),jamaica (rare),website (frequent),summer
+524,ENG005,CUST007,BEAN006,2025-09-14,11,22.87,0,22.18,false,7,1,robusta (common),hawaii (rare),email (common),fall
+1042,ENG003,CUST003,BEAN001,2026-01-05,33,27.91,7,3.66,true,11,0,liberica (rare),brazil (frequent),website (frequent),summer
+1139,ENG005,CUST002,BEAN007,2025-05-10,29,47.88,10,3.35,false,7,0,liberica (rare),yemen (very rare),social_media (occasional),spring
+459,ENG007,CUST003,BEAN001,2025-01-17,15,0,6,0,false,11,0,liberica (rare),colombia (frequent),website (frequent),fall
+501,ENG008,CUST002,BEAN006,2025-10-06,90,19.77,6,8.07,false,6,3,blend (common),ethiopia (common),website (frequent),fall
+109,ENG002,CUST007,BEAN008,2025-09-13,54,56.8,13,1.91,false,7,1,excelsa (rare),guatemala (common),in_store (rare),spring
+1027,ENG003,CUST006,BEAN006,2025-07-20,23,69.65,7,13.39,true,6,0,liberica (rare),hawaii (rare),in_store (rare),winter
+170,ENG004,CUST008,BEAN007,2025-01-20,5,60.31,4,0,false,7,1,liberica (rare),guatemala (common),mobile_app (common),fall
+1006,ENG007,CUST006,BEAN003,2025-04-08,51,43.41,7,17.14,false,5,3,excelsa (rare),ethiopia (common),email (common),summer
+725,ENG003,CUST002,BEAN007,2025-09-16,5,0,5,24.03,true,9,0,blend (common),guatemala (common),email (common),summer
+928,ENG001,CUST008,BEAN001,2025-06-14,0,14.02,7,17.35,false,5,0,robusta (common),jamaica (rare),in_store (rare),winter
+425,ENG007,CUST003,BEAN003,2025-04-12,30,22.89,0,44.09,false,17,3,arabica (frequent),ethiopia (common),website (frequent),fall
+747,ENG003,CUST003,BEAN001,2025-04-03,26,21.32,7,14.4,false,7,4,excelsa (rare),colombia (frequent),social_media (occasional),fall
+1207,ENG005,CUST006,BEAN002,2025-12-28,0,10.67,18,0,false,7,5,excelsa (rare),jamaica (rare),social_media (occasional),fall
+127,ENG006,CUST004,BEAN007,2025-09-23,31,51.65,9,30.89,true,6,4,blend (common),brazil (frequent),social_media (occasional),fall
+248,ENG006,CUST006,BEAN005,2025-06-17,7,4.83,0,24.98,true,7,1,excelsa (rare),brazil (frequent),website (frequent),summer
+1258,ENG003,CUST006,BEAN005,2025-10-27,0,47.18,3,26.88,true,20,6,excelsa (rare),hawaii (rare),in_store (rare),spring
+544,ENG008,CUST006,BEAN008,2026-01-14,56,75.47,16,25.56,true,8,0,robusta (common),yemen (very rare),mobile_app (common),spring
+295,ENG008,CUST008,BEAN006,2025-11-17,9,34.94,2,5.25,true,4,1,liberica (rare),hawaii (rare),mobile_app (common),winter
+638,ENG001,CUST008,BEAN004,2025-12-20,8,0,2,20.99,true,8,6,liberica (rare),brazil (frequent),mobile_app (common),winter
+228,ENG006,CUST004,BEAN004,2025-07-11,13,7.41,11,30.2,false,16,0,excelsa (rare),yemen (very rare),email (common),spring
+146,ENG005,CUST001,BEAN001,2025-12-05,12,44.18,0,7.2,true,7,1,excelsa (rare),yemen (very rare),social_media (occasional),summer
+447,ENG004,CUST004,BEAN006,2025-11-09,0,47.31,15,33.03,false,22,1,liberica (rare),jamaica (rare),mobile_app (common),spring
+1121,ENG004,CUST008,BEAN004,2025-05-06,41,0,15,16.27,false,10,5,arabica (frequent),jamaica (rare),in_store (rare),fall
+909,ENG007,CUST003,BEAN004,2025-05-22,22,36.31,0,19.89,true,10,6,arabica (frequent),jamaica (rare),social_media (occasional),fall
+264,ENG006,CUST006,BEAN003,2025-04-11,12,15.43,4,16.13,true,8,2,liberica (rare),ethiopia (common),email (common),spring
+420,ENG002,CUST003,BEAN004,2025-06-25,2,28.3,8,19.3,true,2,2,liberica (rare),guatemala (common),in_store (rare),summer
+881,ENG003,CUST007,BEAN006,2025-11-04,19,40.17,6,33.9,true,10,6,robusta (common),guatemala (common),social_media (occasional),fall
+455,ENG008,CUST006,BEAN002,2025-10-02,2,48.8,0,5.64,false,11,0,robusta (common),jamaica (rare),email (common),spring
+1051,ENG001,CUST007,BEAN004,2025-04-05,15,56.49,2,0,false,23,0,excelsa (rare),yemen (very rare),mobile_app (common),summer
+622,ENG001,CUST007,BEAN006,2025-07-21,0,49.01,9,0,false,23,4,excelsa (rare),ethiopia (common),mobile_app (common),fall
+999,ENG001,CUST008,BEAN001,2025-04-19,29,26.06,3,14.57,false,13,0,arabica (frequent),colombia (frequent),mobile_app (common),spring
+1058,ENG008,CUST005,BEAN003,2025-09-22,15,42.42,3,3.88,false,23,3,excelsa (rare),colombia (frequent),email (common),fall
+677,ENG003,CUST003,BEAN006,2025-05-31,54,42.06,5,9.08,true,24,0,excelsa (rare),yemen (very rare),in_store (rare),fall
+361,ENG002,CUST002,BEAN001,2025-12-17,36,22.7,1,28.09,true,9,3,liberica (rare),hawaii (rare),website (frequent),winter
+161,ENG001,CUST003,BEAN002,2025-11-17,29,0,12,12.07,false,8,0,robusta (common),brazil (frequent),mobile_app (common),spring
+1172,ENG005,CUST004,BEAN005,2025-10-01,10,28.33,7,14.74,false,8,3,excelsa (rare),guatemala (common),in_store (rare),summer
+262,ENG006,CUST007,BEAN004,2025-01-30,1,17.28,5,18.51,true,8,1,liberica (rare),colombia (frequent),mobile_app (common),winter
+706,ENG001,CUST008,BEAN005,2025-08-19,29,13.17,3,21.54,true,10,4,robusta (common),hawaii (rare),mobile_app (common),fall
+1217,ENG005,CUST005,BEAN002,2025-04-11,15,71.27,0,11.6,false,8,0,blend (common),guatemala (common),email (common),summer
+485,ENG005,CUST007,BEAN008,2025-11-04,11,75.17,11,0,true,4,5,arabica (frequent),brazil (frequent),website (frequent),spring
+412,ENG008,CUST001,BEAN003,2025-05-27,52,20.08,1,16.44,true,14,4,arabica (frequent),colombia (frequent),in_store (rare),summer
+536,ENG002,CUST004,BEAN005,2025-04-20,4,21.07,5,24.22,true,11,5,liberica (rare),guatemala (common),website (frequent),summer
+380,ENG006,CUST006,BEAN006,2025-03-06,10,44.78,1,17.82,true,19,4,excelsa (rare),yemen (very rare),email (common),fall
+886,ENG005,CUST006,BEAN002,2025-05-29,20,49.93,3,22.4,false,3,0,arabica (frequent),hawaii (rare),website (frequent),fall
+903,ENG004,CUST003,BEAN001,2025-03-27,0,41.13,21,0,true,9,0,arabica (frequent),ethiopia (common),email (common),spring
+310,ENG002,CUST002,BEAN007,2025-08-19,8,24.3,3,26.16,false,0,2,arabica (frequent),guatemala (common),social_media (occasional),spring
+1131,ENG004,CUST004,BEAN004,2025-07-27,30,3.75,4,27.13,true,6,0,robusta (common),colombia (frequent),in_store (rare),fall
+1122,ENG002,CUST006,BEAN003,2025-05-11,44,8.26,3,23.76,false,8,0,blend (common),jamaica (rare),in_store (rare),summer
+655,ENG003,CUST002,BEAN008,2025-11-09,46,32.05,0,13.41,false,9,3,blend (common),yemen (very rare),in_store (rare),winter
+329,ENG006,CUST007,BEAN006,2025-10-21,0,21.99,6,5.08,false,9,2,liberica (rare),brazil (frequent),website (frequent),spring
+738,ENG008,CUST006,BEAN008,2025-01-27,2,0,3,28.75,true,0,0,blend (common),hawaii (rare),website (frequent),summer
+1002,ENG007,CUST004,BEAN008,2025-06-24,41,30.6,0,6.65,true,7,4,robusta (common),colombia (frequent),email (common),winter
+325,ENG005,CUST001,BEAN005,2025-07-16,22,61.61,5,24.5,false,9,0,liberica (rare),brazil (frequent),in_store (rare),winter
+803,ENG007,CUST004,BEAN006,2025-09-24,26,13.92,10,18.95,true,12,1,arabica (frequent),ethiopia (common),email (common),fall
+360,ENG003,CUST007,BEAN007,2025-11-01,33,68.16,0,25.33,true,14,1,robusta (common),hawaii (rare),email (common),spring
+1300,ENG007,CUST005,BEAN003,2025-05-16,0,0,0,7,true,0,0,liberica (rare),brazil (frequent),website (frequent),spring
+1247,ENG003,CUST006,BEAN004,2025-04-12,0,27.57,0,27.74,false,10,1,liberica (rare),ethiopia (common),website (frequent),summer
+435,ENG005,CUST004,BEAN006,2025-04-05,11,34.91,2,15.17,true,20,0,arabica (frequent),jamaica (rare),social_media (occasional),spring
+848,ENG006,CUST002,BEAN001,2025-10-13,22,10.42,5,0,true,10,5,arabica (frequent),colombia (frequent),social_media (occasional),fall
+1016,ENG008,CUST006,BEAN007,2026-01-05,21,62.82,0,27.5,false,14,6,excelsa (rare),ethiopia (common),in_store (rare),winter
+612,ENG004,CUST004,BEAN002,2025-08-20,45,75.7,0,23.45,false,9,0,blend (common),jamaica (rare),website (frequent),fall
+105,ENG001,CUST001,BEAN007,2025-04-17,28,31.21,2,6.49,false,8,3,liberica (rare),hawaii (rare),in_store (rare),spring
+1142,ENG004,CUST006,BEAN004,2025-06-27,30,0,13,30.72,false,4,2,liberica (rare),hawaii (rare),in_store (rare),summer
+365,ENG001,CUST004,BEAN007,2025-02-15,0,12.25,11,10.46,false,13,2,liberica (rare),jamaica (rare),in_store (rare),fall
+1100,ENG007,CUST007,BEAN007,2025-06-20,23,58.06,8,9.35,true,10,0,robusta (common),jamaica (rare),website (frequent),summer
+759,ENG001,CUST004,BEAN001,2025-01-28,21,40.93,6,28.16,true,22,2,excelsa (rare),brazil (frequent),website (frequent),fall
+1113,ENG005,CUST002,BEAN005,2025-05-10,36,20.9,8,15.97,false,9,0,blend (common),brazil (frequent),in_store (rare),spring
+955,ENG002,CUST003,BEAN003,2025-11-15,0,2.35,5,6.65,false,0,1,liberica (rare),colombia (frequent),mobile_app (common),fall
+58,ENG007,CUST003,BEAN002,2025-09-02,2,49.53,9,3.86,false,8,2,blend (common),jamaica (rare),social_media (occasional),summer
+1272,ENG001,CUST008,BEAN006,2025-09-15,5,0,6,7.05,false,12,4,robusta (common),jamaica (rare),mobile_app (common),spring
+863,ENG002,CUST003,BEAN007,2025-06-05,25,48.98,6,13.99,false,6,0,arabica (frequent),brazil (frequent),email (common),spring
+1299,ENG001,CUST008,BEAN004,2025-09-15,19,63.39,6,7.01,true,16,0,robusta (common),jamaica (rare),social_media (occasional),spring
+1198,ENG007,CUST004,BEAN005,2025-06-26,7,80.01,0,30.51,true,9,3,robusta (common),guatemala (common),in_store (rare),summer
+244,ENG001,CUST001,BEAN008,2025-07-18,21,8.54,2,11.24,true,6,2,excelsa (rare),guatemala (common),email (common),summer
+194,ENG006,CUST003,BEAN005,2025-09-15,0,23.45,3,12.14,true,11,0,excelsa (rare),brazil (frequent),website (frequent),fall
+1010,ENG008,CUST004,BEAN004,2025-04-28,18,67.45,11,18.17,false,12,4,robusta (common),ethiopia (common),mobile_app (common),fall
+1114,ENG006,CUST005,BEAN006,2025-07-22,18,14.98,0,14.72,false,7,3,arabica (frequent),jamaica (rare),social_media (occasional),winter
+1044,ENG007,CUST002,BEAN002,2025-03-27,0,30.84,3,11.01,true,6,3,arabica (frequent),yemen (very rare),email (common),spring
+1225,ENG005,CUST002,BEAN003,2025-10-30,76,42.36,13,21.7,false,9,4,arabica (frequent),yemen (very rare),email (common),summer
+1071,ENG007,CUST003,BEAN006,2025-04-25,26,2.72,8,9.53,false,8,5,liberica (rare),ethiopia (common),mobile_app (common),winter
+1023,ENG003,CUST004,BEAN006,2025-12-12,4,52.77,0,22.22,false,4,6,excelsa (rare),jamaica (rare),email (common),fall
+924,ENG006,CUST004,BEAN005,2025-11-14,8,25.6,5,26.9,true,12,3,excelsa (rare),hawaii (rare),email (common),winter
+1193,ENG002,CUST005,BEAN005,2025-09-28,11,28.04,10,16.76,true,5,2,arabica (frequent),guatemala (common),in_store (rare),summer
+117,ENG002,CUST004,BEAN004,2025-05-24,10,37.48,3,13.17,false,4,2,robusta (common),jamaica (rare),email (common),winter
+222,ENG003,CUST003,BEAN008,2025-08-25,8,65.2,0,21.85,false,4,3,arabica (frequent),yemen (very rare),in_store (rare),winter
+994,ENG007,CUST006,BEAN005,2025-08-06,22,16.78,2,25.23,true,7,3,arabica (frequent),jamaica (rare),social_media (occasional),winter
+1072,ENG004,CUST007,BEAN007,2025-07-11,30,39.78,10,13.79,false,12,0,arabica (frequent),hawaii (rare),in_store (rare),spring
+932,ENG001,CUST004,BEAN005,2025-10-02,42,25.58,0,20.61,false,6,1,liberica (rare),guatemala (common),social_media (occasional),fall
+773,ENG008,CUST002,BEAN007,2025-03-26,18,16.14,5,20.71,true,6,1,liberica (rare),jamaica (rare),in_store (rare),summer
+419,ENG003,CUST007,BEAN003,2025-10-17,16,20.92,10,27.88,true,10,1,blend (common),colombia (frequent),mobile_app (common),spring
+860,ENG008,CUST005,BEAN005,2025-09-19,34,8.07,0,23.7,true,8,2,blend (common),hawaii (rare),in_store (rare),spring
+875,ENG003,CUST004,BEAN004,2025-07-17,18,40.89,7,5.66,true,16,2,blend (common),hawaii (rare),social_media (occasional),spring
+444,ENG004,CUST003,BEAN008,2025-11-25,0,10.58,9,2.96,false,0,2,excelsa (rare),jamaica (rare),social_media (occasional),spring
+670,ENG001,CUST003,BEAN006,2025-04-13,5,68.82,4,18.21,true,9,3,robusta (common),yemen (very rare),email (common),summer
+415,ENG005,CUST005,BEAN002,2025-05-12,36,25.29,13,21.04,false,10,3,blend (common),hawaii (rare),website (frequent),summer
+789,ENG003,CUST007,BEAN008,2025-08-20,0,14.88,0,19.29,false,5,4,excelsa (rare),hawaii (rare),in_store (rare),summer
+980,ENG003,CUST005,BEAN007,2025-07-25,74,3.72,18,9.59,false,6,9,robusta (common),guatemala (common),in_store (rare),summer
+1214,ENG007,CUST008,BEAN005,2025-11-19,2,23.48,1,0,true,12,7,arabica (frequent),brazil (frequent),social_media (occasional),fall
+653,ENG001,CUST003,BEAN001,2025-03-23,20,0,3,11.52,false,7,2,excelsa (rare),jamaica (rare),in_store (rare),fall
+1147,ENG002,CUST004,BEAN002,2025-12-13,25,28.76,2,25.14,false,12,5,arabica (frequent),yemen (very rare),email (common),winter
+402,ENG001,CUST003,BEAN002,2025-04-12,16,51.41,5,17.56,true,0,1,excelsa (rare),colombia (frequent),in_store (rare),fall
+1085,ENG002,CUST001,BEAN007,2025-02-07,15,53.49,5,8.08,false,14,0,liberica (rare),brazil (frequent),mobile_app (common),summer
+922,ENG006,CUST007,BEAN005,2025-09-13,10,5.72,12,17.53,true,7,2,excelsa (rare),brazil (frequent),in_store (rare),summer
+721,ENG007,CUST005,BEAN003,2025-11-03,0,24.69,8,14.47,true,6,0,arabica (frequent),brazil (frequent),email (common),summer
+954,ENG008,CUST007,BEAN005,2025-08-04,23,47.02,6,16.49,false,11,2,liberica (rare),guatemala (common),email (common),winter
+119,ENG008,CUST004,BEAN006,2025-07-21,29,16.6,4,10.45,true,18,1,robusta (common),colombia (frequent),email (common),fall
+1110,ENG004,CUST006,BEAN007,2025-04-13,5,31.18,6,12.67,false,7,0,robusta (common),guatemala (common),website (frequent),winter
+1048,ENG001,CUST006,BEAN002,2025-11-24,0,31.91,12,45.69,true,11,0,robusta (common),yemen (very rare),mobile_app (common),winter
+1057,ENG006,CUST003,BEAN006,2025-09-09,56,22.3,0,19.18,true,9,1,arabica (frequent),colombia (frequent),email (common),winter
+697,ENG007,CUST004,BEAN002,2025-12-05,0,39.98,2,3.58,true,12,2,blend (common),brazil (frequent),in_store (rare),fall
+136,ENG002,CUST008,BEAN001,2025-12-19,11,0.37,4,0,false,9,3,liberica (rare),hawaii (rare),in_store (rare),spring
+197,ENG003,CUST002,BEAN001,2025-03-24,30,19.51,7,2.79,false,0,0,liberica (rare),brazil (frequent),social_media (occasional),spring
+870,ENG008,CUST006,BEAN007,2025-10-14,0,0,0,20.12,true,6,3,liberica (rare),guatemala (common),mobile_app (common),spring
+1,ENG004,CUST003,BEAN005,2025-04-17,39,22.5,10,13.51,false,8,3,excelsa (rare),hawaii (rare),mobile_app (common),spring
+1294,ENG008,CUST006,BEAN005,2025-05-15,22,70.89,7,8.88,false,17,2,robusta (common),colombia (frequent),mobile_app (common),spring
+585,ENG001,CUST002,BEAN003,2025-10-24,37,90.68,8,0.3,true,4,2,blend (common),ethiopia (common),website (frequent),summer
+398,ENG008,CUST003,BEAN003,2025-12-30,29,26.38,5,14.55,true,7,4,arabica (frequent),hawaii (rare),mobile_app (common),summer
+410,ENG005,CUST003,BEAN004,2025-05-28,19,43.22,6,0,false,7,2,excelsa (rare),jamaica (rare),in_store (rare),spring
+1045,ENG005,CUST008,BEAN007,2025-07-12,24,0,16,5.94,true,8,4,robusta (common),yemen (very rare),website (frequent),spring
+1136,ENG003,CUST008,BEAN005,2025-06-21,8,66.91,11,29.66,false,12,3,liberica (rare),yemen (very rare),website (frequent),fall
+703,ENG007,CUST006,BEAN007,2025-02-22,15,35.2,0,5.6,true,8,2,arabica (frequent),yemen (very rare),email (common),summer
+927,ENG008,CUST007,BEAN008,2025-11-05,13,0,6,6.46,true,5,3,excelsa (rare),brazil (frequent),in_store (rare),spring
+530,ENG002,CUST001,BEAN008,2025-08-13,16,37.61,6,20.23,false,17,4,excelsa (rare),colombia (frequent),in_store (rare),fall
+116,ENG007,CUST008,BEAN003,2025-07-16,71,39.76,0,29.85,true,8,4,blend (common),yemen (very rare),mobile_app (common),fall
+835,ENG006,CUST004,BEAN006,2025-12-09,11,36.56,7,26.92,true,0,2,arabica (frequent),guatemala (common),in_store (rare),spring
+237,ENG003,CUST001,BEAN001,2025-08-03,16,17.46,9,27,true,11,0,blend (common),hawaii (rare),email (common),winter
+1036,ENG004,CUST001,BEAN003,2025-05-28,16,6.61,8,19.63,true,11,1,robusta (common),colombia (frequent),in_store (rare),winter
+1096,ENG005,CUST003,BEAN003,2025-07-18,39,57.32,9,22.62,true,13,3,excelsa (rare),yemen (very rare),email (common),spring
+198,ENG003,CUST003,BEAN004,2025-04-18,34,0,1,26.52,false,2,0,robusta (common),yemen (very rare),email (common),spring
+1001,ENG008,CUST008,BEAN008,2025-10-16,21,35.87,6,41.16,true,9,5,robusta (common),brazil (frequent),website (frequent),summer
+1280,ENG003,CUST001,BEAN007,2025-07-19,21,55.45,9,0,true,11,2,excelsa (rare),hawaii (rare),mobile_app (common),spring
+399,ENG008,CUST005,BEAN003,2025-12-28,6,35.28,9,20.14,false,1,0,robusta (common),colombia (frequent),email (common),summer
+1094,ENG003,CUST004,BEAN008,2025-05-01,6,15.46,1,16.85,false,7,2,excelsa (rare),colombia (frequent),website (frequent),fall
+470,ENG004,CUST001,BEAN002,2025-04-06,0,67.24,0,18.51,true,11,1,robusta (common),hawaii (rare),in_store (rare),spring
+610,ENG005,CUST004,BEAN006,2025-02-10,3,39.07,8,1.01,true,5,0,robusta (common),hawaii (rare),in_store (rare),fall
+783,ENG003,CUST002,BEAN007,2026-01-15,0,9.85,16,16.75,false,9,1,excelsa (rare),guatemala (common),in_store (rare),fall
+1162,ENG006,CUST004,BEAN002,2025-12-01,0,0,5,22.28,true,10,3,robusta (common),ethiopia (common),website (frequent),summer
+834,ENG004,CUST002,BEAN006,2025-02-09,39,21.22,8,8.73,false,11,3,blend (common),colombia (frequent),in_store (rare),fall
+851,ENG008,CUST007,BEAN005,2025-06-05,19,57.65,6,7.24,true,10,0,blend (common),yemen (very rare),social_media (occasional),summer
+1202,ENG008,CUST005,BEAN007,2025-06-10,20,60.09,23,16.77,false,6,4,arabica (frequent),guatemala (common),in_store (rare),winter
+1039,ENG005,CUST004,BEAN003,2025-12-17,0,18.18,12,17.98,true,12,4,robusta (common),brazil (frequent),email (common),fall
+95,ENG002,CUST001,BEAN005,2025-10-25,0,39.12,4,8.37,true,3,3,excelsa (rare),colombia (frequent),website (frequent),winter
+660,ENG002,CUST006,BEAN003,2025-07-30,81,23.72,5,28.58,false,15,4,arabica (frequent),jamaica (rare),email (common),spring
+431,ENG005,CUST001,BEAN001,2025-11-16,15,66.97,4,24.27,true,2,0,excelsa (rare),brazil (frequent),in_store (rare),summer
+1265,ENG002,CUST008,BEAN002,2025-05-06,21,16.97,3,31.18,false,4,0,excelsa (rare),guatemala (common),social_media (occasional),summer
+8,ENG007,CUST001,BEAN004,2025-04-01,18,10.16,12,2.34,true,8,6,robusta (common),ethiopia (common),social_media (occasional),spring
+159,ENG005,CUST003,BEAN006,2025-12-16,21,42.99,10,5.88,false,15,4,excelsa (rare),yemen (very rare),in_store (rare),spring
+408,ENG003,CUST003,BEAN002,2025-08-10,19,8.56,11,18.12,true,8,1,excelsa (rare),ethiopia (common),mobile_app (common),summer
+611,ENG002,CUST004,BEAN001,2026-01-13,32,19.92,6,30.74,false,14,3,blend (common),yemen (very rare),email (common),spring
+745,ENG006,CUST006,BEAN002,2025-09-27,11,5.38,6,11.69,true,6,4,liberica (rare),yemen (very rare),email (common),winter
+319,ENG005,CUST006,BEAN006,2025-04-21,29,41.1,13,15.53,false,6,9,excelsa (rare),colombia (frequent),social_media (occasional),spring
+979,ENG008,CUST003,BEAN006,2025-06-27,10,32.23,0,11.35,true,13,2,blend (common),colombia (frequent),in_store (rare),spring
+528,ENG005,CUST008,BEAN005,2025-07-19,12,33.9,5,3.62,false,10,2,excelsa (rare),ethiopia (common),website (frequent),summer
+931,ENG002,CUST001,BEAN003,2025-02-11,8,68.99,9,32.21,true,6,0,excelsa (rare),hawaii (rare),website (frequent),summer
+112,ENG006,CUST008,BEAN007,2025-09-30,25,63.76,4,16.61,false,5,0,arabica (frequent),yemen (very rare),mobile_app (common),spring
+441,ENG006,CUST002,BEAN007,2025-10-08,5,7.86,0,2.32,true,6,3,blend (common),jamaica (rare),website (frequent),spring
+608,ENG003,CUST004,BEAN006,2026-01-13,9,17.39,0,19.57,true,10,5,arabica (frequent),brazil (frequent),in_store (rare),spring
+1159,ENG008,CUST001,BEAN004,2025-06-11,0,66.31,5,14.3,false,0,2,excelsa (rare),brazil (frequent),social_media (occasional),fall
+1264,ENG005,CUST005,BEAN003,2025-12-14,67,35.18,17,0.78,false,9,4,arabica (frequent),jamaica (rare),in_store (rare),fall
+997,ENG002,CUST005,BEAN006,2025-09-11,6,2.01,5,14.31,false,2,4,blend (common),yemen (very rare),social_media (occasional),fall
+960,ENG003,CUST006,BEAN008,2025-11-08,2,36.86,0,20.49,true,0,3,liberica (rare),hawaii (rare),mobile_app (common),summer
+1259,ENG007,CUST001,BEAN008,2025-02-26,0,28.93,5,1.78,false,8,1,blend (common),jamaica (rare),in_store (rare),winter
+1127,ENG006,CUST008,BEAN003,2025-10-02,36,30.85,2,6.05,false,4,0,arabica (frequent),colombia (frequent),website (frequent),summer
+227,ENG006,CUST008,BEAN008,2025-08-03,16,5.23,6,18.17,true,4,4,excelsa (rare),colombia (frequent),website (frequent),fall
+66,ENG008,CUST008,BEAN004,2025-08-17,37,22.61,7,25.46,false,1,1,robusta (common),jamaica (rare),social_media (occasional),spring
+427,ENG006,CUST002,BEAN007,2025-10-19,12,0,6,30.73,false,5,0,excelsa (rare),colombia (frequent),website (frequent),fall
+1291,ENG006,CUST007,BEAN001,2025-07-02,7,0.16,9,33.67,true,15,3,excelsa (rare),jamaica (rare),in_store (rare),spring
+82,ENG006,CUST006,BEAN007,2025-09-06,15,30.13,9,10.49,false,12,0,arabica (frequent),hawaii (rare),mobile_app (common),winter
+905,ENG007,CUST002,BEAN002,2025-05-24,43,1.16,3,11.2,true,3,0,arabica (frequent),guatemala (common),in_store (rare),winter
+859,ENG007,CUST005,BEAN007,2025-07-09,24,32.92,3,12.64,true,0,0,blend (common),jamaica (rare),mobile_app (common),fall
+220,ENG007,CUST005,BEAN007,2025-11-05,33,13.59,7,18.31,true,20,4,robusta (common),yemen (very rare),in_store (rare),spring
+1174,ENG001,CUST008,BEAN001,2025-02-01,25,16.81,2,7.14,true,2,3,blend (common),yemen (very rare),email (common),fall
+730,ENG006,CUST007,BEAN007,2025-02-25,2,43.01,7,24.66,true,11,0,arabica (frequent),hawaii (rare),mobile_app (common),summer
+225,ENG005,CUST001,BEAN003,2025-04-28,46,40.69,4,12.06,true,9,2,blend (common),guatemala (common),mobile_app (common),fall
+404,ENG002,CUST004,BEAN005,2026-01-07,24,49,4,10.71,true,13,1,excelsa (rare),ethiopia (common),email (common),winter
+693,ENG002,CUST006,BEAN004,2025-05-14,41,36.06,18,0,false,11,0,robusta (common),yemen (very rare),social_media (occasional),winter
+138,ENG003,CUST007,BEAN005,2025-10-13,27,52.74,11,6.22,true,6,1,robusta (common),guatemala (common),email (common),summer
+688,ENG005,CUST002,BEAN001,2025-02-02,12,43.19,0,23.06,true,8,0,robusta (common),brazil (frequent),social_media (occasional),fall
+1146,ENG004,CUST006,BEAN004,2025-12-20,0,4.34,5,19.14,false,9,2,liberica (rare),guatemala (common),social_media (occasional),winter
+98,ENG006,CUST008,BEAN008,2025-11-11,5,9.62,4,17.94,true,9,3,excelsa (rare),jamaica (rare),in_store (rare),winter
+303,ENG007,CUST004,BEAN005,2025-11-02,41,55.87,0,18.83,false,2,3,arabica (frequent),brazil (frequent),in_store (rare),spring
+1106,ENG006,CUST002,BEAN006,2025-04-15,17,27.79,5,25.01,false,13,0,arabica (frequent),brazil (frequent),mobile_app (common),winter
+1155,ENG007,CUST004,BEAN001,2025-02-02,7,23.34,12,10.53,false,12,1,arabica (frequent),hawaii (rare),in_store (rare),fall
+80,ENG001,CUST008,BEAN003,2025-11-18,21,0,6,26.2,false,6,8,blend (common),colombia (frequent),website (frequent),winter
+1201,ENG006,CUST001,BEAN005,2026-01-13,59,0,1,18.36,false,9,3,blend (common),hawaii (rare),email (common),winter
+1181,ENG005,CUST007,BEAN007,2025-08-21,12,14.34,3,19.07,true,10,1,excelsa (rare),jamaica (rare),social_media (occasional),spring
+1097,ENG002,CUST001,BEAN007,2025-05-19,0,47.99,0,20.46,true,12,3,excelsa (rare),guatemala (common),mobile_app (common),spring
+246,ENG008,CUST007,BEAN001,2025-02-22,0,4.28,0,11.02,true,14,4,robusta (common),hawaii (rare),mobile_app (common),winter
+1260,ENG002,CUST006,BEAN006,2025-04-22,16,50.84,1,5.59,true,33,0,liberica (rare),hawaii (rare),mobile_app (common),summer
+1115,ENG008,CUST006,BEAN006,2025-04-16,33,34.85,2,13.94,true,13,3,excelsa (rare),guatemala (common),mobile_app (common),summer
+648,ENG003,CUST001,BEAN002,2025-05-04,22,0,12,9.69,true,0,2,arabica (frequent),hawaii (rare),website (frequent),fall
+765,ENG004,CUST003,BEAN003,2025-12-29,0,33.84,4,32.58,false,6,1,liberica (rare),brazil (frequent),in_store (rare),summer
+563,ENG004,CUST005,BEAN007,2025-05-06,22,11.19,6,8.94,false,13,0,arabica (frequent),guatemala (common),website (frequent),winter
+951,ENG004,CUST008,BEAN003,2026-01-09,0,33.86,6,0,true,11,1,liberica (rare),ethiopia (common),social_media (occasional),winter
+20,ENG004,CUST002,BEAN005,2025-03-14,0,39.57,7,10.46,true,15,0,blend (common),guatemala (common),mobile_app (common),summer
+571,ENG006,CUST008,BEAN005,2025-01-24,61,69.39,0,8.78,true,14,3,excelsa (rare),ethiopia (common),social_media (occasional),summer
+396,ENG002,CUST007,BEAN005,2025-03-02,23,37.27,3,5.06,false,9,2,excelsa (rare),hawaii (rare),in_store (rare),fall
+289,ENG007,CUST008,BEAN008,2025-03-02,4,21.85,0,19.78,false,10,0,robusta (common),hawaii (rare),social_media (occasional),summer
+966,ENG002,CUST002,BEAN005,2025-06-19,0,38.31,5,20.32,true,6,0,blend (common),brazil (frequent),mobile_app (common),fall
+1229,ENG001,CUST007,BEAN001,2025-08-12,25,49.76,6,21.07,false,5,4,blend (common),guatemala (common),social_media (occasional),fall
+178,ENG007,CUST001,BEAN006,2025-04-18,13,16.06,3,4.01,true,7,4,robusta (common),brazil (frequent),email (common),spring
+247,ENG008,CUST006,BEAN007,2025-04-19,23,26.07,8,17.93,false,9,5,blend (common),ethiopia (common),website (frequent),summer
+1297,ENG004,CUST006,BEAN002,2025-01-25,0,28.22,6,0,true,10,0,arabica (frequent),colombia (frequent),mobile_app (common),spring
+335,ENG004,CUST001,BEAN002,2025-11-20,8,13.98,6,15.58,true,0,0,liberica (rare),ethiopia (common),mobile_app (common),winter
+342,ENG003,CUST003,BEAN005,2025-09-03,24,42.41,2,1.11,false,8,0,arabica (frequent),brazil (frequent),mobile_app (common),fall
+1030,ENG008,CUST007,BEAN005,2025-03-21,31,12.06,7,19.58,true,12,5,robusta (common),colombia (frequent),social_media (occasional),winter
+565,ENG006,CUST006,BEAN006,2025-04-28,27,28.21,3,37.17,false,11,1,robusta (common),ethiopia (common),mobile_app (common),spring
+520,ENG003,CUST004,BEAN004,2025-02-20,32,48.41,6,0,true,13,4,arabica (frequent),hawaii (rare),mobile_app (common),fall
+52,ENG006,CUST004,BEAN003,2025-10-20,12,27.87,7,18.17,false,4,7,liberica (rare),ethiopia (common),in_store (rare),winter
+1059,ENG006,CUST006,BEAN003,2025-09-25,0,64.26,7,18.73,false,11,3,robusta (common),ethiopia (common),in_store (rare),winter
+1066,ENG006,CUST001,BEAN007,2025-07-14,24,19.74,12,12.69,false,7,0,arabica (frequent),yemen (very rare),social_media (occasional),spring
+1180,ENG001,CUST005,BEAN002,2025-10-25,2,8.19,3,0,false,10,2,blend (common),ethiopia (common),mobile_app (common),spring
+998,ENG008,CUST004,BEAN005,2025-08-14,22,11.56,9,8.68,false,11,2,liberica (rare),ethiopia (common),email (common),spring
+1083,ENG006,CUST005,BEAN005,2025-03-05,14,41.44,2,40.58,false,4,4,liberica (rare),hawaii (rare),mobile_app (common),winter
+356,ENG003,CUST001,BEAN006,2025-06-01,41,0,2,12.92,true,8,3,blend (common),ethiopia (common),email (common),fall
+130,ENG005,CUST004,BEAN002,2025-04-02,2,47.43,4,26.53,false,10,5,liberica (rare),jamaica (rare),website (frequent),fall
+736,ENG008,CUST006,BEAN002,2026-01-05,2,43.86,0,11.55,false,3,1,excelsa (rare),yemen (very rare),in_store (rare),spring
+988,ENG004,CUST005,BEAN003,2025-07-02,62,0,1,18.76,true,11,4,robusta (common),ethiopia (common),email (common),spring
+196,ENG001,CUST006,BEAN006,2025-07-07,13,50.9,2,11.52,false,7,0,liberica (rare),colombia (frequent),mobile_app (common),fall
+1203,ENG004,CUST001,BEAN001,2025-04-29,0,16.63,6,4.97,false,20,0,arabica (frequent),hawaii (rare),social_media (occasional),spring
+1237,ENG003,CUST007,BEAN007,2025-11-23,21,25.31,5,11.23,true,10,4,arabica (frequent),colombia (frequent),social_media (occasional),spring
+519,ENG007,CUST006,BEAN003,2025-08-17,59,22.12,11,22.15,false,4,3,arabica (frequent),jamaica (rare),social_media (occasional),fall
+525,ENG005,CUST008,BEAN001,2025-05-10,2,18.97,9,18.64,false,11,2,robusta (common),yemen (very rare),social_media (occasional),summer
+642,ENG006,CUST001,BEAN001,2025-04-14,29,53.93,4,3.02,false,8,0,liberica (rare),hawaii (rare),mobile_app (common),winter
+916,ENG001,CUST008,BEAN005,2025-11-26,10,40.09,4,16.98,true,18,0,blend (common),ethiopia (common),email (common),spring
+724,ENG004,CUST007,BEAN004,2025-04-29,20,27.1,2,0,true,16,2,liberica (rare),jamaica (rare),mobile_app (common),spring
+603,ENG006,CUST002,BEAN003,2025-09-07,0,49.69,4,25.31,true,6,1,robusta (common),ethiopia (common),mobile_app (common),spring
+316,ENG001,CUST002,BEAN004,2025-08-19,23,60.85,5,11.03,true,8,2,blend (common),colombia (frequent),email (common),summer
+768,ENG002,CUST003,BEAN006,2025-06-14,26,7.75,4,13.82,false,1,2,robusta (common),hawaii (rare),email (common),winter
+443,ENG007,CUST002,BEAN006,2025-01-21,13,13.07,10,13.28,true,0,6,robusta (common),jamaica (rare),website (frequent),spring
+341,ENG003,CUST002,BEAN006,2025-03-01,9,53.94,6,6.77,true,6,1,excelsa (rare),jamaica (rare),in_store (rare),spring
+285,ENG006,CUST002,BEAN006,2025-08-17,0,12.8,12,13.34,true,5,1,arabica (frequent),hawaii (rare),email (common),spring
+451,ENG005,CUST001,BEAN002,2025-05-27,7,29.35,6,12.85,false,9,2,liberica (rare),jamaica (rare),social_media (occasional),winter
+957,ENG004,CUST002,BEAN002,2025-04-03,11,27.13,5,50,true,11,0,liberica (rare),brazil (frequent),social_media (occasional),winter
+313,ENG007,CUST007,BEAN003,2025-07-01,0,30.36,2,32.62,false,5,4,blend (common),guatemala (common),website (frequent),winter
+531,ENG005,CUST002,BEAN003,2025-11-08,22,10.51,7,10.13,false,8,2,arabica (frequent),ethiopia (common),social_media (occasional),summer
+1093,ENG003,CUST006,BEAN008,2025-12-17,12,57.02,5,10.28,true,10,4,excelsa (rare),hawaii (rare),mobile_app (common),winter
+1236,ENG005,CUST002,BEAN001,2025-03-07,13,12.41,1,13.38,true,8,5,arabica (frequent),brazil (frequent),in_store (rare),fall
+1026,ENG007,CUST005,BEAN008,2025-11-18,0,73.55,2,15.07,true,12,1,excelsa (rare),brazil (frequent),email (common),winter
+405,ENG005,CUST004,BEAN008,2025-08-17,103,21.32,4,13.13,true,9,0,liberica (rare),colombia (frequent),mobile_app (common),spring
+580,ENG004,CUST003,BEAN006,2025-06-16,0,0,6,18.42,true,5,3,excelsa (rare),ethiopia (common),mobile_app (common),winter
+134,ENG006,CUST003,BEAN003,2025-07-11,6,55.1,5,8.33,true,7,2,excelsa (rare),brazil (frequent),social_media (occasional),summer
+1190,ENG002,CUST002,BEAN004,2025-10-31,15,56.8,2,19.74,true,9,5,arabica (frequent),jamaica (rare),mobile_app (common),winter
+328,ENG006,CUST007,BEAN005,2026-01-06,6,61.25,12,28.91,true,8,1,blend (common),yemen (very rare),website (frequent),winter
+965,ENG003,CUST003,BEAN001,2025-07-04,23,28.36,8,12.42,false,8,1,arabica (frequent),guatemala (common),email (common),fall
+985,ENG002,CUST005,BEAN007,2025-04-19,13,19.43,3,11.17,true,10,1,blend (common),ethiopia (common),in_store (rare),spring
+1084,ENG007,CUST005,BEAN001,2025-07-24,33,0,8,1.1,false,24,3,liberica (rare),brazil (frequent),email (common),summer
+1091,ENG002,CUST002,BEAN001,2025-11-24,19,29.6,6,18.94,true,27,4,liberica (rare),guatemala (common),email (common),winter
+1192,ENG008,CUST003,BEAN005,2025-08-25,24,29.75,6,16.39,true,11,4,blend (common),ethiopia (common),email (common),winter
+1161,ENG002,CUST001,BEAN008,2025-12-07,65,20.47,2,3.6,true,3,3,liberica (rare),ethiopia (common),in_store (rare),spring
+1009,ENG005,CUST007,BEAN001,2025-03-22,27,30.35,4,21.25,true,8,0,arabica (frequent),yemen (very rare),website (frequent),summer
+166,ENG005,CUST005,BEAN004,2025-11-21,38,27.59,0,22.06,true,5,0,arabica (frequent),jamaica (rare),website (frequent),fall
+1055,ENG007,CUST006,BEAN004,2025-03-13,8,0,5,22.28,false,0,0,excelsa (rare),ethiopia (common),in_store (rare),summer
+1008,ENG005,CUST001,BEAN005,2025-07-03,8,31.7,3,32.86,false,11,2,arabica (frequent),jamaica (rare),email (common),fall
+208,ENG004,CUST001,BEAN001,2025-05-05,24,66.64,5,16.63,false,6,4,blend (common),guatemala (common),in_store (rare),spring
+862,ENG007,CUST006,BEAN007,2025-06-19,17,44.54,16,34.34,true,10,1,blend (common),colombia (frequent),social_media (occasional),summer
+1226,ENG006,CUST005,BEAN005,2025-10-06,35,0,14,25.41,false,8,2,robusta (common),ethiopia (common),mobile_app (common),summer
+1119,ENG008,CUST003,BEAN007,2025-01-29,78,33.62,3,24.76,true,9,5,blend (common),ethiopia (common),in_store (rare),winter
+1222,ENG005,CUST006,BEAN001,2025-11-14,13,15.11,0,22.88,true,7,1,arabica (frequent),ethiopia (common),website (frequent),spring
+1171,ENG001,CUST005,BEAN006,2025-02-05,9,36.67,2,20.25,false,1,3,robusta (common),ethiopia (common),social_media (occasional),summer
+628,ENG004,CUST002,BEAN002,2025-08-22,38,17.35,7,7.97,false,0,2,arabica (frequent),jamaica (rare),website (frequent),summer
+187,ENG001,CUST008,BEAN003,2025-11-14,10,32.05,4,2.26,false,2,7,robusta (common),guatemala (common),email (common),spring
+550,ENG005,CUST005,BEAN008,2025-05-17,27,31.12,7,25.52,true,11,2,blend (common),colombia (frequent),social_media (occasional),fall
+853,ENG004,CUST008,BEAN008,2025-11-17,13,30.14,7,6.64,true,18,0,liberica (rare),jamaica (rare),in_store (rare),summer
+971,ENG007,CUST006,BEAN008,2025-03-20,17,48.91,10,20.96,true,12,1,excelsa (rare),guatemala (common),mobile_app (common),spring
+973,ENG006,CUST004,BEAN002,2025-05-23,21,18.37,0,11.96,false,9,1,arabica (frequent),brazil (frequent),social_media (occasional),summer
+294,ENG005,CUST001,BEAN003,2025-09-13,15,29.26,3,16.25,false,2,2,excelsa (rare),colombia (frequent),in_store (rare),summer
+594,ENG003,CUST005,BEAN003,2025-11-07,42,13.89,5,5.36,false,5,7,blend (common),ethiopia (common),social_media (occasional),fall
+453,ENG005,CUST007,BEAN003,2025-10-14,29,33.47,13,9.23,false,6,1,robusta (common),jamaica (rare),mobile_app (common),summer
+1150,ENG001,CUST005,BEAN005,2025-05-15,31,31.39,6,11.15,true,9,2,blend (common),guatemala (common),website (frequent),summer
+60,ENG002,CUST003,BEAN006,2025-09-12,38,33.83,9,5.55,false,4,1,liberica (rare),jamaica (rare),website (frequent),fall
+1224,ENG004,CUST008,BEAN002,2025-06-20,30,24.14,6,45.49,true,8,0,robusta (common),colombia (frequent),in_store (rare),summer
+352,ENG005,CUST002,BEAN002,2025-10-13,20,60.87,10,32.52,true,9,4,excelsa (rare),yemen (very rare),website (frequent),fall
+822,ENG003,CUST008,BEAN002,2025-12-17,8,31.55,3,32.24,true,5,1,blend (common),ethiopia (common),in_store (rare),winter
+521,ENG001,CUST004,BEAN002,2025-08-12,13,45.43,14,14.91,true,0,0,robusta (common),jamaica (rare),mobile_app (common),summer
+1018,ENG007,CUST006,BEAN005,2025-04-21,0,48.71,5,31.94,true,5,3,robusta (common),colombia (frequent),in_store (rare),winter
+836,ENG004,CUST004,BEAN008,2025-11-09,12,6.19,7,0,false,10,3,blend (common),brazil (frequent),email (common),spring
+819,ENG008,CUST002,BEAN004,2025-03-02,11,47.74,0,10.62,false,6,2,arabica (frequent),ethiopia (common),in_store (rare),winter
+793,ENG005,CUST003,BEAN004,2025-12-25,0,0,8,21.57,false,15,7,excelsa (rare),yemen (very rare),email (common),winter
+439,ENG003,CUST001,BEAN008,2025-05-08,0,0,6,41.09,true,6,0,arabica (frequent),hawaii (rare),social_media (occasional),summer
+272,ENG003,CUST006,BEAN004,2025-10-27,3,6.65,6,8.85,false,3,0,robusta (common),guatemala (common),social_media (occasional),spring
+570,ENG008,CUST003,BEAN001,2025-10-07,24,4.23,5,6.04,false,5,1,arabica (frequent),brazil (frequent),social_media (occasional),summer
+1244,ENG001,CUST007,BEAN007,2025-12-28,31,26.37,13,10.08,false,10,4,arabica (frequent),hawaii (rare),in_store (rare),summer
+322,ENG008,CUST002,BEAN001,2025-06-18,11,59.16,4,27.83,false,6,0,blend (common),brazil (frequent),social_media (occasional),winter
+861,ENG002,CUST001,BEAN002,2025-04-09,14,0,24,31.02,true,11,1,liberica (rare),colombia (frequent),website (frequent),winter
+757,ENG008,CUST008,BEAN003,2026-01-01,30,22.67,10,25.57,true,8,3,liberica (rare),brazil (frequent),social_media (occasional),winter
+989,ENG005,CUST004,BEAN001,2025-04-14,26,29.81,19,8.45,false,11,5,liberica (rare),brazil (frequent),website (frequent),fall
+162,ENG003,CUST001,BEAN002,2025-08-20,28,42.09,15,1.49,true,8,2,excelsa (rare),jamaica (rare),social_media (occasional),fall
+512,ENG002,CUST005,BEAN008,2025-11-27,42,18.25,6,25.19,false,7,0,arabica (frequent),hawaii (rare),website (frequent),fall
+376,ENG006,CUST007,BEAN002,2025-06-11,0,0,12,2.13,false,11,0,arabica (frequent),colombia (frequent),mobile_app (common),summer
+213,ENG001,CUST008,BEAN006,2025-08-04,17,19.94,0,0,false,18,5,arabica (frequent),brazil (frequent),in_store (rare),fall
+389,ENG002,CUST003,BEAN005,2025-07-27,14,24.55,6,0,false,14,1,excelsa (rare),ethiopia (common),social_media (occasional),fall
+1077,ENG002,CUST004,BEAN004,2025-09-12,24,23.71,6,14.67,true,4,0,arabica (frequent),yemen (very rare),website (frequent),winter
+573,ENG007,CUST005,BEAN008,2025-05-19,25,34.1,7,11.88,true,0,5,excelsa (rare),yemen (very rare),in_store (rare),fall
+1188,ENG003,CUST007,BEAN004,2025-05-29,23,62.29,0,25.64,true,15,2,excelsa (rare),colombia (frequent),website (frequent),winter
+1194,ENG002,CUST003,BEAN008,2026-01-08,23,0,1,15.71,false,4,2,blend (common),colombia (frequent),in_store (rare),fall
+892,ENG004,CUST001,BEAN003,2025-06-15,0,49.13,9,16.51,true,2,0,excelsa (rare),hawaii (rare),in_store (rare),fall
+1151,ENG001,CUST008,BEAN004,2025-05-21,24,46.78,15,13.17,true,0,4,robusta (common),jamaica (rare),website (frequent),spring
+1248,ENG008,CUST003,BEAN004,2025-04-19,0,32.66,3,19.03,false,12,0,blend (common),yemen (very rare),email (common),fall
+1129,ENG007,CUST001,BEAN005,2025-06-10,0,30.33,9,24.11,false,3,0,excelsa (rare),hawaii (rare),mobile_app (common),fall
+1126,ENG004,CUST007,BEAN005,2025-04-05,0,30.49,5,20.29,true,11,0,blend (common),brazil (frequent),in_store (rare),winter
+236,ENG007,CUST001,BEAN004,2025-05-31,1,31.94,0,5.52,true,10,2,excelsa (rare),yemen (very rare),in_store (rare),summer
+816,ENG002,CUST007,BEAN002,2025-12-11,18,54.35,0,0,false,1,0,liberica (rare),yemen (very rare),social_media (occasional),fall
+1092,ENG005,CUST007,BEAN006,2025-04-10,14,33.07,2,11.18,true,6,5,robusta (common),hawaii (rare),in_store (rare),winter
+37,ENG005,CUST004,BEAN003,2025-10-17,1,3.74,3,17.19,true,13,3,blend (common),guatemala (common),social_media (occasional),winter
+523,ENG002,CUST006,BEAN006,2025-02-09,16,89.13,5,15.03,false,8,0,excelsa (rare),guatemala (common),social_media (occasional),spring
+65,ENG006,CUST002,BEAN007,2025-03-22,0,6.44,4,26.09,false,3,2,excelsa (rare),jamaica (rare),social_media (occasional),fall
+964,ENG003,CUST004,BEAN002,2025-08-29,23,29.83,6,16.31,true,10,5,arabica (frequent),guatemala (common),social_media (occasional),fall
+1205,ENG008,CUST002,BEAN005,2025-03-08,25,31.12,8,7.97,true,8,2,blend (common),hawaii (rare),in_store (rare),winter
+578,ENG002,CUST003,BEAN005,2025-09-05,9,57.66,3,18.64,true,4,2,excelsa (rare),yemen (very rare),social_media (occasional),spring
+186,ENG005,CUST008,BEAN005,2025-02-03,11,46.12,2,7.29,true,1,1,liberica (rare),yemen (very rare),website (frequent),spring
+686,ENG004,CUST006,BEAN007,2025-09-16,0,15.92,7,12.41,true,19,3,blend (common),guatemala (common),social_media (occasional),spring
+1148,ENG006,CUST008,BEAN005,2025-11-10,3,28.69,7,5.1,false,12,2,arabica (frequent),brazil (frequent),social_media (occasional),spring
+843,ENG007,CUST003,BEAN005,2025-11-08,15,30.72,0,4.68,true,17,3,blend (common),jamaica (rare),mobile_app (common),fall
+1231,ENG004,CUST007,BEAN002,2025-12-14,6,7.16,5,11.51,false,7,4,liberica (rare),brazil (frequent),website (frequent),fall
+386,ENG001,CUST007,BEAN005,2025-05-21,44,25.45,8,18.74,true,4,3,arabica (frequent),hawaii (rare),in_store (rare),summer
+1270,ENG008,CUST006,BEAN004,2025-03-15,17,0,0,8.64,true,7,1,robusta (common),hawaii (rare),mobile_app (common),fall
+1284,ENG007,CUST004,BEAN002,2025-08-22,8,0.25,4,5.51,true,11,2,excelsa (rare),hawaii (rare),mobile_app (common),fall
+1175,ENG004,CUST002,BEAN003,2025-02-27,11,36.96,7,0,false,12,0,excelsa (rare),colombia (frequent),in_store (rare),spring
+282,ENG003,CUST003,BEAN003,2025-11-05,7,48.61,6,20.79,true,6,1,excelsa (rare),hawaii (rare),website (frequent),summer
+1081,ENG001,CUST007,BEAN006,2025-12-14,8,17.8,4,16.9,false,1,7,blend (common),brazil (frequent),website (frequent),summer
+627,ENG002,CUST002,BEAN003,2025-10-03,12,36.31,6,11.3,true,7,0,arabica (frequent),yemen (very rare),email (common),spring
+432,ENG008,CUST001,BEAN002,2025-07-29,19,34.28,6,0,false,9,5,arabica (frequent),yemen (very rare),mobile_app (common),fall
+956,ENG004,CUST006,BEAN008,2025-02-17,20,27.79,27,0,false,7,4,liberica (rare),hawaii (rare),in_store (rare),summer
+728,ENG004,CUST003,BEAN007,2025-08-01,0,29.71,0,11.05,true,5,0,blend (common),hawaii (rare),email (common),winter
+477,ENG003,CUST007,BEAN002,2025-08-08,19,44.06,5,17.54,true,11,0,arabica (frequent),guatemala (common),mobile_app (common),spring
+371,ENG006,CUST004,BEAN008,2025-08-11,20,49.08,13,27.6,false,9,4,liberica (rare),hawaii (rare),email (common),winter
+929,ENG004,CUST008,BEAN007,2025-02-04,0,0,5,0.03,true,9,0,arabica (frequent),brazil (frequent),social_media (occasional),fall
+442,ENG007,CUST002,BEAN005,2025-08-17,44,15.49,8,9.48,false,6,2,arabica (frequent),brazil (frequent),website (frequent),summer
+878,ENG005,CUST007,BEAN002,2025-09-26,0,64.86,0,16.45,false,9,1,arabica (frequent),hawaii (rare),in_store (rare),fall
+430,ENG006,CUST008,BEAN002,2025-02-12,9,64.47,6,12.68,false,0,4,liberica (rare),colombia (frequent),mobile_app (common),fall
+311,ENG004,CUST007,BEAN003,2025-05-31,10,2.05,0,14.24,true,1,2,liberica (rare),yemen (very rare),social_media (occasional),summer
+737,ENG007,CUST004,BEAN003,2025-05-05,55,35.34,4,21.74,true,11,0,blend (common),guatemala (common),website (frequent),fall
+104,ENG005,CUST003,BEAN003,2025-12-15,0,0,19,17.83,false,3,4,blend (common),colombia (frequent),social_media (occasional),fall
+1240,ENG004,CUST002,BEAN001,2025-02-25,2,24.73,6,11.75,true,9,1,liberica (rare),jamaica (rare),in_store (rare),spring
+301,ENG003,CUST007,BEAN007,2025-06-22,0,59.93,9,22.29,false,5,0,blend (common),yemen (very rare),in_store (rare),summer
+911,ENG005,CUST006,BEAN002,2025-05-26,18,14.52,2,27.91,false,10,3,excelsa (rare),guatemala (common),email (common),fall
+897,ENG006,CUST006,BEAN002,2025-01-19,14,3.75,11,0,true,4,5,robusta (common),hawaii (rare),mobile_app (common),fall
+92,ENG004,CUST008,BEAN004,2025-08-07,20,38.04,0,7.22,false,8,1,arabica (frequent),yemen (very rare),website (frequent),summer
+548,ENG003,CUST003,BEAN001,2025-10-09,0,7.25,4,20.02,true,7,1,robusta (common),hawaii (rare),email (common),spring
+1283,ENG004,CUST001,BEAN001,2025-08-24,52,16.89,6,43.71,false,7,0,robusta (common),colombia (frequent),website (frequent),spring
+426,ENG005,CUST005,BEAN008,2025-04-28,51,51.81,4,9.53,true,6,6,blend (common),hawaii (rare),email (common),spring
+1014,ENG003,CUST003,BEAN003,2025-09-26,7,7.75,2,8.88,false,7,0,excelsa (rare),colombia (frequent),mobile_app (common),summer
+718,ENG002,CUST008,BEAN002,2025-02-22,28,0,1,0,true,6,2,robusta (common),yemen (very rare),website (frequent),winter
+590,ENG007,CUST008,BEAN004,2025-05-10,0,16.89,0,17.9,false,10,0,blend (common),ethiopia (common),social_media (occasional),summer
+613,ENG007,CUST005,BEAN007,2025-02-01,17,22.13,9,16.21,true,10,2,arabica (frequent),hawaii (rare),in_store (rare),summer
+91,ENG002,CUST005,BEAN002,2025-11-15,10,39.23,0,25.39,true,8,1,excelsa (rare),colombia (frequent),email (common),winter
+944,ENG003,CUST002,BEAN008,2025-03-12,8,71.01,10,14.95,true,6,5,liberica (rare),hawaii (rare),mobile_app (common),fall
+791,ENG006,CUST001,BEAN005,2026-01-01,7,42.81,0,19.58,false,7,3,blend (common),yemen (very rare),email (common),spring
+12,ENG008,CUST007,BEAN007,2025-04-05,0,18.59,5,0,false,7,2,blend (common),jamaica (rare),email (common),spring
+1176,ENG008,CUST006,BEAN002,2025-10-29,11,43.85,9,14.01,true,0,7,arabica (frequent),guatemala (common),social_media (occasional),spring
+241,ENG002,CUST005,BEAN004,2025-02-19,4,44.2,3,5.96,false,2,0,excelsa (rare),hawaii (rare),email (common),winter
+183,ENG006,CUST008,BEAN006,2025-04-21,0,17.13,8,21.43,false,8,4,arabica (frequent),jamaica (rare),in_store (rare),fall
+812,ENG003,CUST004,BEAN006,2025-08-18,0,0.16,0,7.83,true,9,2,blend (common),hawaii (rare),in_store (rare),spring
+1276,ENG008,CUST004,BEAN008,2025-11-08,15,36.81,12,0,false,9,3,liberica (rare),brazil (frequent),mobile_app (common),summer
+1060,ENG004,CUST006,BEAN008,2025-03-01,9,16.78,7,19.01,false,8,8,blend (common),guatemala (common),mobile_app (common),summer
+494,ENG004,CUST008,BEAN003,2025-12-13,3,23.14,0,27.59,false,6,2,excelsa (rare),yemen (very rare),website (frequent),fall
+1158,ENG005,CUST008,BEAN006,2025-07-14,54,70.8,15,17.18,true,8,1,liberica (rare),yemen (very rare),in_store (rare),summer
+182,ENG008,CUST004,BEAN008,2025-11-17,29,35.1,0,6.99,true,10,2,blend (common),colombia (frequent),website (frequent),winter
+1064,ENG001,CUST005,BEAN002,2025-01-19,47,20.66,8,12.35,false,6,1,arabica (frequent),hawaii (rare),in_store (rare),fall
+160,ENG001,CUST002,BEAN001,2025-11-03,0,98.31,1,17.1,false,0,11,liberica (rare),ethiopia (common),website (frequent),fall
+1095,ENG004,CUST001,BEAN003,2025-02-26,40,44.83,18,12.36,true,21,8,liberica (rare),ethiopia (common),social_media (occasional),winter
+1296,ENG002,CUST004,BEAN001,2025-09-15,0,4.89,1,16.66,false,13,0,excelsa (rare),guatemala (common),social_media (occasional),fall
+554,ENG006,CUST001,BEAN005,2025-03-14,18,19,1,15.51,false,7,1,robusta (common),brazil (frequent),social_media (occasional),spring
+173,ENG002,CUST001,BEAN002,2026-01-03,23,9.02,0,7.16,false,7,2,blend (common),hawaii (rare),website (frequent),fall
+1046,ENG002,CUST004,BEAN004,2025-08-26,0,74.14,12,16.87,true,11,5,arabica (frequent),hawaii (rare),website (frequent),fall
+1170,ENG005,CUST004,BEAN008,2025-04-30,45,0,10,7.53,false,5,3,liberica (rare),yemen (very rare),email (common),winter
+184,ENG002,CUST005,BEAN003,2025-03-27,6,61.36,7,29.94,true,7,0,robusta (common),jamaica (rare),email (common),fall
+675,ENG004,CUST001,BEAN008,2025-03-20,17,6.84,11,15.3,true,8,0,robusta (common),ethiopia (common),in_store (rare),spring
+986,ENG001,CUST007,BEAN004,2025-05-22,0,36.84,3,8.43,false,26,0,liberica (rare),yemen (very rare),in_store (rare),fall
+601,ENG007,CUST004,BEAN005,2025-08-27,31,63.02,0,20.53,true,8,1,liberica (rare),guatemala (common),in_store (rare),fall
+746,ENG002,CUST003,BEAN003,2026-01-07,14,20.84,7,24.12,false,8,3,excelsa (rare),hawaii (rare),social_media (occasional),spring
+534,ENG001,CUST007,BEAN002,2025-02-06,4,2.61,15,8.3,true,5,3,liberica (rare),jamaica (rare),mobile_app (common),winter
+763,ENG005,CUST008,BEAN003,2025-03-01,15,43.37,7,15.38,true,15,2,arabica (frequent),ethiopia (common),mobile_app (common),spring
+962,ENG006,CUST002,BEAN002,2025-03-28,0,83.01,0,0.26,true,9,1,robusta (common),yemen (very rare),in_store (rare),winter
+1215,ENG006,CUST007,BEAN003,2025-06-21,64,0,0,17.92,true,5,1,blend (common),ethiopia (common),email (common),winter
+481,ENG008,CUST003,BEAN007,2025-02-08,0,49.81,7,0.11,false,12,3,robusta (common),jamaica (rare),mobile_app (common),winter
+828,ENG007,CUST004,BEAN001,2025-08-10,0,69.23,6,33.8,false,16,1,arabica (frequent),guatemala (common),mobile_app (common),spring
+1073,ENG002,CUST008,BEAN004,2025-08-06,35,54.06,5,27.78,true,7,11,robusta (common),hawaii (rare),mobile_app (common),fall
+817,ENG002,CUST004,BEAN005,2025-08-31,7,1.39,3,25.08,false,8,0,robusta (common),guatemala (common),email (common),summer
+1239,ENG006,CUST002,BEAN003,2025-08-27,31,71.18,23,14.21,true,10,3,arabica (frequent),hawaii (rare),social_media (occasional),fall
+367,ENG004,CUST001,BEAN002,2025-11-08,30,45.36,6,2.71,true,6,0,blend (common),guatemala (common),website (frequent),winter
+88,ENG007,CUST004,BEAN007,2025-10-02,11,34.91,8,10.49,true,6,4,liberica (rare),colombia (frequent),in_store (rare),spring
+1003,ENG004,CUST001,BEAN006,2025-11-09,26,46.78,13,3.92,true,4,1,liberica (rare),guatemala (common),in_store (rare),summer
+445,ENG004,CUST006,BEAN006,2025-06-20,5,43.86,9,29.99,true,14,7,blend (common),hawaii (rare),in_store (rare),winter
+1013,ENG008,CUST005,BEAN006,2025-12-05,22,16,13,6.76,true,14,0,blend (common),hawaii (rare),mobile_app (common),winter
+113,ENG001,CUST002,BEAN004,2025-05-26,41,39.99,10,6.85,true,5,4,arabica (frequent),colombia (frequent),social_media (occasional),winter
+1000,ENG004,CUST005,BEAN003,2025-07-15,5,30.46,1,8.08,true,7,2,arabica (frequent),guatemala (common),social_media (occasional),winter
+331,ENG006,CUST004,BEAN005,2025-07-18,0,39.16,6,0,true,10,2,excelsa (rare),ethiopia (common),in_store (rare),fall
+306,ENG005,CUST007,BEAN008,2025-08-29,21,53.74,8,16.64,true,2,4,robusta (common),jamaica (rare),social_media (occasional),summer
+579,ENG001,CUST008,BEAN001,2025-07-31,5,0,3,14.86,true,6,1,excelsa (rare),jamaica (rare),email (common),spring
+64,ENG007,CUST003,BEAN008,2025-10-15,14,35.39,0,0,true,7,1,liberica (rare),yemen (very rare),website (frequent),fall
+203,ENG001,CUST007,BEAN001,2025-09-07,3,23.03,10,19.24,false,8,0,excelsa (rare),hawaii (rare),mobile_app (common),winter
+1089,ENG008,CUST005,BEAN008,2025-07-07,0,59.8,12,14.86,true,8,4,excelsa (rare),guatemala (common),social_media (occasional),fall
+970,ENG005,CUST007,BEAN006,2025-09-03,9,9.45,2,0,true,8,4,liberica (rare),jamaica (rare),email (common),spring
+1132,ENG002,CUST008,BEAN002,2026-01-12,9,3.23,3,23.68,false,8,1,liberica (rare),yemen (very rare),website (frequent),spring
+584,ENG007,CUST006,BEAN004,2025-09-08,25,12.56,6,19.76,true,11,3,arabica (frequent),yemen (very rare),email (common),fall
+1080,ENG001,CUST008,BEAN006,2025-04-09,19,34.96,0,7.54,false,5,0,liberica (rare),ethiopia (common),social_media (occasional),fall
+566,ENG005,CUST005,BEAN008,2025-10-28,7,37.43,7,16.79,true,10,3,blend (common),jamaica (rare),email (common),winter
+1163,ENG008,CUST007,BEAN002,2026-01-14,0,46,3,10.29,false,7,3,blend (common),brazil (frequent),mobile_app (common),spring
+139,ENG007,CUST004,BEAN002,2025-12-19,21,17.7,4,16.9,true,14,3,arabica (frequent),colombia (frequent),website (frequent),fall
+1241,ENG005,CUST008,BEAN006,2025-07-15,9,39.07,6,27.44,false,13,3,robusta (common),brazil (frequent),website (frequent),spring
+831,ENG005,CUST005,BEAN006,2025-01-25,18,19.35,8,25.31,false,3,2,liberica (rare),guatemala (common),in_store (rare),spring
+340,ENG003,CUST006,BEAN007,2025-09-30,23,50.41,11,15.1,false,1,4,excelsa (rare),hawaii (rare),social_media (occasional),spring
+300,ENG003,CUST002,BEAN006,2025-12-02,26,0,7,34.6,false,4,1,arabica (frequent),jamaica (rare),email (common),fall
+491,ENG008,CUST008,BEAN005,2026-01-11,29,11.88,0,10.6,false,3,1,arabica (frequent),guatemala (common),email (common),fall
+482,ENG008,CUST007,BEAN002,2025-11-24,2,50.49,3,12.07,true,6,5,excelsa (rare),colombia (frequent),in_store (rare),spring
+874,ENG003,CUST004,BEAN001,2025-07-24,29,37.57,2,26.1,true,7,0,arabica (frequent),brazil (frequent),social_media (occasional),spring
+206,ENG005,CUST005,BEAN002,2025-02-03,0,59.86,4,9.42,true,6,2,excelsa (rare),colombia (frequent),website (frequent),winter
+1017,ENG007,CUST002,BEAN002,2025-09-04,44,33.73,0,20.25,false,7,4,liberica (rare),ethiopia (common),social_media (occasional),summer
+1199,ENG003,CUST005,BEAN002,2025-12-26,14,66.59,7,16.77,false,6,0,robusta (common),colombia (frequent),website (frequent),summer
+460,ENG006,CUST003,BEAN005,2025-12-31,0,12.87,7,11.94,false,9,0,arabica (frequent),jamaica (rare),website (frequent),fall
+1275,ENG002,CUST007,BEAN006,2025-01-23,14,43.22,4,40.13,true,11,0,robusta (common),jamaica (rare),mobile_app (common),spring
+588,ENG002,CUST002,BEAN005,2025-04-29,13,47.44,5,0.73,true,3,2,robusta (common),yemen (very rare),website (frequent),fall
+606,ENG001,CUST003,BEAN004,2025-12-22,0,3.56,4,21.94,true,11,4,liberica (rare),hawaii (rare),social_media (occasional),fall
+591,ENG002,CUST001,BEAN002,2025-10-29,0,25.65,1,7.93,true,8,2,robusta (common),yemen (very rare),email (common),summer
+1186,ENG002,CUST005,BEAN007,2025-04-29,24,4.27,0,0,true,1,1,excelsa (rare),yemen (very rare),website (frequent),spring
+305,ENG004,CUST005,BEAN008,2025-05-21,22,19.61,0,22.74,true,5,10,arabica (frequent),ethiopia (common),mobile_app (common),spring
+219,ENG002,CUST003,BEAN002,2025-10-23,9,18.47,4,15.08,false,9,1,liberica (rare),ethiopia (common),in_store (rare),fall
+86,ENG002,CUST001,BEAN008,2025-06-22,15,3.4,1,31.85,false,9,0,excelsa (rare),hawaii (rare),website (frequent),spring
+1255,ENG003,CUST008,BEAN003,2025-05-05,36,43.51,3,21.51,true,9,6,robusta (common),hawaii (rare),website (frequent),spring
+969,ENG003,CUST007,BEAN007,2025-08-30,0,0,1,22.71,false,12,0,liberica (rare),hawaii (rare),mobile_app (common),summer
+218,ENG001,CUST001,BEAN002,2025-04-13,2,28.98,1,9.99,false,5,5,robusta (common),guatemala (common),website (frequent),fall
+764,ENG002,CUST005,BEAN005,2025-02-20,55,34.38,2,29.4,false,6,1,robusta (common),brazil (frequent),email (common),fall
+832,ENG002,CUST004,BEAN002,2025-04-07,9,64.32,7,17.9,true,0,3,liberica (rare),hawaii (rare),in_store (rare),spring
+1047,ENG002,CUST005,BEAN005,2025-02-04,10,3,5,38.15,true,11,2,arabica (frequent),colombia (frequent),email (common),summer
+1273,ENG001,CUST002,BEAN006,2025-03-25,36,24.41,7,22.87,true,4,0,excelsa (rare),brazil (frequent),in_store (rare),spring
+572,ENG008,CUST004,BEAN003,2025-12-09,66,44.35,3,30.28,false,5,2,excelsa (rare),hawaii (rare),email (common),summer
+1086,ENG004,CUST006,BEAN006,2025-10-13,0,6.58,2,14.43,false,5,0,arabica (frequent),yemen (very rare),website (frequent),fall
+79,ENG001,CUST003,BEAN001,2025-02-15,0,9.55,0,25.64,true,11,3,excelsa (rare),colombia (frequent),mobile_app (common),fall
+31,ENG006,CUST008,BEAN003,2025-08-24,60,8.17,0,8.71,false,22,2,excelsa (rare),brazil (frequent),mobile_app (common),spring
+401,ENG004,CUST005,BEAN003,2025-12-18,29,34.36,15,6.91,false,7,0,excelsa (rare),hawaii (rare),website (frequent),winter
+715,ENG001,CUST007,BEAN007,2025-02-15,14,38.99,8,27.39,false,2,1,robusta (common),yemen (very rare),email (common),fall
+1107,ENG004,CUST008,BEAN006,2025-08-26,20,28.29,9,16.61,false,8,0,liberica (rare),jamaica (rare),email (common),fall
+7,ENG004,CUST001,BEAN007,2025-06-14,0,72.68,7,6.73,false,0,2,blend (common),yemen (very rare),in_store (rare),spring
+1287,ENG001,CUST002,BEAN001,2025-02-20,52,1.09,3,29.02,false,10,2,liberica (rare),yemen (very rare),mobile_app (common),summer
+1206,ENG003,CUST007,BEAN007,2025-12-02,22,47.11,5,0,false,6,11,blend (common),ethiopia (common),email (common),fall
+761,ENG007,CUST007,BEAN004,2025-07-17,26,51.43,0,12.63,false,9,2,blend (common),ethiopia (common),email (common),spring
+334,ENG003,CUST001,BEAN007,2025-10-17,21,25.78,2,33.03,true,2,0,excelsa (rare),guatemala (common),in_store (rare),winter
+378,ENG005,CUST008,BEAN002,2025-09-27,9,65.4,9,7.67,true,7,1,liberica (rare),brazil (frequent),mobile_app (common),summer
+167,ENG006,CUST003,BEAN001,2025-03-10,22,0,4,17.2,true,13,3,blend (common),colombia (frequent),in_store (rare),winter
+1137,ENG004,CUST003,BEAN002,2025-08-15,43,100,4,23.77,false,7,4,robusta (common),ethiopia (common),email (common),summer
+232,ENG005,CUST008,BEAN005,2025-01-17,25,15.52,7,24.65,true,1,0,robusta (common),jamaica (rare),mobile_app (common),spring
+942,ENG004,CUST001,BEAN008,2025-03-27,26,37.55,1,0,false,3,1,blend (common),yemen (very rare),in_store (rare),summer
+974,ENG007,CUST002,BEAN005,2025-10-02,11,35.9,1,27.86,false,0,1,liberica (rare),jamaica (rare),mobile_app (common),fall
+1118,ENG003,CUST004,BEAN003,2025-03-16,12,28.34,6,28.31,true,3,1,arabica (frequent),jamaica (rare),mobile_app (common),fall
+532,ENG004,CUST003,BEAN008,2025-11-25,17,0,11,15.27,false,10,0,excelsa (rare),yemen (very rare),in_store (rare),fall
+543,ENG004,CUST001,BEAN004,2025-02-05,7,33.12,6,43.98,false,0,3,blend (common),yemen (very rare),website (frequent),fall
+124,ENG002,CUST008,BEAN007,2025-12-30,28,15.06,0,38.97,false,8,2,liberica (rare),yemen (very rare),mobile_app (common),spring

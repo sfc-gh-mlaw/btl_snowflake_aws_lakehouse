@@ -1,0 +1,1001 @@
+ENTITY_ID,DATE_KEY,FULL_DATE,DAY_OF_WEEK_NAME,WEEK_OF_YEAR,MONTH_NUMBER,MONTH_NAME,QUARTER_NUMBER,SEASON_NAME,YEAR_NUMBER,IS_HOLIDAY_FLAG,COFFEE_SEASON_TYPE,HOLIDAY,SEASON,SEASONAL,IS_WEEKEND,FISCAL_QUARTER,COFFEE_HARVEST_SEASON
+1102,20240315,2025-11-19,Friday,27,6,September,3,Fall,2024,N,shoulder,Memorial Day,Spring,Low Season,Y,4,Africa Harvest
+767,20240315,2025-07-13,Wednesday,32,5,December,0,Fall,2025,Y,peak,Black Friday,Fall,Off Season,Y,1,South America Harvest
+69,20231201,2025-09-26,Monday,4,11,March,2,Fall,2023,N,off-season,Christmas,Summer,Peak Season,N,2,Asia Pacific Harvest
+1190,20240102,2025-03-20,Thursday,4,6,December,3,Spring,2023,Y,peak,None,Spring,High Season,Y,3,Africa Harvest
+616,20240701,2025-04-18,Tuesday,27,3,May,0,Winter,2025,N,shoulder,None,Winter,High Season,N,4,Asia Pacific Harvest
+1245,20240102,2025-09-16,Saturday,11,10,September,2,Summer,2025,Y,off-season,Independence Day,Winter,Peak Season,N,3,Africa Harvest
+519,20231201,2025-08-16,Wednesday,11,8,July,1,Spring,2025,N,peak,Valentine's Day,Summer,High Season,Y,2,Central America Harvest
+976,20241031,2025-03-19,Saturday,0,4,March,2,Spring,2023,N,peak,Independence Day,Summer,Low Season,N,8,South America Harvest
+546,20241031,2025-03-19,Sunday,3,5,August,4,Fall,2025,N,peak,New Year's Day,Fall,High Season,N,2,Off Harvest
+1067,20240101,2026-01-06,Friday,0,8,February,3,Fall,2023,Y,shoulder,Independence Day,Summer,Peak Season,Y,3,South America Harvest
+75,20241225,2025-02-14,Wednesday,47,23,April,2,Spring,2025,N,off-season,Independence Day,Summer,Peak Season,Y,2,Asia Pacific Harvest
+1285,20240701,2025-04-10,Monday,3,3,October,3,Fall,2023,Y,peak,Independence Day,Fall,High Season,N,1,Africa Harvest
+486,20231201,2025-07-19,Sunday,40,0,February,2,Summer,2025,Y,off-season,Christmas,Winter,Off Season,N,1,Asia Pacific Harvest
+862,20231201,2025-08-28,Monday,16,2,March,2,Summer,2024,N,shoulder,Thanksgiving,Fall,Low Season,Y,0,Asia Pacific Harvest
+596,20241225,2025-08-13,Tuesday,30,10,December,6,Spring,2025,N,shoulder,Valentine's Day,Winter,Off Season,Y,9,Central America Harvest
+348,20240825,2025-05-04,Wednesday,12,5,January,6,Fall,2023,Y,off-season,Valentine's Day,Summer,High Season,Y,2,Africa Harvest
+986,20240701,2025-04-05,Tuesday,9,13,April,5,Fall,2024,Y,shoulder,Black Friday,Winter,Low Season,N,3,South America Harvest
+1105,20240102,2025-11-07,Thursday,22,4,September,2,Spring,2023,Y,peak,None,Winter,Off Season,Y,4,Off Harvest
+518,20240825,2025-02-05,Thursday,27,2,August,3,Winter,2025,Y,shoulder,Christmas,Spring,Off Season,N,3,Central America Harvest
+929,20231201,2025-04-17,Wednesday,0,0,May,3,Fall,2023,N,peak,Memorial Day,Summer,Off Season,N,5,Off Harvest
+1133,20241225,2025-08-27,Friday,21,1,July,2,Winter,2024,Y,shoulder,Thanksgiving,Spring,Low Season,N,1,Off Harvest
+244,20240701,2025-07-20,Tuesday,0,6,June,2,Winter,2024,Y,peak,Christmas,Winter,High Season,N,2,Off Harvest
+1249,20231201,2025-08-04,Friday,2,0,November,3,Summer,2025,N,peak,Black Friday,Spring,High Season,N,4,Central America Harvest
+152,20240102,2025-02-16,Saturday,0,16,November,2,Winter,2023,Y,shoulder,Easter,Summer,Peak Season,Y,0,Off Harvest
+1122,20240825,2025-03-01,Tuesday,22,6,May,0,Spring,2023,N,shoulder,New Year's Day,Fall,Peak Season,N,2,Central America Harvest
+382,20241225,2025-04-09,Monday,13,3,January,2,Fall,2024,Y,off-season,Thanksgiving,Fall,Peak Season,N,2,Off Harvest
+608,20231201,2025-11-01,Saturday,0,2,September,1,Fall,2024,N,off-season,Easter,Summer,Peak Season,N,2,Off Harvest
+126,20240825,2025-12-18,Friday,38,3,December,3,Winter,2023,N,peak,Valentine's Day,Summer,Peak Season,Y,1,Off Harvest
+1185,20240101,2025-04-30,Monday,34,6,November,3,Fall,2024,N,off-season,Easter,Winter,Peak Season,Y,0,South America Harvest
+627,20240101,2025-12-13,Sunday,46,11,July,7,Winter,2023,Y,peak,Independence Day,Fall,Peak Season,N,0,Africa Harvest
+429,20241225,2025-07-20,Wednesday,86,5,August,3,Winter,2023,N,off-season,Memorial Day,Spring,Low Season,N,0,South America Harvest
+1206,20240102,2025-11-14,Thursday,26,9,March,3,Fall,2023,Y,peak,Labor Day,Winter,Off Season,Y,1,South America Harvest
+1042,20240701,2025-06-24,Friday,28,8,October,3,Fall,2024,N,shoulder,New Year's Day,Fall,Low Season,N,2,South America Harvest
+1186,20240701,2025-11-12,Tuesday,40,8,August,2,Fall,2023,N,shoulder,Christmas,Spring,Off Season,Y,3,Africa Harvest
+520,20240825,2025-12-13,Wednesday,15,2,March,3,Spring,2025,Y,off-season,Christmas,Summer,Off Season,N,2,Central America Harvest
+566,20240315,2025-09-28,Wednesday,24,4,June,3,Fall,2024,N,peak,Black Friday,Spring,Low Season,N,1,Central America Harvest
+33,20240825,2025-10-26,Thursday,29,13,January,1,Spring,2024,Y,peak,Independence Day,Fall,Low Season,Y,2,Central America Harvest
+512,20240701,2025-05-31,Wednesday,0,5,February,1,Spring,2024,Y,shoulder,Memorial Day,Summer,Off Season,Y,1,Central America Harvest
+1041,20241225,2025-05-12,Monday,27,7,November,4,Fall,2024,Y,shoulder,Independence Day,Fall,Off Season,N,3,Africa Harvest
+1254,20241225,2025-11-23,Monday,42,9,June,2,Winter,2025,Y,shoulder,Easter,Summer,Peak Season,N,0,Asia Pacific Harvest
+402,20240101,2025-09-13,Sunday,27,5,August,0,Winter,2023,Y,off-season,Christmas,Spring,Low Season,Y,3,Asia Pacific Harvest
+1093,20231201,2025-06-26,Wednesday,46,0,November,0,Spring,2024,N,shoulder,Independence Day,Fall,Low Season,Y,2,South America Harvest
+403,20240102,2025-02-25,Wednesday,44,8,May,4,Fall,2025,Y,off-season,Independence Day,Fall,Low Season,Y,4,South America Harvest
+491,20241031,2025-04-11,Wednesday,48,10,September,3,Fall,2023,Y,peak,Independence Day,Summer,Off Season,Y,4,Central America Harvest
+563,20241225,2025-06-07,Sunday,5,10,August,5,Fall,2024,N,shoulder,None,Spring,Low Season,N,6,Off Harvest
+995,20240315,2025-04-29,Tuesday,27,7,September,4,Fall,2024,N,off-season,Thanksgiving,Spring,High Season,N,3,South America Harvest
+754,20240101,2025-07-31,Tuesday,14,6,January,3,Spring,2024,N,shoulder,Easter,Fall,High Season,Y,8,Off Harvest
+677,20241225,2025-05-22,Wednesday,22,4,September,0,Spring,2025,Y,peak,Memorial Day,Summer,Low Season,N,3,Central America Harvest
+447,20241225,2025-07-25,Saturday,39,19,September,3,Summer,2025,Y,off-season,None,Summer,Off Season,N,3,Asia Pacific Harvest
+1163,20240701,2025-11-04,Thursday,16,3,June,4,Spring,2023,N,peak,Christmas,Spring,Peak Season,N,3,Asia Pacific Harvest
+305,20240825,2025-03-06,Monday,27,15,May,4,Summer,2024,Y,shoulder,New Year's Day,Winter,Low Season,Y,3,Off Harvest
+1048,20240825,2026-01-01,Thursday,36,9,May,4,Spring,2024,N,peak,Labor Day,Summer,Peak Season,Y,2,Africa Harvest
+435,20240701,2025-04-01,Wednesday,30,11,September,0,Winter,2024,Y,shoulder,Labor Day,Summer,Off Season,N,3,Off Harvest
+606,20241031,2025-09-28,Sunday,0,9,May,3,Fall,2025,N,shoulder,Labor Day,Summer,Low Season,Y,2,Asia Pacific Harvest
+62,20240315,2025-01-27,Sunday,43,12,April,0,Summer,2023,N,off-season,Black Friday,Fall,Peak Season,Y,3,South America Harvest
+586,20240701,2025-09-28,Sunday,34,6,February,3,Spring,2023,N,shoulder,Easter,Fall,Peak Season,Y,1,Central America Harvest
+79,20240101,2025-04-29,Friday,61,8,January,4,Spring,2023,Y,shoulder,Black Friday,Fall,Peak Season,Y,3,Central America Harvest
+114,20240315,2025-06-01,Thursday,0,11,April,2,Summer,2023,Y,peak,Memorial Day,Summer,High Season,N,0,Asia Pacific Harvest
+462,20240315,2025-08-26,Saturday,14,9,May,2,Summer,2024,N,off-season,Christmas,Winter,High Season,N,2,Africa Harvest
+298,20240315,2025-11-10,Saturday,32,16,April,1,Summer,2023,N,shoulder,Labor Day,Fall,High Season,N,3,Off Harvest
+386,20231201,2025-08-26,Wednesday,66,0,January,1,Fall,2025,N,off-season,New Year's Day,Winter,Off Season,N,2,Off Harvest
+160,20240101,2025-05-14,Thursday,35,4,August,0,Winter,2024,N,shoulder,Memorial Day,Summer,Off Season,N,2,Asia Pacific Harvest
+857,20231201,2025-02-07,Friday,39,7,January,2,Fall,2023,Y,shoulder,Easter,Summer,Off Season,Y,7,Off Harvest
+118,20240101,2025-03-13,Saturday,58,3,April,3,Summer,2025,Y,shoulder,Christmas,Spring,Off Season,N,3,South America Harvest
+1211,20231201,2025-10-18,Monday,12,6,December,3,Summer,2025,Y,shoulder,Black Friday,Spring,Off Season,N,1,Off Harvest
+501,20231201,2025-12-31,Saturday,40,7,April,3,Winter,2023,N,peak,None,Winter,High Season,Y,2,Asia Pacific Harvest
+146,20240101,2026-01-13,Tuesday,50,1,September,0,Fall,2024,Y,off-season,Labor Day,Spring,High Season,N,1,Central America Harvest
+469,20240315,2025-05-12,Sunday,40,10,December,3,Summer,2024,N,peak,Easter,Fall,Peak Season,Y,1,Central America Harvest
+1078,20240101,2025-09-04,Thursday,25,0,November,3,Spring,2025,N,off-season,Easter,Summer,Peak Season,N,2,Africa Harvest
+385,20241225,2025-01-29,Wednesday,20,7,April,1,Winter,2023,N,off-season,Christmas,Fall,Low Season,N,2,South America Harvest
+730,20240701,2025-09-09,Wednesday,29,7,September,0,Winter,2025,Y,shoulder,None,Winter,Low Season,N,0,Central America Harvest
+993,20240101,2025-12-15,Tuesday,8,13,June,1,Spring,2024,N,off-season,New Year's Day,Winter,Peak Season,N,4,Off Harvest
+834,20241031,2025-03-05,Monday,0,19,November,2,Fall,2024,Y,off-season,Valentine's Day,Spring,High Season,N,1,Africa Harvest
+829,20231201,2025-10-14,Tuesday,21,9,January,3,Winter,2025,N,shoulder,Black Friday,Fall,Peak Season,Y,3,Central America Harvest
+1158,20241031,2025-09-20,Friday,28,14,May,3,Fall,2023,N,off-season,Christmas,Winter,Peak Season,N,3,Central America Harvest
+688,20240315,2025-09-19,Thursday,26,0,March,3,Summer,2025,Y,peak,New Year's Day,Winter,High Season,Y,3,South America Harvest
+283,20240825,2025-04-27,Monday,33,5,March,3,Spring,2023,Y,off-season,Thanksgiving,Fall,High Season,N,4,Africa Harvest
+636,20241225,2025-09-30,Friday,32,6,September,2,Winter,2025,Y,off-season,Black Friday,Spring,Low Season,Y,3,Central America Harvest
+651,20240701,2025-10-30,Sunday,4,12,August,4,Spring,2023,N,off-season,New Year's Day,Winter,Off Season,N,2,Asia Pacific Harvest
+361,20240102,2026-01-04,Saturday,46,8,January,1,Summer,2024,N,off-season,New Year's Day,Spring,Off Season,N,2,Asia Pacific Harvest
+966,20240825,2025-10-25,Wednesday,49,4,April,1,Fall,2023,N,shoulder,Black Friday,Spring,Low Season,Y,2,South America Harvest
+655,20231201,2025-09-12,Thursday,27,7,August,6,Fall,2023,N,peak,Labor Day,Spring,Low Season,Y,4,Asia Pacific Harvest
+380,20241225,2025-06-02,Wednesday,2,10,January,2,Spring,2023,Y,shoulder,Easter,Fall,Off Season,N,3,Central America Harvest
+49,20240825,2025-11-05,Thursday,0,7,October,1,Spring,2025,N,shoulder,Christmas,Spring,Off Season,Y,4,Asia Pacific Harvest
+1073,20240315,2025-02-02,Wednesday,36,0,November,0,Winter,2023,Y,shoulder,Labor Day,Fall,Off Season,Y,0,Asia Pacific Harvest
+302,20241031,2025-10-10,Wednesday,38,3,December,4,Summer,2023,Y,shoulder,Easter,Spring,Peak Season,Y,2,Central America Harvest
+758,20240315,2025-10-06,Tuesday,63,18,October,4,Spring,2023,Y,peak,Memorial Day,Fall,Off Season,N,0,Asia Pacific Harvest
+376,20240102,2025-01-26,Monday,22,9,March,1,Winter,2024,N,off-season,Christmas,Spring,Peak Season,Y,1,Asia Pacific Harvest
+529,20240101,2025-09-25,Sunday,38,7,May,1,Fall,2024,N,shoulder,Labor Day,Fall,Off Season,N,2,Central America Harvest
+748,20240102,2025-10-03,Saturday,0,6,May,2,Fall,2024,N,off-season,Christmas,Fall,Peak Season,Y,3,Africa Harvest
+866,20240701,2025-09-19,Thursday,0,11,March,0,Fall,2025,N,off-season,Memorial Day,Winter,Peak Season,Y,0,Africa Harvest
+1247,20240825,2025-04-04,Thursday,21,11,May,3,Winter,2025,Y,shoulder,Independence Day,Summer,Peak Season,Y,4,Central America Harvest
+686,20240701,2025-06-23,Sunday,38,3,October,2,Winter,2023,N,peak,Labor Day,Winter,High Season,Y,3,Central America Harvest
+483,20241031,2025-12-25,Wednesday,28,11,September,2,Fall,2023,N,shoulder,Valentine's Day,Fall,Low Season,N,2,Off Harvest
+1043,20240102,2025-05-24,Sunday,28,8,October,3,Summer,2023,Y,off-season,Black Friday,Winter,Peak Season,Y,0,Africa Harvest
+1071,20240315,2025-06-16,Tuesday,14,0,August,1,Winter,2023,Y,shoulder,Memorial Day,Summer,Peak Season,N,1,Africa Harvest
+864,20241225,2025-05-14,Wednesday,58,11,December,1,Summer,2023,Y,shoulder,Memorial Day,Fall,Low Season,Y,5,Asia Pacific Harvest
+1194,20241031,2025-06-07,Friday,22,6,September,4,Spring,2023,N,shoulder,Independence Day,Winter,Low Season,Y,0,South America Harvest
+602,20240102,2025-03-31,Thursday,31,6,March,3,Fall,2024,Y,shoulder,Easter,Spring,High Season,Y,0,South America Harvest
+274,20240102,2025-06-23,Wednesday,35,11,February,2,Spring,2025,Y,peak,Independence Day,Winter,Low Season,N,0,Asia Pacific Harvest
+1146,20240701,2025-09-09,Thursday,0,1,April,1,Winter,2024,N,shoulder,Labor Day,Fall,Off Season,N,5,Africa Harvest
+1025,20241225,2025-04-19,Friday,15,7,February,4,Summer,2025,N,shoulder,Labor Day,Fall,High Season,N,2,Off Harvest
+544,20240825,2025-11-05,Tuesday,26,7,December,2,Fall,2025,N,shoulder,Thanksgiving,Summer,High Season,N,3,Off Harvest
+17,20241225,2025-03-09,Friday,52,8,November,2,Summer,2023,N,shoulder,Christmas,Fall,Off Season,Y,4,Central America Harvest
+209,20240102,2025-01-26,Monday,16,5,December,4,Spring,2025,Y,shoulder,Christmas,Fall,Low Season,Y,1,Central America Harvest
+1040,20240315,2025-05-28,Tuesday,53,0,December,5,Spring,2024,N,shoulder,Memorial Day,Fall,Off Season,Y,2,South America Harvest
+991,20241031,2025-06-16,Tuesday,22,7,February,2,Fall,2025,Y,shoulder,Labor Day,Summer,Low Season,N,3,Central America Harvest
+693,20240101,2025-11-11,Sunday,0,1,November,5,Winter,2024,N,shoulder,Independence Day,Summer,High Season,N,4,Off Harvest
+620,20241031,2025-12-29,Wednesday,24,0,January,2,Fall,2024,N,peak,Valentine's Day,Summer,Peak Season,Y,2,Off Harvest
+318,20241225,2025-04-30,Tuesday,0,11,October,4,Summer,2024,N,shoulder,Easter,Winter,Off Season,Y,3,Africa Harvest
+1210,20241031,2026-01-15,Friday,58,13,June,4,Spring,2024,Y,off-season,Thanksgiving,Winter,High Season,N,3,South America Harvest
+164,20241031,2025-03-06,Sunday,69,19,August,2,Summer,2023,N,shoulder,Easter,Fall,High Season,N,3,South America Harvest
+77,20241225,2025-03-27,Saturday,50,1,June,3,Fall,2024,N,shoulder,None,Summer,Peak Season,Y,1,Africa Harvest
+276,20241031,2026-01-08,Sunday,6,8,May,2,Summer,2023,Y,shoulder,New Year's Day,Winter,Off Season,Y,1,Central America Harvest
+764,20241225,2025-12-29,Tuesday,3,2,July,2,Fall,2023,Y,peak,None,Spring,Peak Season,Y,4,Central America Harvest
+369,20240825,2025-10-18,Sunday,32,10,July,3,Summer,2025,Y,shoulder,Memorial Day,Summer,High Season,Y,5,Central America Harvest
+1,20241225,2025-05-29,Monday,13,7,June,5,Winter,2023,N,shoulder,New Year's Day,Fall,Low Season,N,4,South America Harvest
+705,20240701,2025-05-11,Saturday,28,12,March,5,Fall,2023,Y,shoulder,Memorial Day,Spring,Peak Season,Y,2,Off Harvest
+656,20240101,2025-11-09,Tuesday,30,1,February,0,Spring,2023,Y,shoulder,Christmas,Spring,Low Season,N,2,Africa Harvest
+548,20241225,2025-09-09,Monday,0,4,June,1,Fall,2025,Y,off-season,Black Friday,Spring,Low Season,N,2,South America Harvest
+884,20231201,2025-03-07,Thursday,62,0,October,1,Winter,2024,Y,peak,Thanksgiving,Fall,High Season,Y,3,Asia Pacific Harvest
+504,20240101,2025-06-04,Sunday,41,8,December,2,Summer,2024,N,shoulder,Memorial Day,Summer,Peak Season,Y,2,Central America Harvest
+743,20240825,2025-04-24,Friday,16,4,August,2,Spring,2024,Y,shoulder,Thanksgiving,Spring,Peak Season,Y,5,South America Harvest
+70,20240315,2025-08-12,Thursday,47,12,July,3,Winter,2024,N,peak,Easter,Winter,Low Season,N,3,Central America Harvest
+350,20240101,2025-05-31,Wednesday,19,4,August,3,Summer,2024,Y,shoulder,Memorial Day,Summer,Off Season,N,1,Asia Pacific Harvest
+278,20231201,2025-06-11,Saturday,34,10,July,5,Spring,2024,Y,shoulder,Black Friday,Fall,High Season,N,2,Central America Harvest
+913,20240701,2025-07-04,Wednesday,37,10,December,4,Spring,2025,N,shoulder,Labor Day,Spring,High Season,Y,1,South America Harvest
+725,20231201,2025-01-27,Sunday,0,5,September,3,Spring,2024,N,off-season,Easter,Summer,High Season,Y,2,Asia Pacific Harvest
+1274,20231201,2025-04-08,Thursday,8,9,January,4,Spring,2023,Y,peak,Thanksgiving,Spring,Low Season,N,0,Africa Harvest
+461,20241225,2025-03-16,Friday,16,0,November,0,Winter,2023,Y,off-season,Independence Day,Spring,Low Season,N,5,South America Harvest
+963,20241225,2025-05-22,Wednesday,34,8,February,2,Fall,2025,Y,peak,Thanksgiving,Summer,Peak Season,Y,3,Africa Harvest
+987,20240101,2025-08-12,Friday,13,8,August,5,Fall,2025,N,shoulder,Valentine's Day,Fall,Off Season,Y,4,Off Harvest
+1236,20240102,2025-04-10,Monday,19,0,December,3,Fall,2025,Y,peak,Thanksgiving,Fall,High Season,Y,3,Africa Harvest
+556,20240825,2025-11-10,Saturday,40,0,March,3,Winter,2023,Y,shoulder,Christmas,Spring,Low Season,N,2,Asia Pacific Harvest
+537,20241225,2025-06-13,Thursday,20,4,April,4,Winter,2023,Y,off-season,Independence Day,Winter,Off Season,N,3,Off Harvest
+999,20241225,2025-06-17,Thursday,35,13,March,2,Summer,2024,Y,off-season,New Year's Day,Fall,Off Season,N,3,Central America Harvest
+322,20241225,2025-11-01,Thursday,26,11,November,0,Spring,2025,N,peak,Christmas,Fall,Off Season,Y,2,South America Harvest
+657,20231201,2025-06-22,Monday,15,11,September,4,Summer,2025,N,off-season,Christmas,Summer,Off Season,N,4,Asia Pacific Harvest
+470,20240701,2025-07-26,Sunday,0,9,April,2,Winter,2025,Y,off-season,Independence Day,Spring,Low Season,Y,2,Central America Harvest
+82,20240825,2025-01-28,Tuesday,4,0,March,3,Winter,2023,Y,off-season,Easter,Spring,Low Season,Y,3,Africa Harvest
+379,20241225,2025-12-02,Tuesday,63,13,June,1,Fall,2023,Y,off-season,Memorial Day,Spring,Off Season,Y,2,Central America Harvest
+1062,20241031,2025-02-26,Friday,98,4,March,1,Winter,2025,Y,peak,Independence Day,Summer,Peak Season,N,5,Central America Harvest
+559,20240102,2025-01-15,Monday,49,24,June,5,Winter,2023,N,off-season,Memorial Day,Winter,Off Season,Y,1,South America Harvest
+426,20231201,2025-09-13,Friday,26,3,June,2,Spring,2025,Y,off-season,None,Fall,Low Season,N,1,Africa Harvest
+1113,20240825,2025-03-02,Wednesday,0,4,July,3,Winter,2023,Y,shoulder,Labor Day,Winter,Off Season,N,0,Africa Harvest
+631,20241031,2025-05-14,Wednesday,11,13,January,1,Summer,2023,N,peak,Black Friday,Winter,Off Season,N,2,Africa Harvest
+801,20240315,2025-06-05,Wednesday,31,0,August,3,Fall,2024,Y,shoulder,Thanksgiving,Summer,Off Season,Y,3,Off Harvest
+1054,20231201,2025-07-22,Friday,42,15,March,0,Summer,2025,N,shoulder,Easter,Fall,Low Season,Y,2,South America Harvest
+248,20241031,2025-02-02,Tuesday,116,6,February,8,Spring,2023,N,shoulder,None,Summer,High Season,N,2,Africa Harvest
+375,20240102,2025-07-07,Tuesday,22,10,February,3,Spring,2023,N,shoulder,Black Friday,Winter,Off Season,N,0,Off Harvest
+199,20240315,2025-12-15,Wednesday,17,8,March,2,Summer,2024,N,shoulder,Black Friday,Spring,Peak Season,N,2,South America Harvest
+899,20241225,2025-03-31,Tuesday,31,6,March,3,Winter,2024,Y,off-season,Black Friday,Spring,Off Season,N,3,Asia Pacific Harvest
+162,20231201,2025-01-27,Thursday,35,5,January,3,Spring,2023,Y,shoulder,Thanksgiving,Summer,High Season,N,3,Asia Pacific Harvest
+1002,20240102,2025-07-12,Thursday,44,4,May,3,Summer,2023,N,off-season,Independence Day,Fall,Off Season,Y,1,Off Harvest
+119,20240315,2025-11-14,Friday,18,9,May,1,Spring,2024,Y,peak,Easter,Winter,Peak Season,N,2,Asia Pacific Harvest
+1264,20240825,2025-06-23,Sunday,53,0,April,2,Summer,2024,N,peak,None,Spring,Low Season,N,1,Off Harvest
+1201,20231201,2025-01-26,Saturday,14,11,December,2,Winter,2024,N,off-season,Memorial Day,Winter,Low Season,Y,3,South America Harvest
+217,20231201,2025-02-23,Thursday,40,9,March,0,Fall,2024,N,shoulder,Easter,Winter,High Season,Y,5,Off Harvest
+921,20240102,2025-11-30,Sunday,17,15,February,2,Summer,2024,N,off-season,Independence Day,Spring,Peak Season,N,0,Asia Pacific Harvest
+284,20240315,2025-10-08,Thursday,49,12,June,3,Winter,2024,N,off-season,New Year's Day,Spring,Low Season,Y,4,Central America Harvest
+1069,20231201,2025-03-09,Tuesday,19,6,February,2,Winter,2025,Y,off-season,Easter,Winter,High Season,N,2,Asia Pacific Harvest
+1217,20231201,2025-07-14,Monday,40,5,March,1,Spring,2023,Y,off-season,Easter,Fall,Peak Season,N,4,Africa Harvest
+649,20240701,2025-06-21,Thursday,50,8,July,1,Fall,2025,N,peak,Christmas,Fall,Off Season,N,0,Africa Harvest
+354,20240101,2025-08-02,Tuesday,11,8,October,2,Winter,2024,N,shoulder,Black Friday,Fall,Off Season,N,0,Off Harvest
+1059,20241031,2025-12-01,Friday,13,3,March,2,Fall,2024,Y,peak,Thanksgiving,Winter,Off Season,N,0,Asia Pacific Harvest
+1106,20240315,2025-12-18,Friday,67,9,March,0,Fall,2023,N,peak,Easter,Fall,Low Season,N,2,Central America Harvest
+1199,20240315,2025-04-18,Monday,39,0,December,0,Fall,2023,N,off-season,Valentine's Day,Winter,Low Season,N,3,Off Harvest
+1242,20240102,2025-07-17,Monday,62,8,January,1,Summer,2025,Y,off-season,Easter,Fall,Low Season,Y,2,Off Harvest
+1286,20240825,2025-08-04,Wednesday,7,3,October,3,Spring,2025,Y,shoulder,Memorial Day,Spring,High Season,N,5,Off Harvest
+989,20240701,2025-04-13,Monday,43,6,November,3,Fall,2025,Y,off-season,Christmas,Spring,Off Season,N,1,Off Harvest
+1014,20240102,2025-03-24,Saturday,72,5,May,6,Winter,2025,N,off-season,Memorial Day,Spring,Low Season,Y,3,South America Harvest
+1180,20241031,2025-06-29,Thursday,6,4,February,4,Spring,2023,N,peak,None,Winter,Low Season,N,6,South America Harvest
+1208,20240701,2025-05-26,Monday,16,16,November,2,Spring,2025,Y,off-season,Christmas,Spring,Peak Season,N,4,Asia Pacific Harvest
+1139,20240315,2025-01-28,Sunday,2,9,October,4,Fall,2024,N,shoulder,Thanksgiving,Summer,Peak Season,N,2,South America Harvest
+390,20240825,2025-06-24,Sunday,43,3,May,3,Summer,2023,Y,off-season,Black Friday,Fall,Low Season,Y,4,South America Harvest
+1099,20231201,2025-08-31,Tuesday,0,12,January,6,Spring,2025,Y,off-season,Independence Day,Summer,High Season,Y,5,Asia Pacific Harvest
+16,20241031,2025-07-19,Tuesday,62,6,August,4,Fall,2025,N,off-season,Labor Day,Spring,High Season,N,3,Off Harvest
+565,20240701,2025-10-09,Saturday,3,6,May,4,Fall,2024,Y,peak,Christmas,Summer,Low Season,N,3,Africa Harvest
+1100,20231201,2025-03-24,Thursday,15,2,April,0,Spring,2024,Y,shoulder,Memorial Day,Winter,Low Season,Y,3,Asia Pacific Harvest
+472,20241225,2025-02-02,Sunday,29,3,August,3,Fall,2023,Y,shoulder,Thanksgiving,Summer,Low Season,N,2,Asia Pacific Harvest
+605,20231201,2026-01-03,Tuesday,50,8,April,2,Fall,2024,Y,shoulder,Thanksgiving,Winter,Off Season,Y,5,Central America Harvest
+26,20241031,2025-03-09,Saturday,37,12,September,7,Summer,2023,Y,peak,Black Friday,Spring,Off Season,Y,1,South America Harvest
+415,20240101,2025-12-25,Monday,31,9,October,1,Fall,2025,N,off-season,Memorial Day,Summer,Low Season,N,3,Off Harvest
+534,20240102,2026-01-03,Saturday,19,7,September,3,Winter,2025,N,peak,None,Spring,Off Season,Y,1,Central America Harvest
+1200,20240102,2025-09-25,Friday,20,12,October,3,Spring,2023,Y,peak,Christmas,Fall,Peak Season,Y,4,South America Harvest
+786,20231201,2025-02-04,Wednesday,22,8,April,0,Winter,2023,N,shoulder,Thanksgiving,Winter,Off Season,N,2,Africa Harvest
+384,20240101,2025-05-09,Monday,23,5,November,1,Summer,2023,N,peak,Memorial Day,Fall,High Season,N,5,Off Harvest
+1046,20231201,2025-04-21,Friday,51,2,May,1,Fall,2024,N,shoulder,Independence Day,Spring,Low Season,N,2,South America Harvest
+131,20240102,2025-04-05,Sunday,33,1,November,1,Summer,2024,N,peak,Easter,Summer,Off Season,Y,2,South America Harvest
+1292,20231201,2025-10-27,Saturday,60,3,May,3,Spring,2024,N,off-season,New Year's Day,Winter,Low Season,N,3,Asia Pacific Harvest
+510,20241031,2025-12-02,Friday,31,2,November,3,Spring,2023,Y,shoulder,Labor Day,Summer,Peak Season,N,5,Asia Pacific Harvest
+1167,20240825,2025-11-15,Sunday,0,10,February,3,Winter,2025,Y,shoulder,Christmas,Spring,High Season,Y,2,South America Harvest
+837,20241031,2025-08-05,Sunday,18,6,March,4,Winter,2023,Y,peak,Thanksgiving,Spring,Off Season,Y,2,Asia Pacific Harvest
+1023,20240825,2025-11-30,Sunday,0,7,September,2,Summer,2024,Y,shoulder,None,Fall,Peak Season,N,0,South America Harvest
+1123,20240825,2025-11-11,Wednesday,27,11,January,2,Spring,2024,N,peak,Valentine's Day,Fall,High Season,Y,1,South America Harvest
+962,20240315,2025-06-28,Thursday,48,0,February,3,Spring,2023,Y,peak,Independence Day,Spring,Low Season,Y,3,Africa Harvest
+1124,20240701,2025-04-28,Friday,75,6,March,3,Summer,2023,Y,shoulder,Black Friday,Winter,Off Season,N,4,Africa Harvest
+567,20231201,2025-03-02,Tuesday,33,0,August,3,Fall,2024,Y,shoulder,Thanksgiving,Spring,High Season,Y,4,Central America Harvest
+634,20231201,2025-08-20,Sunday,9,16,March,9,Summer,2024,Y,off-season,Valentine's Day,Winter,Low Season,N,1,Central America Harvest
+720,20240315,2025-10-15,Friday,35,8,January,2,Fall,2024,Y,peak,Black Friday,Winter,Off Season,Y,4,Off Harvest
+664,20240102,2025-08-24,Wednesday,82,0,May,0,Spring,2023,N,shoulder,Independence Day,Summer,High Season,Y,1,South America Harvest
+1297,20240315,2025-12-10,Thursday,29,7,October,3,Spring,2024,Y,off-season,Memorial Day,Summer,High Season,N,0,Africa Harvest
+755,20240701,2025-06-02,Thursday,36,0,August,2,Summer,2025,N,peak,Labor Day,Winter,Peak Season,Y,1,South America Harvest
+1098,20241225,2025-10-17,Monday,75,7,September,3,Winter,2024,N,peak,Valentine's Day,Spring,High Season,N,1,South America Harvest
+1291,20231201,2025-03-03,Sunday,64,6,July,0,Fall,2024,N,shoulder,Christmas,Fall,Peak Season,N,3,Central America Harvest
+1143,20240315,2025-07-04,Sunday,35,7,June,2,Fall,2024,Y,shoulder,Independence Day,Summer,Off Season,Y,0,Asia Pacific Harvest
+1135,20241225,2026-01-14,Friday,3,9,December,0,Winter,2023,N,shoulder,None,Spring,Low Season,N,0,Off Harvest
+430,20240102,2025-01-21,Monday,56,7,September,0,Spring,2023,N,off-season,Easter,Fall,Peak Season,N,3,Off Harvest
+560,20240825,2025-03-25,Friday,0,9,November,5,Winter,2023,N,peak,Memorial Day,Winter,Peak Season,N,4,Off Harvest
+1150,20241031,2025-11-05,Monday,54,16,December,3,Summer,2024,Y,shoulder,None,Fall,High Season,N,3,Africa Harvest
+496,20241031,2025-08-25,Sunday,46,3,June,2,Summer,2025,N,off-season,Valentine's Day,Fall,Low Season,N,1,Off Harvest
+536,20240315,2025-08-10,Sunday,52,5,September,3,Fall,2025,Y,off-season,Independence Day,Spring,Peak Season,N,1,Asia Pacific Harvest
+935,20240101,2025-03-28,Monday,7,5,January,2,Fall,2024,N,off-season,Independence Day,Winter,High Season,N,3,Africa Harvest
+1017,20240102,2025-10-01,Sunday,14,20,December,1,Fall,2023,Y,peak,Labor Day,Fall,Peak Season,Y,3,Central America Harvest
+368,20240101,2025-02-14,Friday,57,5,November,4,Summer,2023,N,shoulder,Memorial Day,Fall,Low Season,Y,2,Asia Pacific Harvest
+242,20241031,2025-02-24,Tuesday,8,0,January,10,Fall,2025,Y,shoulder,Memorial Day,Winter,Peak Season,N,2,Asia Pacific Harvest
+890,20241225,2025-11-09,Wednesday,20,0,September,2,Summer,2025,N,off-season,Labor Day,Spring,High Season,Y,1,Asia Pacific Harvest
+36,20240101,2025-11-08,Thursday,24,7,December,3,Fall,2025,N,peak,Independence Day,Fall,Low Season,N,4,South America Harvest
+195,20240102,2025-12-22,Wednesday,23,0,April,4,Summer,2023,N,peak,Memorial Day,Spring,Low Season,N,2,South America Harvest
+981,20240701,2025-04-09,Wednesday,24,5,December,1,Winter,2023,Y,shoulder,Thanksgiving,Fall,Low Season,Y,3,Off Harvest
+808,20240101,2025-08-15,Thursday,58,6,July,2,Summer,2025,Y,peak,Christmas,Fall,Off Season,N,8,Off Harvest
+745,20231201,2025-11-16,Sunday,2,2,July,0,Spring,2024,N,peak,Memorial Day,Winter,Peak Season,N,2,Africa Harvest
+1152,20241031,2025-05-29,Sunday,4,8,July,2,Summer,2023,N,peak,Independence Day,Summer,Peak Season,Y,3,Central America Harvest
+1149,20240102,2025-08-17,Wednesday,27,8,May,2,Winter,2023,Y,peak,Valentine's Day,Spring,Off Season,Y,3,Africa Harvest
+1089,20231201,2026-01-04,Monday,55,0,December,3,Spring,2025,Y,off-season,Independence Day,Fall,Low Season,Y,4,Asia Pacific Harvest
+344,20231201,2025-05-02,Thursday,20,5,July,1,Spring,2025,N,shoulder,Black Friday,Summer,Peak Season,N,6,Asia Pacific Harvest
+724,20240101,2025-04-14,Wednesday,0,11,June,1,Summer,2025,Y,off-season,Easter,Fall,High Season,N,4,South America Harvest
+722,20240102,2025-12-02,Saturday,24,1,December,4,Fall,2023,N,peak,Christmas,Spring,Off Season,N,3,Africa Harvest
+691,20240701,2025-07-26,Thursday,30,4,April,5,Fall,2023,Y,off-season,New Year's Day,Winter,Peak Season,Y,0,Africa Harvest
+1084,20240315,2025-01-18,Thursday,39,12,July,0,Summer,2023,Y,off-season,Black Friday,Fall,Low Season,Y,4,Central America Harvest
+391,20240701,2025-05-17,Sunday,59,3,January,0,Fall,2024,N,peak,Valentine's Day,Winter,Off Season,N,1,Central America Harvest
+30,20240825,2025-02-09,Sunday,23,10,September,3,Winter,2024,Y,peak,Labor Day,Spring,Peak Season,N,1,Asia Pacific Harvest
+1279,20241225,2025-08-29,Monday,34,7,February,4,Summer,2025,Y,peak,Black Friday,Spring,Low Season,N,3,South America Harvest
+820,20240315,2025-12-24,Wednesday,13,10,November,4,Summer,2024,Y,off-season,None,Spring,Off Season,Y,0,Central America Harvest
+374,20240101,2025-05-19,Sunday,33,6,January,5,Spring,2023,N,shoulder,Valentine's Day,Spring,High Season,N,0,Africa Harvest
+1251,20231201,2025-02-25,Friday,0,8,December,1,Summer,2025,N,peak,Independence Day,Spring,Low Season,N,1,Asia Pacific Harvest
+29,20240825,2025-03-27,Wednesday,20,5,July,3,Fall,2025,N,shoulder,Memorial Day,Spring,High Season,Y,3,South America Harvest
+1222,20240102,2025-03-08,Saturday,37,0,March,4,Summer,2024,N,off-season,None,Winter,High Season,Y,2,Off Harvest
+84,20240315,2025-10-05,Wednesday,28,5,October,0,Fall,2025,Y,off-season,Easter,Spring,Off Season,Y,4,South America Harvest
+1215,20240825,2025-05-28,Sunday,41,6,July,2,Summer,2024,Y,off-season,None,Summer,Low Season,Y,3,Off Harvest
+954,20241031,2025-02-25,Tuesday,1,9,September,3,Winter,2023,N,peak,Easter,Winter,High Season,Y,2,South America Harvest
+980,20240825,2025-09-01,Saturday,10,7,September,4,Spring,2025,Y,shoulder,Easter,Spring,Low Season,N,3,South America Harvest
+927,20231201,2025-12-17,Wednesday,5,5,December,3,Spring,2023,Y,shoulder,Thanksgiving,Summer,Low Season,N,3,Africa Harvest
+1202,20240701,2025-09-18,Friday,43,11,November,3,Summer,2023,N,peak,Christmas,Fall,Low Season,Y,4,South America Harvest
+1298,20240101,2025-07-23,Wednesday,118,9,February,2,Winter,2025,Y,shoulder,Black Friday,Summer,Low Season,Y,2,South America Harvest
+508,20241031,2025-12-21,Monday,46,6,September,3,Spring,2023,Y,peak,Valentine's Day,Summer,Off Season,Y,3,South America Harvest
+594,20241031,2025-12-09,Saturday,0,9,January,2,Summer,2024,Y,shoulder,None,Fall,High Season,Y,2,Africa Harvest
+1072,20240315,2025-11-09,Sunday,45,7,December,2,Fall,2025,Y,off-season,Thanksgiving,Spring,Off Season,Y,4,Asia Pacific Harvest
+1212,20240101,2025-05-02,Sunday,65,4,August,0,Winter,2023,Y,peak,Valentine's Day,Winter,High Season,N,4,Central America Harvest
+809,20240101,2025-04-26,Saturday,56,10,January,0,Spring,2024,Y,peak,New Year's Day,Fall,Low Season,Y,3,Off Harvest
+792,20241225,2025-10-30,Wednesday,26,3,August,2,Summer,2024,Y,peak,Valentine's Day,Summer,High Season,N,3,Asia Pacific Harvest
+366,20240102,2025-07-03,Monday,23,14,April,0,Fall,2023,N,shoulder,None,Summer,Low Season,Y,4,Asia Pacific Harvest
+136,20240102,2025-03-17,Wednesday,18,0,May,2,Spring,2025,N,shoulder,Labor Day,Summer,High Season,Y,8,Central America Harvest
+539,20241225,2025-08-01,Sunday,3,12,April,4,Fall,2023,Y,peak,Memorial Day,Winter,High Season,Y,3,Asia Pacific Harvest
+330,20240315,2025-06-08,Wednesday,39,3,June,2,Fall,2025,N,shoulder,Easter,Winter,Low Season,Y,3,Off Harvest
+487,20240825,2025-04-19,Sunday,0,8,September,3,Fall,2025,N,off-season,None,Spring,Low Season,Y,3,South America Harvest
+1065,20240825,2025-03-28,Tuesday,154,7,October,3,Spring,2025,Y,peak,Christmas,Fall,Peak Season,N,3,Africa Harvest
+516,20240701,2025-07-14,Wednesday,103,5,April,4,Fall,2025,N,shoulder,Black Friday,Summer,High Season,Y,4,Off Harvest
+1268,20240825,2025-05-07,Saturday,23,10,November,4,Winter,2025,Y,shoulder,None,Fall,Low Season,N,4,Africa Harvest
+495,20240102,2025-02-19,Saturday,26,0,October,5,Winter,2024,N,off-season,Independence Day,Spring,High Season,Y,3,Africa Harvest
+323,20240701,2025-06-21,Friday,97,7,October,2,Winter,2025,Y,peak,Thanksgiving,Spring,Low Season,Y,4,Central America Harvest
+994,20240102,2025-05-08,Friday,34,0,September,7,Summer,2024,N,shoulder,Thanksgiving,Spring,Peak Season,Y,2,Off Harvest
+957,20231201,2025-09-01,Monday,11,3,May,1,Winter,2024,Y,shoulder,Independence Day,Spring,High Season,Y,2,Central America Harvest
+206,20240315,2025-10-16,Saturday,67,5,December,3,Summer,2025,N,shoulder,Christmas,Winter,Low Season,N,1,South America Harvest
+1213,20240102,2025-05-24,Wednesday,10,9,December,3,Fall,2023,Y,shoulder,Christmas,Winter,High Season,N,4,Off Harvest
+143,20241031,2025-10-12,Friday,18,10,January,4,Fall,2023,N,peak,Memorial Day,Winter,Peak Season,Y,3,South America Harvest
+812,20241031,2025-11-14,Friday,0,8,November,3,Winter,2024,Y,shoulder,Christmas,Winter,Off Season,N,2,South America Harvest
+401,20240701,2025-05-02,Saturday,0,5,September,4,Spring,2024,N,shoulder,Christmas,Winter,Off Season,N,2,South America Harvest
+441,20240825,2025-01-27,Monday,22,6,March,2,Spring,2024,N,peak,Valentine's Day,Spring,Peak Season,N,0,Off Harvest
+742,20241225,2025-10-12,Sunday,16,5,January,4,Winter,2025,N,shoulder,Black Friday,Summer,High Season,N,2,Off Harvest
+695,20241031,2025-02-07,Friday,24,4,March,2,Fall,2023,N,off-season,Christmas,Fall,High Season,N,3,South America Harvest
+997,20240101,2025-02-05,Tuesday,35,4,October,3,Fall,2024,N,off-season,Labor Day,Fall,Low Season,Y,4,Africa Harvest
+955,20241031,2025-07-29,Saturday,30,6,December,5,Spring,2024,Y,shoulder,Easter,Summer,Off Season,Y,3,South America Harvest
+220,20240102,2025-12-01,Wednesday,2,5,June,4,Fall,2025,N,shoulder,Easter,Summer,Off Season,Y,3,Africa Harvest
+648,20240102,2025-04-25,Saturday,10,24,March,1,Spring,2025,N,shoulder,Black Friday,Winter,Low Season,N,3,Central America Harvest
+902,20240102,2025-06-15,Tuesday,0,11,May,0,Summer,2025,N,off-season,None,Winter,Low Season,N,3,Asia Pacific Harvest
+1239,20240825,2025-11-29,Saturday,7,11,May,2,Spring,2024,N,peak,Thanksgiving,Summer,Peak Season,N,3,South America Harvest
+410,20240825,2025-06-10,Sunday,0,0,December,2,Winter,2023,Y,shoulder,Memorial Day,Winter,Off Season,N,5,Central America Harvest
+982,20240102,2025-04-11,Monday,30,5,August,5,Summer,2025,Y,off-season,Valentine's Day,Fall,Low Season,Y,5,Africa Harvest
+1034,20231201,2025-10-06,Tuesday,0,5,July,3,Fall,2025,Y,off-season,Memorial Day,Spring,Off Season,Y,3,Africa Harvest
+746,20231201,2025-08-02,Thursday,36,5,November,2,Winter,2024,Y,shoulder,Independence Day,Summer,Low Season,N,3,Asia Pacific Harvest
+710,20240315,2025-08-20,Saturday,0,7,March,3,Spring,2024,N,off-season,Labor Day,Winter,Off Season,N,3,Central America Harvest
+667,20240701,2025-04-24,Wednesday,45,9,September,6,Winter,2025,N,off-season,Black Friday,Fall,Low Season,N,2,Asia Pacific Harvest
+679,20240101,2025-08-05,Thursday,46,11,February,1,Summer,2024,Y,shoulder,New Year's Day,Spring,Low Season,N,2,South America Harvest
+1148,20240102,2025-06-03,Friday,12,15,January,3,Winter,2023,Y,off-season,Labor Day,Fall,Off Season,N,4,South America Harvest
+28,20240101,2025-09-25,Thursday,18,13,February,2,Spring,2023,N,peak,Valentine's Day,Summer,Low Season,Y,1,Central America Harvest
+103,20241031,2025-08-07,Friday,37,5,December,1,Fall,2024,Y,peak,Black Friday,Summer,Low Season,Y,1,Off Harvest
+845,20240825,2025-06-21,Thursday,49,8,May,3,Fall,2024,Y,peak,Christmas,Fall,Off Season,Y,4,Asia Pacific Harvest
+672,20240825,2025-04-24,Wednesday,40,9,December,2,Winter,2024,Y,peak,Thanksgiving,Fall,High Season,Y,2,South America Harvest
+1255,20231201,2025-12-05,Thursday,77,7,February,2,Spring,2025,N,peak,Christmas,Winter,Low Season,Y,4,Asia Pacific Harvest
+1226,20241225,2025-08-31,Tuesday,19,6,January,5,Spring,2023,Y,off-season,None,Winter,Off Season,Y,4,Asia Pacific Harvest
+57,20240102,2025-05-29,Sunday,36,5,June,5,Fall,2025,Y,peak,Black Friday,Winter,Low Season,N,2,Off Harvest
+466,20241225,2025-12-07,Monday,14,14,October,3,Spring,2025,Y,peak,Independence Day,Winter,Off Season,Y,3,Asia Pacific Harvest
+524,20240825,2025-10-21,Thursday,12,4,May,1,Spring,2023,Y,shoulder,Labor Day,Spring,High Season,N,3,Africa Harvest
+172,20240315,2025-02-20,Thursday,40,0,September,3,Fall,2024,N,shoulder,Thanksgiving,Winter,Peak Season,Y,2,Central America Harvest
+782,20241225,2025-03-03,Saturday,44,4,July,3,Fall,2023,Y,shoulder,New Year's Day,Winter,Peak Season,N,3,Asia Pacific Harvest
+471,20241225,2025-05-21,Sunday,25,0,June,0,Winter,2024,N,off-season,Labor Day,Spring,Low Season,Y,1,Asia Pacific Harvest
+392,20231201,2025-05-13,Saturday,7,1,June,4,Fall,2025,Y,shoulder,Valentine's Day,Spring,Peak Season,N,3,Africa Harvest
+514,20231201,2025-07-17,Wednesday,18,1,January,3,Summer,2024,Y,peak,Black Friday,Spring,Peak Season,Y,1,Asia Pacific Harvest
+1079,20240315,2025-04-02,Friday,11,6,February,0,Spring,2025,N,shoulder,Christmas,Winter,High Season,N,0,Central America Harvest
+80,20240825,2025-11-13,Tuesday,57,8,March,5,Fall,2025,Y,off-season,Easter,Summer,Peak Season,Y,3,Central America Harvest
+442,20240701,2025-10-19,Thursday,0,2,February,2,Spring,2024,N,peak,Valentine's Day,Winter,Low Season,N,1,Africa Harvest
+1188,20240315,2025-12-02,Thursday,31,11,April,2,Summer,2023,N,peak,Black Friday,Winter,Peak Season,Y,5,Central America Harvest
+1228,20240701,2025-07-27,Tuesday,46,0,December,1,Fall,2024,N,peak,Memorial Day,Fall,Off Season,N,4,Africa Harvest
+1276,20231201,2025-06-10,Thursday,0,0,August,1,Summer,2023,Y,shoulder,Memorial Day,Winter,High Season,Y,3,Central America Harvest
+102,20240825,2025-01-20,Thursday,35,9,June,4,Spring,2025,Y,shoulder,Independence Day,Fall,Low Season,Y,9,Central America Harvest
+1011,20241031,2025-10-08,Monday,17,9,May,4,Winter,2023,N,shoulder,Easter,Fall,High Season,Y,3,Africa Harvest
+108,20240102,2026-01-04,Saturday,0,0,August,2,Fall,2023,Y,peak,Easter,Spring,High Season,N,4,Central America Harvest
+1197,20240825,2025-01-17,Friday,36,1,September,2,Winter,2023,N,peak,Christmas,Fall,Low Season,Y,0,Africa Harvest
+843,20241225,2025-02-23,Friday,30,8,September,2,Fall,2023,N,off-season,Memorial Day,Summer,Off Season,N,3,Off Harvest
+286,20241225,2025-04-19,Tuesday,46,6,June,2,Winter,2023,N,shoulder,Independence Day,Winter,Peak Season,Y,3,Off Harvest
+347,20231201,2025-09-18,Sunday,12,7,April,2,Winter,2023,N,peak,Easter,Summer,Peak Season,N,1,South America Harvest
+920,20240315,2025-06-19,Sunday,33,4,May,1,Summer,2024,N,off-season,Thanksgiving,Spring,High Season,N,2,Off Harvest
+810,20241031,2025-07-22,Monday,12,3,February,4,Fall,2024,N,shoulder,Black Friday,Winter,Low Season,N,3,South America Harvest
+327,20231201,2025-12-14,Wednesday,49,11,November,1,Spring,2024,N,peak,Independence Day,Fall,Low Season,N,4,Off Harvest
+1005,20241031,2025-05-04,Tuesday,63,10,October,2,Fall,2023,Y,peak,Christmas,Spring,Peak Season,Y,1,Central America Harvest
+727,20231201,2025-04-27,Thursday,25,18,November,0,Spring,2023,N,shoulder,Independence Day,Winter,Off Season,Y,4,Central America Harvest
+270,20241225,2025-01-17,Wednesday,43,9,August,4,Winter,2024,Y,shoulder,New Year's Day,Spring,Off Season,N,1,Central America Harvest
+1184,20240315,2025-06-09,Monday,58,13,October,2,Summer,2023,Y,off-season,Memorial Day,Winter,High Season,N,0,South America Harvest
+936,20241225,2025-02-23,Sunday,11,0,December,2,Spring,2024,N,off-season,Thanksgiving,Summer,Peak Season,N,4,Central America Harvest
+258,20241031,2025-12-02,Saturday,31,5,May,3,Fall,2023,Y,off-season,New Year's Day,Spring,Off Season,N,2,South America Harvest
+650,20240101,2025-08-04,Thursday,43,2,January,3,Summer,2023,N,shoulder,Memorial Day,Fall,Peak Season,Y,1,Central America Harvest
+557,20240315,2025-12-03,Saturday,42,4,February,1,Fall,2023,Y,peak,Thanksgiving,Spring,Low Season,N,2,Africa Harvest
+908,20240701,2025-11-21,Thursday,19,18,January,2,Winter,2023,N,off-season,Independence Day,Fall,Off Season,N,2,Off Harvest
+601,20240101,2025-05-22,Tuesday,78,2,September,4,Winter,2023,Y,peak,None,Summer,High Season,N,4,Central America Harvest
+1204,20231201,2025-11-27,Wednesday,0,8,November,0,Spring,2025,Y,off-season,Easter,Summer,Low Season,Y,3,Central America Harvest
+132,20240825,2025-08-29,Friday,63,4,November,2,Winter,2025,N,shoulder,Labor Day,Winter,Low Season,Y,3,Africa Harvest
+1280,20240315,2025-05-13,Thursday,19,0,June,4,Winter,2025,Y,off-season,None,Fall,High Season,N,3,South America Harvest
+321,20241225,2025-06-05,Wednesday,40,9,February,2,Fall,2025,N,shoulder,Valentine's Day,Summer,Peak Season,Y,2,Off Harvest
+422,20240102,2026-01-02,Sunday,16,16,May,2,Fall,2025,Y,shoulder,None,Spring,Off Season,N,2,South America Harvest
+241,20240101,2025-08-28,Saturday,0,10,May,1,Fall,2023,N,off-season,Easter,Summer,Off Season,N,4,Central America Harvest
+92,20240701,2025-08-11,Tuesday,46,5,May,5,Spring,2024,Y,shoulder,Independence Day,Winter,Low Season,Y,1,Off Harvest
+574,20240101,2025-08-23,Wednesday,0,5,April,4,Fall,2023,Y,shoulder,Memorial Day,Spring,Peak Season,Y,5,Central America Harvest
+1039,20231201,2025-09-04,Thursday,22,0,August,1,Summer,2024,Y,shoulder,New Year's Day,Winter,Off Season,N,4,Central America Harvest
+387,20240825,2025-08-30,Sunday,25,0,April,0,Summer,2023,Y,peak,None,Winter,Off Season,Y,2,Central America Harvest
+296,20240825,2025-06-11,Saturday,48,13,August,2,Winter,2025,N,peak,New Year's Day,Winter,Peak Season,Y,0,Off Harvest
+191,20240102,2025-07-15,Monday,32,2,April,0,Spring,2024,Y,shoulder,Easter,Spring,Low Season,N,4,Central America Harvest
+19,20241225,2025-02-06,Saturday,23,5,October,1,Summer,2023,Y,off-season,None,Winter,High Season,Y,3,Off Harvest
+45,20241225,2025-10-18,Wednesday,28,8,July,7,Spring,2024,Y,peak,Memorial Day,Spring,High Season,N,1,Asia Pacific Harvest
+329,20240315,2025-10-20,Sunday,76,10,September,4,Summer,2025,N,shoulder,Labor Day,Spring,Off Season,N,3,Off Harvest
+394,20240315,2025-11-20,Monday,59,6,July,0,Fall,2023,N,off-season,Memorial Day,Fall,Off Season,Y,2,South America Harvest
+945,20241031,2025-11-30,Wednesday,0,0,January,2,Summer,2025,N,peak,Christmas,Fall,High Season,Y,4,Africa Harvest
+1111,20240102,2025-01-22,Friday,33,26,June,2,Spring,2024,Y,shoulder,Labor Day,Winter,High Season,N,1,Asia Pacific Harvest
+892,20240101,2025-01-25,Tuesday,28,10,September,3,Winter,2024,N,shoulder,Labor Day,Fall,Peak Season,Y,5,Central America Harvest
+489,20241225,2025-10-10,Sunday,59,20,January,3,Summer,2023,N,off-season,Black Friday,Fall,Low Season,Y,3,Africa Harvest
+861,20231201,2025-09-29,Friday,54,22,February,1,Spring,2023,N,peak,Independence Day,Summer,Low Season,Y,3,Off Harvest
+357,20231201,2025-12-26,Friday,39,3,August,2,Summer,2025,N,off-season,None,Winter,Off Season,Y,5,Africa Harvest
+619,20241225,2025-08-31,Tuesday,36,14,February,3,Spring,2023,Y,peak,Labor Day,Spring,Peak Season,N,3,Off Harvest
+806,20240102,2025-10-24,Sunday,30,6,June,0,Summer,2024,N,peak,Independence Day,Summer,Low Season,Y,4,South America Harvest
+1237,20241031,2025-03-19,Thursday,53,0,January,2,Spring,2024,N,off-season,None,Winter,High Season,Y,3,Central America Harvest
+434,20240701,2025-09-19,Thursday,28,10,February,2,Spring,2025,Y,peak,Christmas,Winter,Low Season,N,3,Off Harvest
+698,20240315,2025-04-02,Thursday,0,11,April,2,Fall,2024,N,peak,Valentine's Day,Winter,High Season,N,2,Africa Harvest
+269,20240701,2025-10-01,Wednesday,0,9,August,4,Spring,2024,Y,off-season,Valentine's Day,Summer,High Season,N,3,Central America Harvest
+200,20241225,2025-06-27,Friday,42,11,March,2,Spring,2024,Y,off-season,Labor Day,Spring,High Season,N,3,Off Harvest
+1220,20240825,2025-09-13,Sunday,59,11,May,3,Winter,2024,Y,peak,Memorial Day,Fall,Off Season,Y,12,Off Harvest
+763,20241031,2025-12-29,Thursday,107,8,August,2,Fall,2025,Y,off-season,New Year's Day,Spring,Off Season,Y,3,Asia Pacific Harvest
+433,20240101,2025-03-28,Thursday,52,5,August,4,Fall,2025,Y,peak,Valentine's Day,Fall,High Season,N,2,Africa Harvest
+1070,20241225,2025-02-18,Thursday,38,0,June,2,Summer,2023,Y,shoulder,New Year's Day,Spring,Low Season,Y,3,Africa Harvest
+40,20241225,2025-07-01,Sunday,0,6,November,3,Spring,2023,N,peak,Black Friday,Winter,Peak Season,N,1,Africa Harvest
+395,20240102,2025-01-15,Tuesday,0,8,March,3,Fall,2023,Y,peak,Valentine's Day,Spring,High Season,Y,1,Africa Harvest
+775,20240315,2025-05-14,Wednesday,31,8,February,1,Spring,2025,N,peak,Memorial Day,Summer,Off Season,N,3,Central America Harvest
+1140,20240102,2025-12-03,Friday,49,8,January,3,Summer,2025,N,off-season,Valentine's Day,Winter,Off Season,N,3,Africa Harvest
+184,20240701,2025-11-28,Wednesday,32,4,February,4,Summer,2024,Y,off-season,Black Friday,Winter,Off Season,N,3,Africa Harvest
+145,20231201,2025-01-22,Tuesday,0,0,April,4,Spring,2023,Y,peak,None,Fall,High Season,Y,4,Asia Pacific Harvest
+773,20240102,2025-04-27,Friday,48,4,October,2,Summer,2024,N,shoulder,New Year's Day,Fall,Peak Season,Y,1,Central America Harvest
+1055,20240315,2025-01-30,Wednesday,34,25,January,2,Winter,2023,N,peak,None,Spring,High Season,N,0,South America Harvest
+267,20240825,2025-04-25,Saturday,38,16,November,1,Summer,2025,Y,shoulder,Independence Day,Spring,Peak Season,Y,2,Central America Harvest
+784,20240825,2025-01-22,Monday,33,12,April,3,Fall,2025,N,shoulder,New Year's Day,Fall,Peak Season,Y,3,Central America Harvest
+1045,20240101,2025-02-14,Tuesday,43,11,May,0,Fall,2023,Y,off-season,Thanksgiving,Winter,Low Season,Y,2,Africa Harvest
+1033,20240825,2025-06-15,Monday,7,5,May,6,Spring,2024,Y,off-season,Memorial Day,Summer,Peak Season,N,2,South America Harvest
+517,20231201,2025-07-11,Sunday,30,3,July,2,Fall,2024,N,peak,Valentine's Day,Fall,High Season,Y,2,Asia Pacific Harvest
+847,20240825,2025-05-26,Thursday,25,0,March,4,Fall,2025,N,off-season,Black Friday,Fall,Off Season,N,2,Asia Pacific Harvest
+482,20241225,2025-07-28,Saturday,13,20,December,3,Spring,2024,N,shoulder,None,Fall,High Season,N,1,Off Harvest
+867,20240101,2025-09-17,Thursday,32,8,January,0,Spring,2023,Y,off-season,New Year's Day,Winter,Low Season,Y,4,Central America Harvest
+1036,20241225,2025-01-23,Friday,44,3,February,3,Winter,2023,N,shoulder,Independence Day,Fall,Low Season,Y,3,South America Harvest
+1132,20240101,2025-05-27,Thursday,16,7,April,5,Summer,2023,N,off-season,Labor Day,Winter,High Season,Y,2,Off Harvest
+337,20240102,2025-07-25,Friday,29,1,February,4,Winter,2024,N,shoulder,None,Spring,High Season,Y,3,Off Harvest
+122,20240701,2025-11-20,Saturday,15,11,August,4,Fall,2023,Y,shoulder,Independence Day,Winter,Off Season,N,3,Asia Pacific Harvest
+420,20240701,2025-06-02,Wednesday,39,9,December,3,Summer,2024,Y,shoulder,Valentine's Day,Fall,Low Season,N,0,Off Harvest
+1181,20240825,2025-01-15,Wednesday,95,17,July,2,Winter,2024,N,peak,Black Friday,Fall,Off Season,Y,1,Asia Pacific Harvest
+147,20240315,2025-04-15,Sunday,13,10,December,4,Fall,2025,Y,off-season,Labor Day,Summer,Off Season,Y,2,Africa Harvest
+71,20231201,2025-12-07,Monday,39,3,January,2,Summer,2024,N,peak,New Year's Day,Summer,High Season,N,2,Off Harvest
+458,20240102,2025-03-01,Tuesday,20,5,May,2,Fall,2024,Y,off-season,None,Spring,High Season,Y,4,Off Harvest
+752,20240315,2026-01-09,Sunday,25,10,May,1,Winter,2023,N,shoulder,Thanksgiving,Spring,Peak Season,N,3,Asia Pacific Harvest
+844,20240701,2025-05-18,Monday,20,10,October,1,Spring,2023,Y,shoulder,Labor Day,Fall,Low Season,Y,7,Central America Harvest
+292,20240701,2025-07-31,Sunday,52,19,February,3,Winter,2023,N,peak,Easter,Winter,Peak Season,Y,1,Off Harvest
+167,20240825,2025-04-24,Sunday,46,9,October,2,Summer,2024,Y,off-season,Memorial Day,Winter,Peak Season,Y,0,Central America Harvest
+972,20241225,2025-06-23,Saturday,51,6,October,4,Summer,2023,Y,off-season,Independence Day,Summer,High Season,Y,2,Africa Harvest
+1196,20240701,2025-03-11,Sunday,33,8,July,2,Summer,2023,Y,shoulder,Valentine's Day,Summer,Peak Season,Y,1,Off Harvest
+428,20231201,2025-02-27,Tuesday,39,2,December,2,Summer,2025,Y,shoulder,Easter,Fall,Off Season,N,1,South America Harvest
+1049,20231201,2025-06-16,Sunday,0,0,November,2,Winter,2023,Y,shoulder,Black Friday,Winter,Peak Season,N,2,Africa Harvest
+255,20240825,2025-02-11,Saturday,70,6,June,1,Summer,2024,N,peak,None,Winter,High Season,Y,2,Africa Harvest
+43,20240315,2025-09-27,Saturday,22,12,July,1,Winter,2025,N,peak,Black Friday,Spring,High Season,N,5,South America Harvest
+1061,20240825,2025-06-01,Sunday,46,10,July,4,Winter,2023,Y,peak,None,Winter,Low Season,N,4,Asia Pacific Harvest
+7,20240102,2025-04-29,Saturday,14,6,March,4,Spring,2024,Y,peak,Easter,Summer,Peak Season,N,4,Africa Harvest
+1257,20240102,2025-01-24,Saturday,62,11,September,5,Winter,2025,Y,off-season,Black Friday,Summer,Low Season,Y,8,South America Harvest
+8,20240825,2025-03-11,Wednesday,0,3,February,4,Winter,2025,Y,shoulder,Easter,Spring,High Season,Y,0,Asia Pacific Harvest
+154,20240315,2025-01-17,Monday,36,8,October,0,Summer,2025,N,off-season,Valentine's Day,Spring,High Season,N,2,South America Harvest
+827,20240315,2025-02-26,Sunday,36,2,July,4,Summer,2025,Y,shoulder,Memorial Day,Fall,Low Season,N,4,Asia Pacific Harvest
+1299,20240825,2025-04-04,Friday,41,6,February,3,Summer,2024,Y,shoulder,Independence Day,Spring,High Season,Y,3,Africa Harvest
+22,20240101,2025-02-11,Friday,18,7,June,3,Spring,2025,Y,shoulder,Easter,Spring,Low Season,N,1,Central America Harvest
+438,20231201,2025-11-13,Thursday,31,0,September,2,Summer,2023,N,shoulder,Thanksgiving,Winter,High Season,N,0,South America Harvest
+1050,20240315,2025-12-23,Sunday,33,6,April,3,Spring,2023,Y,off-season,Easter,Winter,Off Season,Y,2,South America Harvest
+753,20240825,2025-01-25,Thursday,52,3,August,3,Fall,2024,N,off-season,Thanksgiving,Spring,High Season,Y,1,Central America Harvest
+91,20240101,2025-04-19,Saturday,5,16,April,2,Fall,2024,N,off-season,Memorial Day,Winter,Peak Season,N,8,Off Harvest
+744,20240102,2025-12-09,Friday,0,10,August,1,Winter,2025,Y,peak,Black Friday,Fall,Off Season,N,3,Central America Harvest
+1044,20240825,2025-05-16,Thursday,34,3,November,0,Spring,2025,Y,off-season,Memorial Day,Spring,Peak Season,N,5,Central America Harvest
+1151,20231201,2025-02-01,Tuesday,25,9,September,3,Spring,2025,Y,off-season,Christmas,Fall,Low Season,N,2,Central America Harvest
+886,20240102,2025-06-04,Wednesday,25,3,December,4,Fall,2025,N,off-season,New Year's Day,Spring,High Season,N,2,South America Harvest
+494,20240701,2025-04-15,Wednesday,27,5,August,3,Winter,2023,Y,off-season,Valentine's Day,Winter,High Season,Y,0,Africa Harvest
+23,20240825,2025-10-31,Sunday,0,2,April,3,Summer,2025,Y,off-season,Christmas,Spring,Off Season,N,3,Central America Harvest
+460,20240101,2025-06-19,Tuesday,33,10,October,3,Winter,2023,N,peak,Labor Day,Winter,Off Season,N,4,Off Harvest
+638,20240102,2025-01-19,Saturday,46,5,July,0,Fall,2023,N,shoulder,Independence Day,Fall,Off Season,Y,3,Asia Pacific Harvest
+1131,20231201,2025-09-17,Monday,0,7,October,3,Summer,2024,N,peak,Independence Day,Spring,Peak Season,Y,3,Asia Pacific Harvest
+1173,20240102,2025-03-19,Friday,34,7,May,2,Summer,2023,N,off-season,Easter,Summer,Peak Season,N,3,Central America Harvest
+1261,20241031,2025-11-01,Thursday,49,3,July,2,Winter,2024,Y,peak,New Year's Day,Spring,Off Season,N,0,Central America Harvest
+819,20240825,2025-02-28,Monday,0,7,May,2,Winter,2024,Y,shoulder,Christmas,Spring,Low Season,N,0,Africa Harvest
+1030,20231201,2025-01-16,Friday,62,6,November,5,Spring,2023,Y,shoulder,Thanksgiving,Summer,Peak Season,N,3,Central America Harvest
+306,20231201,2025-05-17,Friday,54,1,January,2,Summer,2024,N,peak,Labor Day,Winter,Peak Season,N,2,Central America Harvest
+407,20241031,2025-12-08,Tuesday,55,8,May,2,Winter,2025,N,shoulder,None,Fall,Off Season,Y,2,South America Harvest
+765,20241225,2025-07-31,Saturday,55,7,June,3,Winter,2024,Y,shoulder,Independence Day,Fall,Off Season,N,0,Central America Harvest
+701,20240701,2025-01-15,Wednesday,12,11,October,2,Spring,2024,Y,shoulder,None,Winter,Off Season,N,3,Central America Harvest
+4,20231201,2025-11-30,Wednesday,0,4,December,1,Summer,2025,Y,peak,Labor Day,Fall,Off Season,Y,0,Central America Harvest
+521,20240101,2025-09-23,Monday,34,10,April,1,Summer,2023,N,off-season,Black Friday,Winter,Low Season,N,2,Off Harvest
+168,20240825,2025-12-14,Thursday,28,7,December,3,Summer,2024,N,peak,Independence Day,Fall,Peak Season,N,1,Asia Pacific Harvest
+564,20241225,2025-03-01,Sunday,46,12,October,0,Fall,2024,Y,peak,None,Spring,Low Season,N,1,Asia Pacific Harvest
+632,20241031,2025-09-09,Tuesday,44,10,November,3,Summer,2024,Y,off-season,Christmas,Winter,High Season,N,3,Africa Harvest
+1159,20241225,2025-07-15,Tuesday,26,12,July,1,Fall,2023,Y,peak,Christmas,Winter,Peak Season,N,3,Africa Harvest
+1085,20240315,2025-12-08,Sunday,63,24,November,3,Summer,2023,Y,shoulder,New Year's Day,Summer,Off Season,N,5,Africa Harvest
+841,20240102,2025-11-24,Sunday,0,2,February,4,Fall,2025,Y,shoulder,None,Winter,Peak Season,Y,0,Off Harvest
+352,20240102,2025-04-19,Friday,18,6,July,1,Spring,2025,Y,off-season,Christmas,Winter,Low Season,Y,0,Off Harvest
+24,20240102,2025-06-01,Saturday,58,11,September,1,Fall,2025,Y,off-season,Christmas,Winter,Low Season,Y,0,South America Harvest
+1090,20241031,2025-12-29,Thursday,23,7,January,6,Summer,2025,N,shoulder,None,Winter,Low Season,Y,3,Asia Pacific Harvest
+562,20240701,2025-11-08,Thursday,10,4,August,2,Summer,2024,Y,off-season,Memorial Day,Fall,Off Season,Y,6,Africa Harvest
+1147,20240701,2025-06-17,Wednesday,0,8,November,1,Summer,2024,Y,peak,New Year's Day,Spring,Low Season,Y,2,South America Harvest
+794,20240701,2025-05-29,Wednesday,45,8,April,3,Fall,2025,N,shoulder,None,Summer,High Season,N,3,Central America Harvest
+127,20241225,2025-12-18,Friday,38,9,October,4,Summer,2023,N,off-season,Independence Day,Winter,Peak Season,N,3,Off Harvest
+1010,20241225,2025-02-21,Sunday,11,10,March,3,Winter,2024,N,peak,Black Friday,Spring,Off Season,N,1,South America Harvest
+717,20240101,2025-08-18,Sunday,95,0,September,2,Winter,2025,N,off-season,Independence Day,Fall,Off Season,N,6,Central America Harvest
+1129,20240825,2025-04-03,Saturday,30,4,December,3,Fall,2025,N,shoulder,Independence Day,Spring,Peak Season,N,0,South America Harvest
+617,20240825,2025-07-26,Wednesday,0,12,January,3,Winter,2025,N,shoulder,Easter,Fall,High Season,Y,2,Off Harvest
+577,20231201,2025-04-16,Sunday,39,2,March,4,Winter,2025,Y,peak,Christmas,Summer,High Season,N,2,Central America Harvest
+541,20241225,2025-08-04,Thursday,17,6,October,1,Fall,2025,N,off-season,Christmas,Fall,Off Season,N,2,Asia Pacific Harvest
+399,20240701,2025-02-04,Thursday,122,10,April,2,Fall,2024,Y,peak,Valentine's Day,Fall,High Season,Y,2,South America Harvest
+193,20231201,2025-07-19,Friday,13,7,February,7,Spring,2024,N,off-season,Memorial Day,Summer,Peak Season,N,2,Off Harvest
+1293,20240101,2025-11-12,Tuesday,0,10,May,3,Winter,2024,N,off-season,None,Fall,High Season,N,0,South America Harvest
+319,20240101,2025-03-31,Saturday,32,1,October,5,Fall,2025,Y,off-season,Valentine's Day,Winter,Low Season,N,3,Africa Harvest
+854,20241031,2025-07-13,Thursday,14,0,March,5,Winter,2025,Y,peak,Memorial Day,Summer,High Season,N,5,Africa Harvest
+1009,20241031,2025-01-27,Monday,60,1,April,4,Summer,2024,Y,off-season,None,Spring,Low Season,Y,2,Off Harvest
+1203,20240825,2025-03-12,Thursday,47,2,May,3,Winter,2024,Y,peak,Labor Day,Spring,Peak Season,N,1,Central America Harvest
+1278,20240101,2025-09-03,Thursday,31,4,January,3,Summer,2024,Y,shoulder,Easter,Spring,High Season,Y,5,South America Harvest
+96,20240315,2025-02-20,Wednesday,21,5,August,2,Fall,2023,Y,shoulder,Memorial Day,Fall,Low Season,N,3,South America Harvest
+413,20240102,2025-11-16,Thursday,29,4,March,2,Winter,2024,N,shoulder,Easter,Winter,Off Season,N,4,Central America Harvest
+1262,20240101,2026-01-01,Friday,0,3,July,4,Summer,2024,N,off-season,Memorial Day,Fall,Off Season,Y,1,Off Harvest
+1244,20240315,2025-11-17,Friday,57,2,January,4,Spring,2025,N,shoulder,Valentine's Day,Winter,Low Season,Y,0,Off Harvest
+1165,20241225,2025-07-28,Friday,8,4,September,3,Spring,2024,N,shoulder,Labor Day,Spring,Peak Season,N,2,Central America Harvest
+1019,20240315,2025-04-15,Monday,56,6,October,3,Winter,2024,Y,peak,Easter,Fall,Peak Season,Y,1,Africa Harvest
+1243,20240101,2025-09-12,Thursday,0,6,July,2,Summer,2025,Y,off-season,Memorial Day,Spring,Low Season,Y,1,Asia Pacific Harvest
+721,20240701,2025-09-24,Friday,79,6,April,2,Summer,2023,Y,peak,New Year's Day,Spring,Peak Season,N,3,Central America Harvest
+1137,20240102,2025-06-05,Thursday,25,6,January,4,Fall,2023,Y,off-season,Easter,Winter,Off Season,N,0,South America Harvest
+1082,20240102,2025-09-08,Friday,14,6,November,0,Summer,2024,Y,off-season,Black Friday,Summer,High Season,Y,4,Asia Pacific Harvest
+587,20241031,2025-04-10,Sunday,65,13,December,3,Fall,2024,N,peak,None,Summer,Peak Season,N,0,Asia Pacific Harvest
+1289,20241031,2025-01-31,Wednesday,75,7,January,4,Spring,2023,N,peak,Black Friday,Summer,Peak Season,N,8,South America Harvest
+741,20241225,2025-06-23,Thursday,35,6,August,7,Fall,2025,Y,off-season,None,Fall,Off Season,N,1,Asia Pacific Harvest
+1056,20240825,2025-12-13,Monday,9,6,February,3,Spring,2025,Y,shoulder,Christmas,Fall,High Season,N,3,Asia Pacific Harvest
+552,20241031,2025-06-20,Wednesday,0,8,September,1,Winter,2024,Y,peak,Thanksgiving,Spring,Low Season,N,5,Asia Pacific Harvest
+1270,20240825,2025-02-15,Sunday,37,14,September,3,Summer,2024,N,peak,None,Summer,High Season,N,8,Asia Pacific Harvest
+1016,20240315,2025-03-18,Tuesday,61,10,August,7,Winter,2023,N,shoulder,Labor Day,Winter,Low Season,Y,2,Africa Harvest
+1219,20240101,2025-10-04,Thursday,49,6,October,2,Fall,2024,Y,shoulder,Memorial Day,Spring,Peak Season,N,3,Asia Pacific Harvest
+523,20241225,2025-08-31,Thursday,23,6,January,2,Winter,2024,N,peak,Labor Day,Winter,Peak Season,N,2,Africa Harvest
+533,20231201,2025-12-13,Tuesday,42,8,November,0,Summer,2023,Y,off-season,Thanksgiving,Summer,Off Season,Y,1,Africa Harvest
+203,20240315,2025-06-07,Friday,0,5,June,0,Winter,2023,Y,peak,None,Spring,Low Season,N,4,Off Harvest
+1057,20241031,2025-09-07,Wednesday,10,8,October,4,Fall,2025,N,peak,Valentine's Day,Spring,Low Season,N,2,Africa Harvest
+1000,20241031,2025-01-24,Thursday,70,3,June,2,Fall,2025,Y,peak,Independence Day,Winter,Low Season,Y,5,Off Harvest
+818,20241225,2026-01-06,Friday,43,2,January,3,Spring,2023,Y,shoulder,Thanksgiving,Fall,High Season,N,2,Africa Harvest
+1207,20240701,2025-10-31,Tuesday,48,0,February,2,Winter,2023,Y,off-season,None,Fall,Off Season,N,4,Asia Pacific Harvest
+235,20241225,2025-11-22,Tuesday,51,7,May,1,Fall,2023,Y,shoulder,Labor Day,Summer,High Season,N,0,Off Harvest
+968,20241225,2025-10-08,Saturday,0,6,December,2,Fall,2025,Y,shoulder,New Year's Day,Spring,High Season,N,2,Africa Harvest
+1179,20240101,2025-11-06,Wednesday,9,3,August,2,Summer,2025,Y,shoulder,New Year's Day,Spring,Peak Season,N,1,Asia Pacific Harvest
+940,20241031,2025-09-24,Thursday,49,7,November,2,Summer,2024,N,off-season,Black Friday,Summer,Low Season,N,3,Off Harvest
+1259,20240315,2025-09-11,Sunday,34,9,November,3,Fall,2023,N,off-season,Memorial Day,Spring,High Season,N,5,South America Harvest
+436,20241225,2025-07-04,Tuesday,43,27,July,2,Spring,2023,N,off-season,Easter,Spring,Off Season,N,2,South America Harvest
+1138,20231201,2025-04-10,Friday,32,0,October,1,Spring,2025,N,shoulder,Memorial Day,Fall,Off Season,N,0,Off Harvest
+52,20240825,2025-12-08,Thursday,65,3,September,3,Fall,2025,Y,off-season,Black Friday,Summer,Low Season,Y,0,Asia Pacific Harvest
+595,20241031,2025-09-20,Monday,0,11,March,0,Fall,2025,Y,off-season,Easter,Winter,High Season,N,6,Central America Harvest
+1096,20241225,2025-11-02,Tuesday,33,0,March,5,Summer,2023,N,off-season,Christmas,Winter,Low Season,N,3,South America Harvest
+10,20241225,2025-02-17,Saturday,94,7,May,4,Winter,2025,N,peak,Valentine's Day,Summer,Off Season,Y,3,Asia Pacific Harvest
+13,20240102,2025-11-13,Saturday,24,20,November,1,Summer,2024,N,peak,Memorial Day,Summer,Peak Season,N,0,Central America Harvest
+397,20240825,2025-02-17,Sunday,0,3,September,2,Fall,2024,N,peak,Labor Day,Winter,High Season,N,3,Central America Harvest
+214,20231201,2025-12-30,Saturday,42,0,June,5,Fall,2024,N,off-season,Valentine's Day,Fall,High Season,N,2,South America Harvest
+832,20241225,2025-04-17,Tuesday,49,11,January,4,Winter,2025,Y,peak,Valentine's Day,Summer,High Season,N,8,Africa Harvest
+254,20240101,2025-06-19,Saturday,0,5,December,2,Fall,2023,Y,shoulder,Independence Day,Winter,Low Season,Y,0,South America Harvest
+478,20231201,2025-04-05,Thursday,0,4,August,3,Winter,2025,Y,off-season,Labor Day,Winter,High Season,Y,0,Africa Harvest
+1284,20241031,2025-11-25,Saturday,15,14,September,2,Fall,2023,N,shoulder,Black Friday,Spring,Off Season,Y,4,Africa Harvest
+226,20240102,2025-05-25,Saturday,23,22,October,1,Spring,2025,N,peak,Memorial Day,Winter,Off Season,Y,4,South America Harvest
+165,20240101,2025-02-13,Saturday,120,3,February,1,Fall,2023,N,peak,Easter,Winter,High Season,Y,2,Central America Harvest
+511,20240101,2025-07-21,Wednesday,46,7,April,2,Spring,2023,N,shoulder,Black Friday,Summer,Low Season,Y,1,Asia Pacific Harvest
+480,20241031,2025-11-20,Monday,6,7,November,1,Winter,2025,N,shoulder,Christmas,Spring,Peak Season,Y,1,South America Harvest
+1119,20240101,2025-12-12,Tuesday,18,0,December,3,Spring,2024,N,shoulder,None,Spring,Off Season,N,2,Central America Harvest
+1218,20240101,2025-05-18,Friday,33,5,August,1,Winter,2024,Y,shoulder,Christmas,Spring,Off Season,N,2,South America Harvest
+263,20240701,2025-07-04,Tuesday,25,9,January,2,Spring,2024,N,off-season,Black Friday,Summer,Off Season,Y,2,South America Harvest
+938,20240101,2025-06-26,Wednesday,25,8,May,2,Fall,2025,N,peak,Independence Day,Spring,Low Season,N,2,Africa Harvest
+295,20240101,2025-11-20,Saturday,10,7,April,6,Summer,2023,Y,shoulder,Thanksgiving,Winter,Low Season,Y,2,Central America Harvest
+317,20241225,2025-03-03,Friday,64,6,January,3,Summer,2023,Y,off-season,Valentine's Day,Fall,Off Season,N,4,Asia Pacific Harvest
+909,20240102,2025-07-23,Thursday,26,12,September,2,Spring,2023,Y,off-season,Thanksgiving,Summer,Off Season,N,1,Off Harvest
+1029,20240315,2025-08-13,Wednesday,35,0,July,3,Fall,2024,Y,off-season,Labor Day,Fall,Off Season,N,0,Asia Pacific Harvest
+55,20240825,2025-05-10,Thursday,24,6,July,5,Fall,2024,Y,off-season,Labor Day,Winter,Peak Season,N,0,Africa Harvest
+875,20240825,2025-01-16,Wednesday,26,0,December,2,Summer,2024,N,off-season,Valentine's Day,Summer,Low Season,Y,3,South America Harvest
+965,20240701,2025-09-24,Friday,50,13,June,5,Winter,2023,Y,off-season,Memorial Day,Fall,Off Season,Y,4,Africa Harvest
+719,20240825,2025-12-21,Thursday,26,4,September,1,Summer,2024,N,peak,None,Summer,Peak Season,Y,2,Asia Pacific Harvest
+685,20231201,2025-03-08,Wednesday,69,5,June,0,Fall,2025,N,peak,New Year's Day,Winter,Low Season,N,4,Africa Harvest
+153,20231201,2025-05-28,Monday,14,7,February,2,Fall,2024,N,peak,Labor Day,Summer,High Season,N,2,South America Harvest
+1076,20241031,2025-09-05,Tuesday,15,12,September,4,Summer,2024,Y,off-season,Christmas,Spring,High Season,Y,3,Central America Harvest
+1235,20240315,2025-06-18,Tuesday,47,10,September,0,Fall,2025,N,shoulder,None,Winter,Peak Season,Y,3,South America Harvest
+1192,20241031,2025-08-19,Wednesday,38,5,September,2,Fall,2024,N,peak,Valentine's Day,Fall,Peak Season,Y,3,Central America Harvest
+279,20240701,2025-05-20,Friday,0,10,January,2,Fall,2023,N,off-season,Memorial Day,Summer,Off Season,Y,5,Off Harvest
+155,20240101,2025-12-11,Friday,28,17,February,0,Fall,2025,Y,shoulder,New Year's Day,Spring,Peak Season,Y,3,Off Harvest
+590,20240701,2025-11-05,Wednesday,94,8,December,4,Fall,2023,N,off-season,Labor Day,Winter,Low Season,N,3,Central America Harvest
+1263,20240825,2025-11-22,Sunday,20,0,January,0,Winter,2025,N,peak,None,Winter,High Season,Y,0,Asia Pacific Harvest
+303,20231201,2025-02-18,Tuesday,15,8,April,1,Summer,2025,Y,peak,Easter,Winter,Low Season,N,5,Off Harvest
+900,20240701,2025-04-03,Saturday,22,2,November,1,Summer,2024,Y,off-season,Independence Day,Fall,Off Season,N,1,Central America Harvest
+1177,20240102,2025-05-21,Monday,91,2,December,5,Fall,2023,N,peak,Valentine's Day,Spring,Peak Season,N,3,Asia Pacific Harvest
+332,20240101,2025-09-04,Tuesday,8,11,January,3,Winter,2025,Y,peak,Thanksgiving,Fall,Low Season,Y,1,Africa Harvest
+578,20241031,2025-12-31,Thursday,95,11,May,3,Summer,2023,Y,off-season,Easter,Spring,Peak Season,Y,2,Asia Pacific Harvest
+1127,20241031,2025-10-27,Friday,46,8,February,4,Winter,2024,Y,off-season,None,Summer,Off Season,N,4,Asia Pacific Harvest
+912,20240701,2026-01-07,Monday,87,9,October,2,Fall,2025,N,shoulder,Black Friday,Spring,Low Season,N,1,Africa Harvest
+1277,20241031,2025-07-31,Tuesday,0,9,October,5,Winter,2023,Y,off-season,Labor Day,Summer,Off Season,N,2,Asia Pacific Harvest
+282,20231201,2025-12-22,Saturday,45,8,September,2,Winter,2024,N,shoulder,Memorial Day,Summer,Low Season,Y,2,Central America Harvest
+1178,20240102,2025-01-27,Saturday,49,14,August,2,Summer,2023,N,peak,Easter,Spring,Peak Season,Y,2,Off Harvest
+202,20240102,2025-05-05,Monday,31,10,September,1,Fall,2025,N,peak,Memorial Day,Fall,Low Season,N,2,South America Harvest
+1095,20241031,2025-05-07,Friday,27,8,March,8,Spring,2025,N,off-season,None,Summer,Peak Season,N,3,Asia Pacific Harvest
+1032,20241225,2025-08-27,Wednesday,18,11,December,2,Spring,2023,N,shoulder,Easter,Winter,Peak Season,N,2,Asia Pacific Harvest
+112,20240701,2025-08-05,Tuesday,19,9,April,2,Winter,2023,Y,shoulder,Valentine's Day,Spring,Low Season,Y,3,Off Harvest
+315,20240102,2025-10-20,Thursday,28,10,December,2,Fall,2025,Y,shoulder,Black Friday,Spring,Off Season,N,4,Off Harvest
+90,20241031,2025-08-09,Sunday,29,6,April,3,Winter,2023,Y,off-season,New Year's Day,Spring,High Season,N,5,South America Harvest
+1114,20240315,2025-10-17,Tuesday,38,12,December,4,Spring,2025,N,off-season,Labor Day,Spring,Off Season,N,3,Central America Harvest
+107,20240101,2025-08-01,Friday,0,7,March,1,Summer,2023,Y,off-season,Memorial Day,Summer,Peak Season,N,5,South America Harvest
+78,20240825,2025-09-21,Saturday,55,0,May,0,Summer,2023,Y,peak,Christmas,Spring,Low Season,Y,3,Off Harvest
+364,20240825,2025-08-15,Friday,9,9,September,0,Winter,2023,N,peak,Black Friday,Spring,Peak Season,N,0,Central America Harvest
+1241,20231201,2025-06-18,Thursday,40,4,June,2,Summer,2024,Y,off-season,New Year's Day,Summer,Peak Season,Y,0,Africa Harvest
+177,20240101,2025-05-01,Friday,36,4,March,6,Winter,2024,Y,shoulder,Black Friday,Summer,High Season,Y,3,Central America Harvest
+505,20240825,2025-04-11,Wednesday,10,14,February,4,Summer,2023,N,off-season,New Year's Day,Summer,Low Season,Y,1,South America Harvest
+1230,20240102,2025-07-30,Saturday,18,0,May,3,Fall,2024,N,off-season,New Year's Day,Spring,Off Season,N,2,Africa Harvest
+253,20240101,2025-03-26,Sunday,7,8,December,2,Summer,2025,Y,off-season,Independence Day,Winter,Peak Season,Y,3,Asia Pacific Harvest
+906,20231201,2025-02-06,Thursday,24,14,October,1,Winter,2024,N,shoulder,None,Fall,Low Season,Y,3,Africa Harvest
+297,20240102,2025-08-09,Wednesday,44,6,October,0,Spring,2025,Y,shoulder,Thanksgiving,Summer,High Season,Y,2,Central America Harvest
+1154,20240701,2025-03-23,Friday,29,4,April,0,Fall,2025,Y,shoulder,None,Summer,Low Season,Y,1,Off Harvest
+1144,20240701,2025-12-23,Tuesday,21,6,September,5,Spring,2024,Y,shoulder,Easter,Fall,High Season,Y,2,South America Harvest
+113,20240825,2025-07-20,Monday,2,18,September,2,Winter,2024,Y,peak,Thanksgiving,Winter,Low Season,Y,7,Asia Pacific Harvest
+194,20241225,2025-09-28,Sunday,48,7,May,4,Fall,2023,N,shoulder,None,Fall,High Season,Y,3,Africa Harvest
+1116,20241225,2025-08-11,Monday,0,0,January,5,Spring,2025,N,peak,Memorial Day,Spring,Low Season,N,2,Off Harvest
+1038,20240315,2025-12-17,Wednesday,30,10,May,2,Summer,2023,N,off-season,Christmas,Fall,High Season,N,3,Off Harvest
+21,20231201,2025-03-11,Saturday,39,0,October,1,Fall,2024,N,peak,Black Friday,Fall,Low Season,Y,3,Asia Pacific Harvest
+1168,20240825,2025-06-13,Sunday,30,0,November,0,Spring,2025,Y,shoulder,New Year's Day,Spring,Off Season,N,2,Africa Harvest
+356,20240825,2025-10-19,Monday,44,12,September,3,Summer,2025,N,shoulder,None,Summer,Peak Season,N,3,Africa Harvest
+768,20241225,2025-03-14,Wednesday,26,2,October,1,Winter,2023,Y,peak,Black Friday,Winter,Off Season,N,3,South America Harvest
+1223,20240101,2025-04-28,Saturday,10,2,August,2,Fall,2025,N,off-season,Independence Day,Summer,Off Season,Y,3,Africa Harvest
+109,20240315,2025-03-01,Saturday,56,11,August,3,Summer,2023,Y,shoulder,New Year's Day,Winter,High Season,N,5,Central America Harvest
+500,20240701,2025-12-12,Tuesday,44,10,June,0,Fall,2024,Y,shoulder,Black Friday,Summer,Off Season,N,4,Africa Harvest
+1118,20240701,2025-08-11,Sunday,0,10,May,1,Winter,2025,Y,peak,Thanksgiving,Summer,Off Season,N,1,South America Harvest
+860,20241225,2025-08-17,Sunday,41,10,August,3,Spring,2024,N,shoulder,Independence Day,Spring,High Season,N,3,Central America Harvest
+1027,20240315,2025-08-12,Sunday,108,0,May,4,Winter,2023,N,off-season,None,Winter,Off Season,N,5,South America Harvest
+1012,20240825,2025-08-16,Wednesday,51,9,June,4,Winter,2025,N,peak,Thanksgiving,Fall,Peak Season,N,2,South America Harvest
+359,20241225,2025-08-29,Wednesday,49,7,April,4,Spring,2023,Y,shoulder,New Year's Day,Summer,Off Season,Y,0,South America Harvest
+791,20240825,2025-06-23,Thursday,5,6,July,4,Winter,2024,N,shoulder,Christmas,Spring,High Season,N,0,South America Harvest
+456,20231201,2025-05-08,Wednesday,0,0,January,3,Spring,2025,Y,peak,Black Friday,Winter,Low Season,N,3,Asia Pacific Harvest
+1161,20240825,2025-05-27,Monday,18,2,December,2,Fall,2025,N,shoulder,Independence Day,Spring,Off Season,N,2,Central America Harvest
+1162,20240101,2025-06-15,Saturday,0,6,November,3,Spring,2025,N,shoulder,Black Friday,Summer,Peak Season,N,2,South America Harvest
+851,20241225,2025-05-24,Saturday,29,6,February,1,Summer,2023,Y,off-season,Thanksgiving,Summer,Off Season,Y,2,Asia Pacific Harvest
+1269,20240701,2025-09-28,Friday,4,10,May,2,Summer,2025,Y,off-season,Christmas,Spring,Peak Season,N,1,South America Harvest
+381,20241031,2025-06-05,Friday,44,22,June,5,Summer,2025,Y,shoulder,Labor Day,Spring,High Season,N,2,Off Harvest
+696,20241225,2025-03-09,Wednesday,4,7,October,4,Winter,2024,Y,shoulder,Memorial Day,Summer,Off Season,Y,3,South America Harvest
+304,20240315,2025-09-24,Sunday,20,9,November,5,Fall,2025,Y,off-season,Labor Day,Winter,Low Season,N,3,Africa Harvest
+163,20240101,2025-12-22,Wednesday,53,11,September,0,Spring,2024,Y,off-season,Independence Day,Fall,Low Season,Y,1,Asia Pacific Harvest
+1260,20240101,2025-12-17,Thursday,58,2,September,3,Winter,2025,N,off-season,Valentine's Day,Winter,High Season,Y,2,Central America Harvest
+762,20240102,2025-03-21,Wednesday,0,11,July,2,Fall,2024,N,off-season,Thanksgiving,Winter,Peak Season,Y,3,Asia Pacific Harvest
+1134,20240701,2025-03-10,Sunday,33,11,November,1,Spring,2023,N,peak,None,Spring,Low Season,Y,10,Asia Pacific Harvest
+572,20240101,2025-03-17,Sunday,56,22,December,1,Winter,2023,N,peak,Black Friday,Winter,Off Season,Y,1,Central America Harvest
+571,20240102,2025-06-19,Friday,39,7,April,3,Winter,2024,N,shoulder,Independence Day,Winter,Off Season,N,2,Asia Pacific Harvest
+1037,20240102,2025-07-08,Tuesday,21,6,April,0,Spring,2024,N,shoulder,Memorial Day,Spring,Off Season,Y,2,South America Harvest
+1115,20240701,2025-07-19,Thursday,55,4,June,4,Summer,2025,N,off-season,Labor Day,Summer,Peak Season,N,5,South America Harvest
+635,20240701,2025-03-12,Thursday,25,9,January,2,Winter,2024,N,peak,None,Spring,Off Season,N,3,Off Harvest
+750,20240102,2025-03-28,Tuesday,0,5,May,2,Fall,2023,N,off-season,Valentine's Day,Summer,Peak Season,N,1,South America Harvest
+1171,20241225,2025-04-05,Saturday,40,7,March,2,Spring,2023,N,off-season,Easter,Spring,Peak Season,Y,2,South America Harvest
+336,20231201,2025-10-27,Saturday,37,20,August,2,Winter,2024,N,peak,Black Friday,Winter,High Season,N,1,South America Harvest
+371,20241225,2025-10-29,Tuesday,36,6,August,0,Summer,2025,Y,off-season,None,Fall,Low Season,N,4,Central America Harvest
+1153,20240101,2025-11-30,Wednesday,47,11,February,0,Spring,2024,Y,off-season,Christmas,Spring,Off Season,N,3,Central America Harvest
+64,20231201,2025-04-17,Friday,59,4,January,2,Spring,2025,Y,peak,Memorial Day,Spring,High Season,Y,2,Central America Harvest
+593,20231201,2025-11-05,Saturday,58,3,June,2,Summer,2025,N,peak,Thanksgiving,Summer,High Season,N,3,Off Harvest
+915,20240315,2025-02-06,Friday,31,0,December,1,Fall,2023,Y,off-season,Memorial Day,Fall,High Season,N,3,Central America Harvest
+309,20240315,2025-12-23,Wednesday,36,7,April,1,Summer,2023,Y,shoulder,Christmas,Spring,Off Season,N,2,Asia Pacific Harvest
+622,20240701,2025-08-07,Monday,32,4,January,3,Summer,2024,Y,off-season,New Year's Day,Winter,Low Season,Y,4,Central America Harvest
+711,20240701,2025-12-15,Saturday,13,0,June,5,Fall,2025,N,shoulder,Memorial Day,Winter,Peak Season,Y,3,Asia Pacific Harvest
+1024,20240101,2025-04-29,Wednesday,15,3,April,4,Summer,2025,Y,off-season,New Year's Day,Winter,Peak Season,N,3,South America Harvest
+47,20240825,2025-01-22,Sunday,14,1,August,3,Summer,2024,N,peak,Black Friday,Fall,Peak Season,Y,2,Central America Harvest
+488,20231201,2025-06-24,Thursday,26,12,June,3,Fall,2024,N,shoulder,Labor Day,Fall,Peak Season,Y,1,Asia Pacific Harvest
+946,20240101,2025-03-01,Friday,40,16,December,1,Winter,2024,N,shoulder,None,Spring,High Season,N,1,Africa Harvest
+445,20241031,2025-08-30,Friday,52,11,May,2,Summer,2025,N,peak,Christmas,Summer,Low Season,Y,3,Asia Pacific Harvest
+1018,20240825,2025-06-12,Monday,0,7,December,2,Winter,2024,N,peak,Black Friday,Fall,Low Season,Y,0,South America Harvest
+555,20241031,2025-08-21,Tuesday,50,7,November,6,Winter,2024,N,peak,None,Fall,Peak Season,N,1,Central America Harvest
+423,20241031,2025-08-24,Tuesday,0,6,April,2,Winter,2023,Y,shoulder,Easter,Winter,Peak Season,N,1,South America Harvest
+697,20240102,2025-12-05,Sunday,43,5,May,2,Spring,2025,Y,off-season,Independence Day,Summer,Peak Season,N,0,South America Harvest
+1216,20231201,2025-12-10,Tuesday,24,9,January,4,Winter,2023,Y,off-season,None,Summer,Peak Season,Y,1,Off Harvest
+549,20240101,2025-06-21,Tuesday,49,4,September,5,Spring,2024,N,off-season,Memorial Day,Winter,Off Season,N,4,Off Harvest
+365,20231201,2025-01-15,Sunday,57,5,October,0,Fall,2025,Y,peak,Thanksgiving,Fall,Off Season,N,3,South America Harvest
+694,20240101,2025-05-27,Monday,17,0,December,2,Spring,2024,Y,shoulder,Labor Day,Spring,High Season,Y,1,Asia Pacific Harvest
+958,20240701,2025-07-10,Tuesday,0,3,January,0,Winter,2025,N,shoulder,Christmas,Winter,Off Season,Y,1,South America Harvest
+1066,20240101,2025-05-09,Friday,37,5,October,3,Fall,2025,N,shoulder,Labor Day,Spring,Off Season,Y,6,Asia Pacific Harvest
+1191,20241225,2025-08-18,Friday,0,6,May,0,Summer,2024,Y,peak,Memorial Day,Summer,Peak Season,Y,4,South America Harvest
+1174,20241031,2025-05-20,Friday,0,5,September,2,Fall,2024,N,off-season,New Year's Day,Winter,Off Season,N,6,Asia Pacific Harvest
+409,20240825,2025-03-24,Friday,3,5,December,3,Winter,2023,N,off-season,Easter,Summer,Off Season,N,6,Africa Harvest
+1229,20240102,2025-06-17,Friday,26,2,October,1,Fall,2023,N,shoulder,Memorial Day,Winter,High Season,N,3,Central America Harvest
+550,20240101,2025-06-13,Wednesday,22,11,September,4,Fall,2024,N,off-season,Thanksgiving,Summer,Peak Season,N,4,South America Harvest
+333,20241031,2025-03-02,Tuesday,21,6,October,2,Winter,2025,Y,shoulder,Memorial Day,Fall,Peak Season,Y,2,Africa Harvest
+232,20240315,2025-08-03,Saturday,28,2,November,3,Fall,2024,Y,peak,Valentine's Day,Spring,Low Season,Y,2,Asia Pacific Harvest
+324,20241225,2025-12-05,Thursday,23,0,May,2,Fall,2023,N,shoulder,Memorial Day,Summer,Off Season,N,2,Central America Harvest
+1233,20241225,2025-03-24,Wednesday,25,3,January,3,Spring,2024,N,peak,Thanksgiving,Summer,Off Season,N,1,Asia Pacific Harvest
+97,20231201,2025-07-23,Tuesday,87,7,March,0,Fall,2024,Y,peak,Christmas,Winter,Peak Season,Y,3,South America Harvest
+326,20240825,2025-02-25,Tuesday,87,5,July,1,Spring,2025,Y,off-season,Christmas,Spring,Low Season,N,3,Africa Harvest
+73,20240315,2025-03-27,Saturday,36,8,December,1,Fall,2025,N,peak,Independence Day,Summer,High Season,N,5,Central America Harvest
+1141,20240825,2025-05-12,Monday,107,1,May,2,Winter,2024,Y,peak,Thanksgiving,Fall,Peak Season,Y,3,Africa Harvest
+1205,20240102,2025-04-04,Thursday,70,0,October,3,Summer,2024,N,shoulder,Easter,Fall,Peak Season,Y,2,South America Harvest
+236,20241031,2025-06-22,Thursday,50,4,September,3,Winter,2024,N,peak,Black Friday,Fall,Low Season,Y,3,Central America Harvest
+885,20231201,2025-03-26,Saturday,29,13,July,4,Fall,2023,Y,off-season,None,Summer,High Season,N,2,Asia Pacific Harvest
+225,20231201,2025-08-05,Wednesday,23,1,March,2,Winter,2023,Y,shoulder,Thanksgiving,Summer,Off Season,N,0,Africa Harvest
+341,20240825,2025-07-23,Monday,73,0,March,4,Fall,2024,N,shoulder,Christmas,Winter,Low Season,N,0,Off Harvest
+817,20240315,2026-01-03,Sunday,13,6,December,2,Summer,2023,N,shoulder,Valentine's Day,Winter,Low Season,N,3,Africa Harvest
+157,20240315,2025-12-11,Friday,26,7,December,0,Winter,2024,N,peak,Independence Day,Winter,High Season,N,0,Off Harvest
+245,20240102,2025-08-25,Wednesday,0,8,March,0,Summer,2025,N,shoulder,New Year's Day,Spring,Peak Season,Y,3,South America Harvest
+1169,20240102,2025-08-26,Wednesday,32,13,August,1,Fall,2023,N,peak,Labor Day,Winter,Low Season,Y,5,Central America Harvest
+630,20240102,2025-07-15,Sunday,61,0,September,4,Spring,2025,Y,shoulder,Christmas,Spring,Low Season,N,0,Africa Harvest
+1064,20240825,2025-10-30,Friday,45,13,January,2,Spring,2025,Y,off-season,Easter,Summer,Peak Season,N,4,Central America Harvest
+1080,20241031,2025-06-05,Thursday,48,5,July,2,Winter,2025,Y,peak,Labor Day,Summer,Peak Season,Y,2,Central America Harvest
+1021,20240701,2025-05-30,Wednesday,62,5,July,2,Spring,2025,N,off-season,Thanksgiving,Summer,Low Season,N,3,South America Harvest
+703,20240101,2025-07-15,Monday,30,3,October,2,Spring,2025,Y,off-season,Memorial Day,Winter,High Season,Y,0,Central America Harvest
+877,20240701,2025-06-26,Thursday,81,0,January,1,Fall,2023,Y,shoulder,Valentine's Day,Fall,High Season,N,0,Asia Pacific Harvest
+1091,20240825,2025-07-19,Monday,49,4,November,4,Spring,2024,Y,peak,New Year's Day,Fall,High Season,Y,2,Asia Pacific Harvest
+628,20240101,2025-11-26,Monday,34,11,March,4,Winter,2025,Y,peak,Black Friday,Spring,High Season,Y,4,South America Harvest
+1136,20240101,2025-12-30,Tuesday,5,0,December,2,Summer,2025,Y,shoulder,Thanksgiving,Summer,Low Season,Y,3,Africa Harvest
+1083,20240102,2025-06-11,Friday,35,3,July,4,Winter,2023,N,peak,Memorial Day,Summer,High Season,N,1,Asia Pacific Harvest
+682,20241031,2025-07-10,Sunday,28,7,February,0,Summer,2024,N,off-season,Independence Day,Winter,Peak Season,Y,5,Central America Harvest
+68,20240701,2025-12-11,Sunday,0,7,July,4,Spring,2023,Y,off-season,Labor Day,Fall,Peak Season,Y,4,Central America Harvest
+87,20231201,2025-11-24,Wednesday,75,5,October,0,Fall,2023,N,shoulder,Memorial Day,Summer,Low Season,N,4,South America Harvest
+826,20241225,2025-08-27,Monday,30,8,July,1,Fall,2024,Y,off-season,Memorial Day,Winter,Peak Season,N,4,Central America Harvest
+400,20231201,2025-07-12,Monday,8,7,September,1,Winter,2023,N,off-season,Independence Day,Fall,Low Season,Y,3,Asia Pacific Harvest
+1128,20241031,2025-04-21,Friday,44,12,November,2,Summer,2024,Y,shoulder,Independence Day,Winter,High Season,Y,2,South America Harvest
+689,20231201,2025-07-12,Saturday,14,17,May,1,Winter,2024,Y,peak,Memorial Day,Fall,Low Season,Y,1,Central America Harvest
+984,20240102,2025-06-07,Tuesday,23,0,July,4,Summer,2025,Y,off-season,Valentine's Day,Winter,High Season,Y,1,Africa Harvest
+95,20240102,2025-07-21,Saturday,33,7,June,3,Fall,2023,N,peak,Memorial Day,Summer,Off Season,Y,1,South America Harvest
+116,20240315,2025-12-30,Wednesday,0,9,April,4,Summer,2025,N,off-season,Easter,Fall,High Season,Y,0,Asia Pacific Harvest
+197,20231201,2025-08-24,Friday,36,5,November,2,Fall,2025,Y,peak,Memorial Day,Spring,Low Season,Y,5,Asia Pacific Harvest
+1287,20240102,2025-02-07,Sunday,7,26,April,2,Fall,2025,N,shoulder,None,Summer,High Season,N,1,Asia Pacific Harvest
+781,20240102,2025-07-28,Wednesday,37,10,November,1,Spring,2023,N,off-season,Christmas,Winter,Peak Season,Y,3,Africa Harvest
+716,20231201,2025-09-20,Wednesday,42,0,October,2,Spring,2024,N,peak,Black Friday,Summer,Peak Season,Y,2,Africa Harvest
+1035,20240315,2025-03-24,Thursday,54,0,March,2,Spring,2023,N,peak,New Year's Day,Spring,High Season,N,5,Asia Pacific Harvest
+911,20240102,2026-01-02,Tuesday,26,8,April,3,Summer,2025,N,peak,Valentine's Day,Fall,High Season,Y,2,Asia Pacific Harvest
+910,20240701,2025-09-15,Thursday,21,9,May,5,Spring,2025,N,off-season,Valentine's Day,Winter,Peak Season,Y,2,Asia Pacific Harvest
+675,20240102,2025-02-09,Saturday,0,6,April,2,Fall,2025,Y,off-season,Black Friday,Spring,High Season,Y,5,Off Harvest
+293,20240315,2025-05-12,Thursday,33,0,September,6,Winter,2025,N,off-season,Easter,Fall,Off Season,N,2,Central America Harvest
+448,20240825,2025-05-27,Saturday,26,10,April,4,Winter,2024,Y,shoulder,Black Friday,Spring,Peak Season,N,2,Off Harvest
+706,20231201,2025-06-22,Wednesday,0,2,May,3,Spring,2025,N,peak,Christmas,Fall,Peak Season,Y,1,Off Harvest
+370,20241225,2025-03-05,Saturday,25,5,May,2,Fall,2024,N,shoulder,Memorial Day,Spring,Off Season,Y,0,Africa Harvest
+439,20240315,2025-10-29,Thursday,55,9,June,2,Summer,2024,Y,shoulder,Easter,Summer,Low Season,Y,4,Asia Pacific Harvest
+110,20240101,2025-06-19,Tuesday,8,9,February,4,Spring,2024,N,peak,None,Spring,High Season,N,2,Off Harvest
+210,20241225,2025-12-03,Wednesday,79,5,May,1,Summer,2025,N,off-season,Black Friday,Winter,High Season,Y,4,South America Harvest
+170,20240102,2025-05-20,Wednesday,21,13,August,3,Summer,2024,N,off-season,Black Friday,Winter,Off Season,N,1,South America Harvest
+372,20241225,2025-11-27,Saturday,28,9,December,4,Winter,2023,Y,peak,Christmas,Spring,Low Season,Y,3,Central America Harvest
+1290,20240102,2025-02-13,Wednesday,87,11,August,3,Fall,2023,N,off-season,Labor Day,Spring,Low Season,Y,4,Off Harvest
+1189,20240101,2025-09-20,Sunday,91,11,November,5,Fall,2023,N,peak,Christmas,Winter,Low Season,N,1,South America Harvest
+805,20240315,2025-02-16,Thursday,51,2,December,0,Winter,2025,Y,peak,Christmas,Spring,Off Season,N,3,Off Harvest
+515,20240825,2025-12-27,Tuesday,14,13,September,5,Spring,2024,N,shoulder,Easter,Fall,Low Season,N,7,Africa Harvest
+776,20240102,2025-02-09,Friday,27,0,December,3,Winter,2025,N,peak,Valentine's Day,Spring,Off Season,Y,1,Off Harvest
+15,20241225,2025-05-02,Saturday,0,6,September,3,Fall,2024,Y,shoulder,Memorial Day,Spring,Low Season,Y,4,Central America Harvest
+1271,20240101,2025-04-01,Tuesday,3,7,December,5,Summer,2024,N,shoulder,Black Friday,Summer,Off Season,Y,3,Off Harvest
+1272,20240825,2025-12-25,Saturday,78,2,May,2,Summer,2024,N,peak,Labor Day,Spring,High Season,N,7,Central America Harvest
+137,20241225,2025-06-19,Monday,4,10,December,5,Spring,2023,N,shoulder,None,Fall,Off Season,N,4,Central America Harvest
+1182,20240315,2025-05-16,Saturday,24,5,January,3,Winter,2023,Y,shoulder,Black Friday,Winter,Low Season,Y,3,Africa Harvest
+1294,20240102,2025-07-23,Tuesday,34,10,January,5,Summer,2025,N,off-season,Thanksgiving,Winter,Low Season,Y,5,South America Harvest
+803,20241031,2025-03-12,Sunday,0,6,November,0,Summer,2025,Y,shoulder,Easter,Fall,Peak Season,Y,3,Off Harvest
+198,20240102,2025-02-17,Wednesday,40,7,July,3,Summer,2025,N,off-season,Valentine's Day,Winter,Off Season,Y,1,Off Harvest
+690,20240315,2025-07-21,Saturday,18,0,December,2,Summer,2024,Y,shoulder,New Year's Day,Winter,Off Season,N,0,Asia Pacific Harvest
+1256,20240101,2025-05-25,Monday,6,12,August,1,Summer,2025,N,off-season,Memorial Day,Summer,Off Season,N,6,South America Harvest
+761,20240825,2025-06-06,Monday,77,4,May,2,Fall,2025,Y,off-season,Thanksgiving,Spring,Low Season,Y,0,Central America Harvest
+1068,20241031,2025-12-28,Saturday,17,5,February,4,Winter,2024,Y,shoulder,Christmas,Winter,High Season,N,0,Central America Harvest
+54,20240101,2025-08-15,Friday,26,8,September,6,Winter,2024,N,shoulder,Christmas,Summer,Low Season,N,1,Central America Harvest
+797,20240825,2025-07-09,Monday,64,0,October,0,Fall,2024,N,shoulder,Labor Day,Spring,Peak Season,Y,1,Asia Pacific Harvest
+228,20240701,2025-09-02,Saturday,0,2,November,0,Fall,2024,N,off-season,Easter,Spring,Peak Season,N,2,Central America Harvest
+1283,20240102,2025-08-24,Tuesday,11,1,October,2,Spring,2023,Y,off-season,New Year's Day,Fall,Off Season,Y,0,South America Harvest
+952,20240315,2025-01-28,Thursday,0,4,August,3,Fall,2024,N,off-season,Easter,Summer,Low Season,N,8,Central America Harvest
+882,20240825,2025-05-30,Tuesday,16,9,July,1,Winter,2025,N,off-season,Black Friday,Winter,Low Season,Y,2,Africa Harvest
+192,20240701,2025-02-05,Friday,123,2,December,3,Winter,2025,Y,off-season,Christmas,Summer,Off Season,N,2,Africa Harvest
+1258,20240102,2025-03-02,Monday,30,10,November,2,Spring,2025,Y,shoulder,Easter,Winter,High Season,N,3,South America Harvest
+1074,20240701,2025-08-17,Friday,0,9,November,4,Winter,2023,N,peak,Easter,Summer,Low Season,N,2,Off Harvest
+531,20241225,2025-12-03,Thursday,25,4,November,4,Winter,2024,N,shoulder,Christmas,Spring,Off Season,N,4,Central America Harvest
+802,20241225,2025-05-21,Monday,90,3,April,0,Summer,2023,Y,peak,None,Fall,Off Season,Y,3,Off Harvest
+671,20241031,2025-06-07,Tuesday,10,9,November,2,Spring,2023,Y,shoulder,Thanksgiving,Fall,High Season,N,2,Asia Pacific Harvest
+573,20231201,2025-09-15,Thursday,67,6,February,2,Fall,2023,Y,shoulder,Labor Day,Winter,Low Season,N,1,South America Harvest
+1155,20240101,2025-04-28,Thursday,31,8,March,4,Spring,2024,Y,off-season,Black Friday,Winter,High Season,N,3,Off Harvest
+474,20241225,2025-08-25,Wednesday,32,14,June,3,Fall,2024,N,shoulder,New Year's Day,Spring,Off Season,Y,3,Off Harvest
+237,20240102,2025-02-15,Thursday,29,18,February,4,Fall,2023,N,peak,Thanksgiving,Fall,High Season,Y,4,South America Harvest
+1015,20240701,2025-01-24,Wednesday,28,4,March,2,Spring,2023,Y,off-season,Valentine's Day,Summer,Low Season,Y,1,Off Harvest
+554,20241225,2025-08-02,Wednesday,29,16,November,3,Spring,2024,N,peak,Black Friday,Fall,Peak Season,Y,2,Central America Harvest
+94,20241031,2025-02-13,Tuesday,0,7,December,3,Fall,2024,Y,shoulder,Labor Day,Winter,Off Season,N,1,Central America Harvest
+612,20240701,2025-04-03,Sunday,36,1,January,3,Winter,2024,N,shoulder,New Year's Day,Fall,Off Season,N,8,Central America Harvest
+712,20240102,2025-02-19,Sunday,0,13,July,0,Spring,2024,Y,off-season,New Year's Day,Winter,Off Season,Y,4,South America Harvest
+1126,20240315,2025-12-14,Friday,0,5,March,4,Spring,2024,Y,peak,Independence Day,Summer,Peak Season,Y,3,Asia Pacific Harvest
+1227,20241031,2025-03-10,Monday,8,6,November,3,Summer,2024,N,off-season,Valentine's Day,Fall,Low Season,N,4,Central America Harvest
+615,20240701,2025-10-20,Sunday,0,8,January,4,Fall,2024,N,off-season,Labor Day,Spring,Low Season,Y,2,Asia Pacific Harvest
+947,20240701,2025-01-25,Sunday,20,2,June,6,Fall,2024,Y,shoulder,Thanksgiving,Summer,High Season,N,3,Off Harvest
+699,20231201,2025-09-01,Thursday,13,0,March,3,Fall,2025,Y,shoulder,Thanksgiving,Winter,High Season,Y,3,Africa Harvest
+863,20241225,2025-05-12,Saturday,19,7,June,3,Summer,2023,N,peak,Christmas,Spring,Off Season,N,2,Central America Harvest
+1183,20231201,2025-08-03,Tuesday,26,4,October,4,Fall,2024,Y,off-season,Easter,Spring,Off Season,Y,3,Asia Pacific Harvest
+868,20241225,2025-09-21,Monday,47,6,December,1,Spring,2024,N,peak,New Year's Day,Fall,High Season,Y,4,Asia Pacific Harvest
+25,20240825,2025-08-11,Friday,87,16,August,4,Summer,2024,N,off-season,Christmas,Spring,High Season,Y,4,South America Harvest
+468,20241225,2025-08-25,Monday,25,3,June,0,Summer,2024,Y,peak,New Year's Day,Summer,Off Season,N,1,Off Harvest
+1253,20241031,2025-06-09,Saturday,28,10,March,4,Fall,2023,N,shoulder,Valentine's Day,Fall,Peak Season,N,0,Off Harvest
+104,20240701,2025-05-22,Monday,0,7,December,3,Summer,2025,N,shoulder,Valentine's Day,Fall,High Season,Y,3,Off Harvest
+1164,20240102,2025-10-09,Saturday,35,12,February,3,Summer,2023,Y,off-season,Memorial Day,Winter,Peak Season,Y,1,Africa Harvest
+879,20240701,2025-11-19,Monday,46,0,August,3,Winter,2025,N,peak,Valentine's Day,Fall,Peak Season,Y,3,Central America Harvest
+38,20240825,2025-12-09,Tuesday,0,10,July,1,Fall,2024,N,shoulder,Valentine's Day,Winter,Low Season,N,4,South America Harvest
+264,20240825,2025-12-15,Tuesday,35,11,March,10,Summer,2025,Y,off-season,Independence Day,Spring,Peak Season,Y,2,Asia Pacific Harvest
+6,20240101,2025-06-23,Thursday,32,14,October,1,Fall,2024,N,peak,Independence Day,Winter,High Season,Y,2,Africa Harvest
+1094,20240825,2025-09-30,Tuesday,14,12,June,1,Summer,2025,Y,off-season,Thanksgiving,Spring,Peak Season,Y,4,South America Harvest
+290,20241031,2025-08-08,Thursday,6,8,August,1,Fall,2025,N,shoulder,None,Spring,High Season,Y,2,Central America Harvest
+201,20240315,2025-07-12,Wednesday,0,7,May,3,Summer,2025,N,off-season,Christmas,Spring,High Season,N,2,Central America Harvest
+922,20240825,2025-10-14,Monday,23,6,March,2,Fall,2024,Y,off-season,New Year's Day,Summer,Peak Season,N,2,South America Harvest
+251,20240101,2025-02-07,Saturday,44,1,January,2,Summer,2024,Y,off-season,New Year's Day,Fall,High Season,Y,0,South America Harvest
+1097,20241031,2025-03-06,Tuesday,6,9,January,2,Spring,2024,N,off-season,None,Winter,Low Season,N,3,South America Harvest
+1103,20241225,2025-06-14,Sunday,50,17,February,3,Fall,2025,N,shoulder,Labor Day,Winter,Peak Season,N,1,Off Harvest
+1001,20240101,2025-02-05,Monday,27,2,August,1,Winter,2023,N,peak,New Year's Day,Spring,Low Season,Y,1,Asia Pacific Harvest
+443,20240101,2025-01-21,Monday,28,10,August,2,Fall,2023,N,peak,Easter,Fall,Low Season,Y,2,Asia Pacific Harvest
+204,20231201,2025-05-08,Thursday,44,10,March,3,Summer,2025,Y,shoulder,Black Friday,Winter,Peak Season,Y,4,South America Harvest
+454,20241225,2025-05-01,Saturday,79,6,June,0,Fall,2023,N,shoulder,Valentine's Day,Winter,Off Season,N,1,Central America Harvest
+1109,20231201,2025-04-05,Friday,4,6,December,2,Winter,2023,Y,peak,Thanksgiving,Fall,High Season,N,2,Off Harvest
+503,20240102,2025-08-13,Thursday,28,7,March,2,Summer,2023,Y,shoulder,Memorial Day,Summer,Off Season,Y,7,Central America Harvest
+1266,20240315,2025-04-11,Tuesday,52,14,January,3,Fall,2024,N,shoulder,Labor Day,Spring,Low Season,Y,2,South America Harvest
+639,20240102,2025-06-06,Thursday,53,9,April,0,Winter,2023,N,shoulder,None,Spring,Low Season,N,2,Africa Harvest
+919,20240315,2025-10-16,Wednesday,5,13,June,1,Fall,2025,Y,off-season,Memorial Day,Summer,High Season,N,1,Off Harvest
+822,20240315,2026-01-03,Sunday,27,1,February,7,Summer,2023,Y,off-season,Valentine's Day,Winter,Off Season,Y,2,Asia Pacific Harvest
+708,20241225,2025-12-24,Monday,25,5,November,3,Fall,2023,Y,off-season,Christmas,Summer,Peak Season,Y,1,Central America Harvest
+149,20241031,2025-10-29,Tuesday,19,6,September,1,Spring,2025,Y,off-season,New Year's Day,Summer,High Season,N,1,Central America Harvest
+398,20240825,2026-01-10,Thursday,46,14,March,2,Summer,2025,N,peak,Memorial Day,Winter,High Season,Y,3,Asia Pacific Harvest
+499,20240825,2025-05-04,Saturday,69,6,January,3,Summer,2025,Y,shoulder,Valentine's Day,Summer,Off Season,Y,2,Off Harvest
+992,20240315,2025-12-02,Thursday,36,1,July,1,Summer,2025,Y,peak,Memorial Day,Winter,Peak Season,Y,2,Asia Pacific Harvest
+1300,20240102,2025-12-22,Monday,54,3,September,1,Winter,2025,N,shoulder,Black Friday,Winter,Peak Season,N,2,Off Harvest
+34,20240701,2025-06-29,Friday,53,6,April,2,Winter,2023,N,peak,Black Friday,Spring,High Season,N,3,Off Harvest
+42,20240825,2025-02-23,Monday,52,11,October,3,Summer,2024,N,shoulder,Thanksgiving,Spring,Off Season,Y,4,Central America Harvest
+926,20241031,2025-09-20,Wednesday,8,0,March,0,Winter,2024,Y,off-season,Labor Day,Spring,Peak Season,Y,1,Asia Pacific Harvest
+262,20240825,2026-01-10,Sunday,56,3,December,4,Fall,2025,N,off-season,Thanksgiving,Spring,Peak Season,Y,3,Off Harvest
+1104,20240315,2025-03-01,Saturday,2,22,December,4,Fall,2023,N,shoulder,Christmas,Spring,Peak Season,N,3,South America Harvest
+640,20240102,2025-10-22,Tuesday,45,3,March,4,Summer,2024,Y,shoulder,Memorial Day,Winter,Low Season,Y,1,Off Harvest
+179,20231201,2025-04-19,Friday,50,4,November,4,Fall,2024,N,off-season,Thanksgiving,Fall,Off Season,Y,3,Asia Pacific Harvest
+1022,20240825,2025-05-31,Monday,21,14,September,2,Summer,2024,Y,shoulder,New Year's Day,Winter,Peak Season,Y,0,Asia Pacific Harvest
+1248,20240701,2025-08-12,Thursday,71,1,September,4,Winter,2023,Y,peak,Easter,Summer,Peak Season,N,0,Off Harvest
+1170,20241225,2025-04-13,Friday,0,15,June,2,Winter,2025,N,off-season,Independence Day,Spring,Peak Season,N,6,Asia Pacific Harvest
+452,20241031,2026-01-09,Wednesday,39,8,December,3,Winter,2024,N,peak,Thanksgiving,Winter,High Season,Y,0,Central America Harvest
+128,20240315,2025-09-11,Monday,40,10,March,0,Fall,2023,Y,off-season,Valentine's Day,Fall,Off Season,N,3,Central America Harvest
+1209,20240101,2025-12-01,Thursday,0,0,May,4,Spring,2023,N,shoulder,Christmas,Winter,Low Season,N,2,South America Harvest
+294,20240825,2025-04-28,Saturday,2,0,September,4,Winter,2025,Y,off-season,Christmas,Summer,High Season,N,3,Asia Pacific Harvest
+416,20231201,2025-08-31,Monday,73,9,October,3,Spring,2025,N,shoulder,New Year's Day,Summer,Low Season,N,3,Central America Harvest
+252,20240825,2025-04-29,Thursday,14,2,September,0,Summer,2025,N,shoulder,Christmas,Spring,Low Season,Y,2,Africa Harvest
+291,20231201,2026-01-01,Tuesday,39,4,September,0,Summer,2023,Y,peak,Labor Day,Fall,Peak Season,N,3,South America Harvest
+63,20241225,2025-05-24,Tuesday,10,8,February,1,Winter,2023,N,peak,None,Winter,Peak Season,N,3,Off Harvest
+953,20240315,2025-02-20,Saturday,54,2,February,5,Fall,2025,N,shoulder,Labor Day,Fall,Low Season,N,2,Central America Harvest
+951,20231201,2025-05-17,Tuesday,0,3,July,3,Summer,2024,Y,peak,Labor Day,Fall,High Season,Y,0,Central America Harvest
+1267,20240101,2025-03-01,Friday,39,3,December,2,Fall,2023,Y,off-season,Labor Day,Fall,Low Season,N,2,Africa Harvest
+674,20240825,2025-10-21,Monday,0,10,April,3,Summer,2025,N,off-season,Easter,Spring,High Season,N,2,Off Harvest
+527,20240825,2025-09-24,Friday,22,5,July,3,Spring,2024,N,off-season,None,Summer,Low Season,N,2,Africa Harvest
+903,20240315,2025-03-08,Sunday,19,1,June,5,Fall,2023,N,off-season,Independence Day,Fall,High Season,Y,2,Off Harvest
+821,20240315,2025-12-30,Thursday,48,6,February,0,Summer,2024,N,peak,Black Friday,Fall,Peak Season,Y,0,Asia Pacific Harvest
+907,20241225,2025-08-27,Monday,3,5,January,4,Spring,2025,N,shoulder,Thanksgiving,Fall,High Season,N,3,Asia Pacific Harvest
+1145,20240701,2025-12-08,Friday,10,9,May,2,Spring,2023,Y,off-season,Memorial Day,Summer,Peak Season,Y,2,Central America Harvest
+506,20231201,2026-01-12,Wednesday,37,0,May,3,Spring,2023,N,shoulder,Independence Day,Winter,Low Season,N,3,South America Harvest
+975,20240101,2025-05-18,Friday,2,0,June,3,Summer,2023,Y,shoulder,Memorial Day,Fall,High Season,Y,0,Central America Harvest
+666,20241225,2025-05-20,Sunday,29,6,March,2,Winter,2025,N,off-season,Memorial Day,Summer,Off Season,N,1,South America Harvest
+1003,20240701,2025-03-11,Wednesday,81,6,November,2,Summer,2023,Y,off-season,Black Friday,Spring,Low Season,N,2,Africa Harvest
+1240,20240825,2025-07-30,Saturday,33,4,May,5,Summer,2023,Y,off-season,Christmas,Winter,High Season,N,4,Off Harvest
+1282,20240701,2025-08-04,Thursday,24,0,April,1,Fall,2023,Y,off-season,New Year's Day,Winter,Low Season,Y,3,Asia Pacific Harvest
+1013,20231201,2025-02-09,Friday,52,0,November,2,Winter,2024,N,off-season,Thanksgiving,Summer,High Season,Y,2,Off Harvest
+880,20240825,2025-08-28,Saturday,29,1,July,3,Fall,2023,N,peak,Easter,Fall,Peak Season,N,4,South America Harvest
+796,20240101,2025-09-06,Thursday,31,6,August,4,Spring,2024,Y,shoulder,New Year's Day,Winter,High Season,N,3,Central America Harvest
+835,20240701,2025-11-13,Thursday,112,0,February,4,Spring,2023,Y,off-season,Labor Day,Spring,Off Season,N,3,South America Harvest
+823,20241225,2025-11-17,Tuesday,45,3,January,3,Summer,2023,N,peak,New Year's Day,Winter,Off Season,Y,1,Off Harvest
+351,20240825,2025-03-07,Tuesday,22,0,September,1,Winter,2024,N,shoulder,Thanksgiving,Winter,High Season,N,0,Asia Pacific Harvest
+1238,20231201,2025-04-02,Saturday,37,6,January,3,Summer,2024,Y,peak,Valentine's Day,Summer,Low Season,N,5,Off Harvest
+830,20240315,2025-03-09,Tuesday,35,0,June,4,Fall,2024,N,shoulder,Memorial Day,Summer,High Season,N,0,Asia Pacific Harvest
+234,20240315,2025-01-28,Saturday,19,7,June,6,Fall,2023,N,off-season,Labor Day,Winter,Peak Season,Y,3,South America Harvest
+561,20240101,2025-01-26,Friday,40,18,May,2,Fall,2024,Y,off-season,Labor Day,Summer,Peak Season,N,2,Off Harvest
+1087,20241031,2025-09-28,Wednesday,66,12,May,0,Summer,2025,N,peak,Christmas,Fall,Peak Season,Y,3,South America Harvest
+1130,20240102,2025-01-23,Sunday,57,9,April,8,Spring,2025,N,off-season,Labor Day,Winter,Low Season,N,3,Asia Pacific Harvest
+101,20241225,2025-07-05,Sunday,5,7,March,1,Fall,2023,Y,peak,None,Fall,Peak Season,N,2,Off Harvest
+737,20231201,2025-11-30,Saturday,20,9,May,3,Winter,2024,Y,peak,Black Friday,Winter,High Season,Y,1,Off Harvest
+1234,20240102,2025-05-15,Sunday,35,4,April,0,Spring,2023,Y,peak,Christmas,Winter,High Season,Y,4,Off Harvest
+1288,20240825,2025-02-05,Tuesday,0,11,August,5,Summer,2024,Y,shoulder,Easter,Summer,Off Season,N,3,Africa Harvest
+553,20241225,2025-01-23,Tuesday,17,0,October,3,Winter,2023,Y,shoulder,Black Friday,Spring,High Season,N,3,Off Harvest
+654,20240101,2025-11-15,Monday,0,28,March,3,Summer,2025,N,off-season,Thanksgiving,Summer,Off Season,N,4,South America Harvest
+299,20240315,2025-02-16,Saturday,59,1,September,2,Fall,2025,N,off-season,Thanksgiving,Fall,Low Season,Y,2,Asia Pacific Harvest
+212,20240102,2025-08-02,Monday,37,7,August,2,Spring,2023,Y,shoulder,New Year's Day,Spring,Peak Season,N,3,Central America Harvest
+959,20240315,2025-09-27,Friday,20,7,November,2,Summer,2025,Y,shoulder,Independence Day,Summer,Off Season,N,3,South America Harvest
+1157,20240101,2025-07-05,Monday,25,5,October,4,Fall,2024,N,off-season,New Year's Day,Fall,Off Season,N,0,South America Harvest
+1047,20240315,2025-12-01,Wednesday,42,0,July,2,Fall,2023,N,off-season,New Year's Day,Spring,Off Season,Y,3,South America Harvest
+692,20240315,2025-09-16,Thursday,0,7,March,3,Spring,2023,N,shoulder,Labor Day,Summer,Peak Season,N,8,Central America Harvest
+1250,20240315,2025-06-15,Monday,0,8,August,2,Spring,2024,Y,peak,New Year's Day,Winter,High Season,Y,1,South America Harvest
+1175,20240101,2025-09-02,Thursday,26,4,February,4,Winter,2023,N,off-season,New Year's Day,Winter,High Season,Y,3,Asia Pacific Harvest
+358,20240101,2025-09-29,Wednesday,94,7,October,2,Summer,2024,Y,shoulder,None,Fall,Peak Season,Y,5,Off Harvest
+213,20240101,2025-07-11,Tuesday,79,4,November,6,Winter,2024,N,shoulder,Christmas,Winter,Off Season,N,5,Africa Harvest
+978,20240315,2025-05-01,Saturday,13,5,December,0,Summer,2025,Y,peak,Independence Day,Summer,Off Season,Y,4,South America Harvest
+44,20241225,2025-03-19,Thursday,28,1,February,3,Summer,2025,N,off-season,Christmas,Winter,High Season,N,2,South America Harvest
+39,20240102,2025-07-22,Thursday,54,7,March,3,Spring,2025,N,peak,New Year's Day,Winter,Peak Season,Y,5,South America Harvest
+449,20231201,2025-11-18,Sunday,20,14,August,3,Summer,2024,Y,shoulder,Memorial Day,Fall,Off Season,Y,3,Asia Pacific Harvest
+998,20240701,2025-01-24,Sunday,39,7,July,2,Fall,2025,Y,shoulder,Black Friday,Fall,Off Season,N,4,Asia Pacific Harvest
+215,20241031,2025-05-19,Sunday,34,4,March,1,Fall,2024,N,peak,Black Friday,Summer,Off Season,N,3,Asia Pacific Harvest
+185,20241031,2025-06-11,Saturday,36,0,August,1,Spring,2025,N,shoulder,Labor Day,Fall,Low Season,Y,4,Off Harvest
+609,20241031,2025-01-29,Saturday,0,18,July,3,Spring,2024,Y,peak,Christmas,Winter,Off Season,N,2,Central America Harvest
+934,20231201,2025-10-30,Wednesday,53,2,April,1,Spring,2024,Y,off-season,Independence Day,Spring,High Season,Y,2,Off Harvest
+904,20240101,2026-01-07,Tuesday,43,10,August,3,Spring,2023,N,shoulder,Easter,Winter,High Season,Y,3,South America Harvest
+852,20231201,2025-08-22,Monday,49,5,June,2,Summer,2025,N,peak,Christmas,Fall,High Season,Y,3,Africa Harvest
+141,20231201,2025-01-31,Tuesday,37,3,March,1,Fall,2024,Y,shoulder,Easter,Spring,Peak Season,N,3,Central America Harvest
+12,20241225,2025-08-23,Friday,39,19,June,2,Fall,2025,N,shoulder,None,Spring,High Season,Y,3,Asia Pacific Harvest
+1081,20241031,2025-05-22,Wednesday,49,0,January,1,Spring,2023,N,peak,Thanksgiving,Winter,High Season,N,2,Central America Harvest
+645,20241225,2025-04-17,Monday,22,0,October,5,Fall,2023,Y,peak,Labor Day,Winter,Low Season,Y,3,South America Harvest
+1125,20240701,2025-11-06,Thursday,35,7,March,5,Fall,2025,N,peak,Valentine's Day,Summer,High Season,Y,5,Central America Harvest
+27,20241031,2025-09-14,Thursday,2,4,February,3,Summer,2023,Y,off-season,Easter,Winter,High Season,Y,3,South America Harvest
+105,20231201,2025-12-04,Thursday,12,7,January,2,Winter,2024,N,peak,Thanksgiving,Fall,Off Season,Y,3,Central America Harvest
+331,20240101,2025-05-16,Saturday,36,9,October,1,Winter,2024,Y,shoulder,Independence Day,Winter,Off Season,Y,3,South America Harvest
+738,20231201,2025-01-21,Thursday,9,4,June,4,Winter,2025,N,shoulder,Labor Day,Spring,High Season,Y,2,Africa Harvest
+1120,20241225,2025-05-02,Monday,50,0,August,2,Fall,2023,N,shoulder,Independence Day,Summer,High Season,N,4,Asia Pacific Harvest
+1252,20231201,2025-03-11,Wednesday,42,12,December,1,Summer,2024,N,off-season,Black Friday,Spring,Off Season,N,2,Asia Pacific Harvest
+848,20240102,2025-09-29,Tuesday,96,5,December,0,Fall,2024,Y,peak,Thanksgiving,Fall,Low Season,N,4,Off Harvest
+985,20241225,2025-11-05,Sunday,53,8,May,3,Winter,2023,N,peak,Black Friday,Winter,Peak Season,Y,3,South America Harvest
+584,20231201,2025-11-22,Saturday,0,0,February,4,Fall,2024,Y,shoulder,Black Friday,Summer,Low Season,Y,1,Off Harvest
+1088,20240101,2025-04-07,Monday,51,7,January,1,Summer,2024,Y,peak,New Year's Day,Fall,Low Season,Y,1,Africa Harvest
+308,20240315,2025-08-28,Sunday,4,9,February,2,Winter,2024,Y,peak,Valentine's Day,Spring,High Season,Y,4,Off Harvest
+31,20240701,2025-03-19,Monday,25,7,February,2,Summer,2023,N,peak,New Year's Day,Winter,High Season,Y,0,Central America Harvest
+373,20240101,2025-07-25,Tuesday,33,9,September,3,Spring,2024,Y,off-season,Christmas,Spring,Low Season,N,1,Off Harvest
+1051,20241031,2025-10-17,Thursday,69,8,September,4,Winter,2023,Y,shoulder,Valentine's Day,Summer,Off Season,N,0,Central America Harvest
+81,20231201,2025-08-24,Thursday,32,12,May,3,Summer,2023,N,peak,None,Summer,Off Season,Y,2,Central America Harvest
+969,20240825,2025-02-20,Tuesday,18,0,April,4,Summer,2023,N,off-season,Thanksgiving,Summer,Peak Season,Y,3,Africa Harvest
+46,20241031,2026-01-13,Monday,63,10,June,2,Spring,2023,Y,shoulder,Valentine's Day,Winter,High Season,N,0,Asia Pacific Harvest
+268,20241031,2025-10-01,Sunday,0,8,May,0,Fall,2024,Y,off-season,Memorial Day,Winter,Low Season,Y,3,Off Harvest
+1166,20241225,2025-10-31,Sunday,18,4,February,2,Spring,2023,N,off-season,Valentine's Day,Fall,Low Season,Y,2,Africa Harvest
+665,20231201,2025-03-04,Tuesday,15,7,January,3,Spring,2023,Y,off-season,New Year's Day,Winter,Peak Season,Y,3,Off Harvest
+1063,20240102,2025-07-08,Saturday,26,3,June,3,Spring,2024,N,off-season,Valentine's Day,Winter,Peak Season,N,1,Off Harvest
+1077,20241225,2025-07-03,Friday,5,13,June,2,Spring,2025,Y,off-season,New Year's Day,Winter,Off Season,N,3,South America Harvest
+1281,20231201,2025-05-13,Thursday,123,3,July,2,Spring,2025,Y,off-season,Black Friday,Winter,High Season,Y,0,Africa Harvest
+542,20240101,2025-03-22,Thursday,55,4,October,3,Spring,2025,N,off-season,None,Summer,Off Season,N,1,Off Harvest
+343,20240825,2025-06-14,Tuesday,0,8,July,2,Winter,2023,N,peak,Independence Day,Fall,Peak Season,N,1,Africa Harvest
+604,20241031,2025-09-04,Tuesday,12,8,February,3,Spring,2024,Y,shoulder,Christmas,Fall,Low Season,N,2,Central America Harvest
+828,20231201,2025-05-03,Thursday,0,5,August,4,Winter,2025,Y,off-season,Black Friday,Summer,Low Season,Y,2,Asia Pacific Harvest
+1058,20240315,2025-02-03,Monday,27,3,April,3,Spring,2024,N,peak,Valentine's Day,Summer,High Season,Y,2,Off Harvest
+873,20240102,2025-09-19,Wednesday,37,11,February,3,Fall,2024,N,shoulder,Labor Day,Winter,Peak Season,Y,2,South America Harvest
+840,20240701,2025-05-28,Saturday,44,1,April,4,Summer,2023,N,shoulder,Independence Day,Spring,Off Season,Y,0,Central America Harvest
+1225,20241031,2025-04-02,Friday,92,4,March,5,Fall,2023,Y,off-season,Easter,Winter,Off Season,Y,3,Off Harvest
+166,20240102,2025-11-15,Thursday,20,8,August,5,Fall,2023,N,peak,Labor Day,Summer,High Season,Y,3,Central America Harvest
+1020,20240315,2025-10-28,Saturday,2,3,April,2,Spring,2023,N,off-season,Easter,Winter,Off Season,N,2,Asia Pacific Harvest
+446,20240101,2025-08-04,Wednesday,33,3,January,3,Winter,2024,N,peak,Labor Day,Winter,Low Season,Y,2,Asia Pacific Harvest
+653,20240102,2025-11-04,Wednesday,45,20,May,3,Winter,2025,Y,off-season,New Year's Day,Summer,Low Season,N,3,Off Harvest
+684,20231201,2025-09-08,Monday,16,2,February,3,Winter,2024,N,shoulder,Valentine's Day,Spring,High Season,Y,1,South America Harvest
+815,20231201,2025-10-04,Wednesday,10,18,May,0,Summer,2023,Y,peak,Black Friday,Fall,Peak Season,N,2,Off Harvest
+1008,20240101,2025-07-27,Sunday,5,5,September,4,Fall,2024,N,peak,Independence Day,Fall,Peak Season,N,5,South America Harvest
+1172,20240701,2025-04-01,Wednesday,26,7,November,4,Winter,2023,Y,peak,Valentine's Day,Summer,Off Season,N,3,Asia Pacific Harvest
+180,20240102,2025-08-05,Saturday,36,7,March,3,Spring,2024,N,peak,Labor Day,Spring,Peak Season,N,2,South America Harvest
+569,20240102,2025-09-24,Saturday,44,9,May,0,Fall,2025,Y,off-season,Memorial Day,Spring,Off Season,Y,2,Central America Harvest
+1232,20240825,2025-11-21,Wednesday,39,7,March,2,Summer,2024,N,peak,Black Friday,Winter,Low Season,N,3,Africa Harvest
+85,20240102,2025-12-30,Thursday,0,8,December,0,Summer,2025,Y,shoulder,Black Friday,Fall,Off Season,N,3,Asia Pacific Harvest
+1142,20240315,2025-08-30,Thursday,31,6,December,0,Fall,2023,Y,off-season,Thanksgiving,Summer,High Season,Y,3,Asia Pacific Harvest
+83,20240701,2026-01-06,Wednesday,29,32,August,3,Spring,2025,Y,peak,Independence Day,Fall,Off Season,Y,4,Africa Harvest
+1026,20240701,2025-07-24,Monday,46,0,March,2,Spring,2025,Y,peak,Labor Day,Fall,Low Season,N,2,Asia Pacific Harvest
+732,20240825,2025-11-03,Wednesday,26,13,June,3,Spring,2025,N,off-season,Memorial Day,Summer,Off Season,N,2,South America Harvest
+798,20240315,2025-06-02,Thursday,38,12,May,3,Spring,2023,N,off-season,Memorial Day,Summer,Low Season,Y,2,Asia Pacific Harvest
+894,20240701,2025-07-21,Saturday,25,0,April,3,Fall,2024,Y,shoulder,Thanksgiving,Summer,Off Season,N,3,Central America Harvest
+1086,20240315,2025-04-15,Saturday,48,5,October,3,Fall,2024,N,shoulder,None,Spring,Peak Season,Y,3,South America Harvest
+621,20241225,2025-11-28,Friday,33,13,January,6,Winter,2025,Y,shoulder,Memorial Day,Summer,Peak Season,N,3,South America Harvest
+310,20240825,2025-06-06,Tuesday,0,6,January,3,Winter,2025,Y,off-season,Labor Day,Winter,Off Season,N,3,Central America Harvest
+585,20240315,2025-08-22,Friday,59,11,September,6,Winter,2024,N,peak,Black Friday,Summer,Off Season,N,3,South America Harvest
+1265,20231201,2025-12-20,Tuesday,10,0,November,3,Spring,2025,Y,off-season,Valentine's Day,Fall,Low Season,Y,1,Central America Harvest
+1296,20231201,2025-09-26,Monday,61,12,March,3,Summer,2025,N,off-season,None,Fall,Peak Season,N,2,Central America Harvest
+221,20241031,2026-01-05,Thursday,12,10,November,2,Spring,2023,Y,off-season,Valentine's Day,Winter,High Season,Y,4,Central America Harvest
+960,20240825,2025-03-16,Friday,16,4,February,3,Summer,2024,Y,peak,Independence Day,Fall,Low Season,Y,1,Off Harvest
+1107,20241031,2025-04-16,Thursday,57,2,September,7,Spring,2023,Y,off-season,Memorial Day,Fall,Peak Season,Y,1,Central America Harvest
+749,20241225,2025-10-06,Tuesday,87,7,October,0,Winter,2024,Y,off-season,Valentine's Day,Summer,High Season,N,0,Asia Pacific Harvest
+250,20241225,2025-11-21,Monday,5,5,February,5,Winter,2024,Y,shoulder,Black Friday,Summer,Peak Season,Y,5,Asia Pacific Harvest
+98,20231201,2025-06-13,Monday,37,16,April,3,Fall,2024,Y,shoulder,New Year's Day,Spring,Low Season,Y,2,Asia Pacific Harvest
+937,20231201,2025-08-28,Saturday,44,11,June,4,Fall,2024,Y,off-season,Easter,Summer,Peak Season,Y,6,Asia Pacific Harvest
+1195,20231201,2025-04-12,Thursday,39,4,November,4,Spring,2024,Y,peak,Valentine's Day,Winter,Peak Season,Y,3,South America Harvest
+551,20240101,2025-12-11,Tuesday,15,11,March,2,Spring,2025,Y,peak,Labor Day,Summer,High Season,Y,1,Africa Harvest
+582,20240101,2025-07-21,Wednesday,30,1,December,3,Fall,2025,Y,off-season,Memorial Day,Fall,High Season,N,2,South America Harvest
+289,20231201,2025-07-11,Friday,24,11,November,3,Spring,2023,N,off-season,Memorial Day,Summer,Peak Season,N,3,Africa Harvest
+227,20240825,2025-03-09,Sunday,34,11,March,1,Spring,2023,N,shoulder,New Year's Day,Summer,High Season,N,2,Off Harvest
+1176,20240825,2026-01-15,Saturday,0,3,October,2,Winter,2023,N,peak,Christmas,Winter,Off Season,Y,1,Africa Harvest
+1031,20241225,2025-03-11,Wednesday,14,7,February,3,Fall,2023,Y,off-season,Easter,Summer,High Season,Y,3,Asia Pacific Harvest
+249,20240825,2025-02-25,Monday,0,3,February,4,Winter,2023,Y,shoulder,Christmas,Summer,Low Season,Y,3,Central America Harvest
+950,20241031,2025-03-11,Friday,35,9,March,1,Spring,2023,N,shoulder,Thanksgiving,Fall,High Season,Y,3,South America Harvest
+905,20241225,2025-10-24,Saturday,13,0,March,1,Spring,2024,N,peak,Labor Day,Fall,Low Season,N,2,Asia Pacific Harvest
+1224,20241031,2025-08-12,Saturday,14,16,April,3,Winter,2025,Y,peak,Black Friday,Fall,High Season,N,2,South America Harvest
+509,20240701,2025-02-19,Thursday,41,11,June,3,Spring,2025,N,peak,Independence Day,Spring,High Season,Y,3,Africa Harvest
+455,20231201,2025-01-19,Tuesday,0,2,May,2,Fall,2025,Y,shoulder,Black Friday,Spring,Peak Season,Y,2,Central America Harvest
+707,20240315,2025-12-08,Friday,34,2,June,3,Summer,2023,N,shoulder,New Year's Day,Spring,Peak Season,N,2,Asia Pacific Harvest
+1108,20241225,2025-02-08,Tuesday,28,7,March,3,Summer,2025,Y,peak,Christmas,Spring,Off Season,Y,2,Central America Harvest
+41,20231201,2025-07-14,Friday,0,7,February,2,Spring,2023,N,off-season,New Year's Day,Summer,Peak Season,Y,0,South America Harvest
+670,20240825,2025-08-06,Saturday,0,0,May,0,Fall,2025,N,shoulder,Independence Day,Spring,Peak Season,N,2,Africa Harvest
+859,20240315,2025-09-10,Sunday,0,9,June,6,Summer,2023,N,off-season,Black Friday,Fall,High Season,N,3,Central America Harvest
+839,20240315,2025-08-25,Wednesday,45,1,December,3,Winter,2023,Y,peak,Thanksgiving,Spring,Low Season,N,3,Central America Harvest
+187,20241031,2025-11-14,Saturday,47,20,June,1,Winter,2023,Y,peak,None,Fall,Off Season,N,2,Asia Pacific Harvest
+789,20240102,2025-02-03,Saturday,94,4,December,2,Summer,2024,Y,peak,Christmas,Spring,Peak Season,Y,0,Off Harvest
+106,20241225,2025-10-26,Monday,53,7,September,3,Summer,2025,Y,shoulder,Thanksgiving,Spring,Peak Season,Y,1,Asia Pacific Harvest
+623,20240315,2025-09-16,Tuesday,7,4,June,3,Spring,2025,N,shoulder,New Year's Day,Spring,High Season,N,0,South America Harvest
+1060,20241031,2025-09-23,Friday,112,5,March,3,Winter,2023,N,off-season,Easter,Fall,Peak Season,N,6,Africa Harvest
+576,20231201,2025-04-13,Thursday,16,6,May,3,Fall,2025,N,shoulder,Easter,Fall,Peak Season,Y,2,Asia Pacific Harvest
+492,20240825,2025-10-14,Wednesday,16,3,May,3,Summer,2023,N,off-season,Black Friday,Fall,Low Season,N,3,South America Harvest
+1221,20241031,2025-07-05,Monday,14,5,August,1,Summer,2025,Y,peak,Memorial Day,Spring,Low Season,Y,3,Off Harvest
+1004,20240315,2025-12-24,Thursday,32,0,July,0,Spring,2024,Y,off-season,Christmas,Fall,Peak Season,Y,1,Africa Harvest
+408,20240101,2025-06-05,Wednesday,0,11,April,2,Fall,2024,Y,shoulder,Christmas,Winter,Low Season,N,1,Off Harvest
+858,20241225,2025-04-04,Thursday,18,0,July,1,Summer,2023,Y,peak,None,Spring,Low Season,Y,2,Asia Pacific Harvest
+760,20231201,2025-12-14,Wednesday,104,11,December,9,Spring,2025,N,off-season,Valentine's Day,Fall,Off Season,N,1,Central America Harvest
+150,20240102,2025-05-27,Sunday,49,8,April,3,Spring,2024,Y,peak,Thanksgiving,Fall,Low Season,N,3,Central America Harvest
+532,20241225,2025-08-29,Sunday,19,13,April,2,Winter,2024,N,shoulder,Black Friday,Fall,High Season,Y,5,Asia Pacific Harvest
+1231,20240101,2025-11-05,Thursday,0,10,April,2,Summer,2023,N,shoulder,None,Spring,Peak Season,N,5,Asia Pacific Harvest
+522,20240825,2025-07-31,Tuesday,1,3,September,3,Spring,2025,N,off-season,Memorial Day,Summer,Low Season,N,4,Off Harvest
+700,20240701,2025-12-30,Sunday,30,7,February,3,Fall,2023,Y,shoulder,Memorial Day,Spring,High Season,Y,6,Off Harvest
+133,20240102,2025-12-11,Wednesday,35,7,August,3,Fall,2023,N,peak,Memorial Day,Winter,Peak Season,Y,2,Asia Pacific Harvest
+60,20240101,2025-03-21,Sunday,30,8,July,2,Summer,2025,Y,peak,Black Friday,Winter,Off Season,Y,5,Central America Harvest
+734,20240315,2025-08-27,Thursday,29,16,August,2,Fall,2025,Y,off-season,Easter,Spring,Off Season,N,2,Asia Pacific Harvest
+1101,20240825,2025-08-30,Friday,42,2,March,3,Summer,2025,Y,peak,Valentine's Day,Summer,Peak Season,N,4,Asia Pacific Harvest
+377,20240102,2025-06-04,Sunday,9,13,May,1,Spring,2025,N,peak,Thanksgiving,Winter,Low Season,Y,1,Off Harvest
+475,20240101,2026-01-09,Tuesday,25,0,May,3,Summer,2024,N,shoulder,New Year's Day,Winter,Off Season,Y,2,Africa Harvest
+273,20240102,2025-07-28,Tuesday,32,6,September,3,Winter,2024,Y,shoulder,None,Spring,Low Season,N,2,Asia Pacific Harvest
+932,20241225,2025-01-29,Monday,53,4,February,1,Winter,2024,Y,off-season,Christmas,Fall,Low Season,Y,2,South America Harvest
+1053,20240101,2025-03-01,Monday,0,25,December,3,Spring,2024,Y,peak,Valentine's Day,Winter,Off Season,N,3,South America Harvest
+1112,20241031,2025-04-10,Sunday,38,4,November,2,Winter,2025,Y,off-season,Valentine's Day,Winter,Low Season,N,6,Off Harvest
+793,20241225,2025-09-13,Tuesday,48,10,July,3,Fall,2024,Y,shoulder,Independence Day,Fall,Off Season,Y,3,Off Harvest
+485,20231201,2025-12-10,Monday,43,0,August,5,Fall,2024,N,shoulder,Labor Day,Spring,Peak Season,Y,3,Asia Pacific Harvest
+1006,20240101,2025-05-24,Friday,16,5,October,2,Fall,2023,N,shoulder,None,Summer,High Season,Y,3,Central America Harvest
+979,20241031,2025-06-26,Sunday,10,0,November,3,Spring,2025,Y,peak,New Year's Day,Spring,Off Season,Y,3,Asia Pacific Harvest
+1160,20240101,2026-01-11,Wednesday,38,0,August,4,Summer,2024,N,shoulder,Labor Day,Winter,High Season,N,2,South America Harvest
+3,20241031,2025-09-09,Friday,37,11,April,4,Winter,2023,N,shoulder,Easter,Winter,Peak Season,N,1,Central America Harvest
+811,20240315,2025-07-03,Thursday,24,9,November,1,Fall,2023,Y,off-season,None,Winter,Low Season,N,0,Central America Harvest
+1092,20240315,2025-04-24,Monday,7,2,April,2,Spring,2023,Y,off-season,Thanksgiving,Fall,High Season,Y,2,Off Harvest
+272,20241225,2025-04-01,Saturday,19,18,November,4,Spring,2024,Y,peak,Valentine's Day,Fall,High Season,Y,3,Central America Harvest
+838,20240701,2025-02-10,Monday,6,2,February,2,Spring,2024,N,peak,Thanksgiving,Fall,High Season,Y,2,Central America Harvest
+918,20240101,2025-04-06,Monday,56,11,July,5,Winter,2025,Y,shoulder,None,Winter,Peak Season,N,2,Off Harvest
+658,20241225,2025-08-25,Wednesday,35,0,November,5,Summer,2023,N,off-season,Memorial Day,Fall,High Season,Y,3,Off Harvest
+363,20241031,2025-07-16,Saturday,15,8,May,3,Fall,2024,Y,off-season,Christmas,Summer,Off Season,Y,2,Off Harvest
+545,20231201,2026-01-10,Monday,22,5,February,7,Fall,2023,N,shoulder,Christmas,Spring,Peak Season,N,2,Africa Harvest
+338,20231201,2025-07-17,Friday,42,11,May,2,Summer,2023,N,shoulder,Valentine's Day,Summer,Low Season,N,2,Africa Harvest
+1110,20240102,2026-01-10,Sunday,11,8,April,3,Summer,2024,Y,shoulder,Christmas,Fall,Peak Season,N,4,South America Harvest
+1187,20240315,2025-10-22,Saturday,67,2,November,4,Spring,2025,Y,peak,Valentine's Day,Winter,Off Season,N,5,Asia Pacific Harvest
+850,20240102,2025-02-16,Wednesday,41,1,March,2,Fall,2024,N,shoulder,Labor Day,Spring,High Season,N,1,Off Harvest
+923,20240101,2025-03-01,Wednesday,46,0,April,3,Winter,2024,Y,shoulder,Christmas,Winter,High Season,Y,4,Central America Harvest
+281,20240102,2025-12-04,Friday,34,9,December,4,Summer,2024,Y,peak,Labor Day,Spring,Off Season,N,7,Off Harvest
+1028,20240101,2025-08-21,Saturday,68,5,January,4,Spring,2023,Y,shoulder,Easter,Spring,Off Season,Y,0,Asia Pacific Harvest
+1193,20241031,2025-05-03,Saturday,0,16,December,3,Spring,2023,N,off-season,Valentine's Day,Spring,Peak Season,Y,0,Africa Harvest
+1198,20240315,2025-07-20,Thursday,0,12,October,2,Summer,2024,N,peak,Memorial Day,Fall,Low Season,Y,4,Central America Harvest
+540,20240102,2026-01-06,Saturday,10,10,May,5,Summer,2024,N,peak,Easter,Winter,Peak Season,Y,2,Central America Harvest
+229,20231201,2025-03-25,Wednesday,29,10,April,2,Fall,2024,Y,shoulder,Thanksgiving,Summer,High Season,N,4,Off Harvest
+774,20241225,2025-06-01,Sunday,10,7,November,2,Spring,2024,N,shoulder,Memorial Day,Winter,Off Season,Y,2,South America Harvest
+988,20240101,2025-04-14,Thursday,26,8,July,2,Summer,2025,Y,off-season,Independence Day,Fall,Low Season,Y,3,Off Harvest
+1075,20240102,2025-12-25,Saturday,0,12,October,6,Spring,2023,Y,off-season,New Year's Day,Summer,Peak Season,Y,4,South America Harvest
+1156,20231201,2025-12-10,Friday,16,15,September,1,Winter,2023,Y,shoulder,New Year's Day,Fall,High Season,N,1,Central America Harvest
+224,20240825,2025-11-07,Saturday,0,3,April,3,Fall,2024,Y,shoulder,None,Winter,Off Season,Y,3,Asia Pacific Harvest
+142,20240701,2025-05-27,Thursday,6,0,October,1,Fall,2025,N,off-season,Thanksgiving,Spring,Off Season,Y,5,Central America Harvest
+676,20241031,2026-01-15,Saturday,73,4,March,3,Fall,2024,N,shoulder,New Year's Day,Summer,Low Season,Y,3,Off Harvest
+1273,20240315,2025-06-21,Saturday,46,5,February,5,Spring,2025,N,shoulder,Christmas,Spring,Low Season,N,2,Africa Harvest
+440,20240701,2025-05-06,Friday,41,4,June,0,Fall,2023,Y,shoulder,Independence Day,Summer,Peak Season,Y,1,Central America Harvest
+931,20240102,2026-01-12,Friday,79,1,December,7,Spring,2024,Y,shoulder,Independence Day,Spring,Low Season,Y,2,South America Harvest
+625,20240701,2025-05-23,Thursday,31,8,March,4,Winter,2025,N,peak,None,Spring,Peak Season,Y,2,Africa Harvest
+1052,20231201,2025-10-05,Wednesday,34,11,September,2,Winter,2023,N,off-season,Easter,Spring,Peak Season,Y,2,Off Harvest
+714,20240825,2025-07-30,Friday,49,2,May,3,Summer,2025,N,peak,Independence Day,Summer,Peak Season,N,1,Africa Harvest
+59,20240101,2025-09-19,Thursday,43,6,December,5,Fall,2024,Y,shoulder,Easter,Winter,Peak Season,N,4,Asia Pacific Harvest
+1117,20240825,2025-12-26,Saturday,28,8,September,1,Fall,2024,N,shoulder,Labor Day,Fall,Low Season,N,3,Off Harvest
+646,20240102,2025-09-10,Friday,32,5,December,4,Fall,2023,N,peak,New Year's Day,Summer,Peak Season,Y,2,Africa Harvest
+159,20231201,2025-03-22,Friday,22,1,July,0,Spring,2023,N,shoulder,Easter,Fall,Peak Season,Y,2,South America Harvest
+14,20240701,2025-02-18,Monday,18,7,February,2,Summer,2023,Y,shoulder,Valentine's Day,Fall,Peak Season,Y,1,Africa Harvest
+1007,20231201,2025-07-20,Saturday,22,7,November,1,Summer,2023,Y,off-season,Valentine's Day,Spring,High Season,Y,2,Central America Harvest
+493,20240315,2025-10-25,Monday,5,5,March,3,Winter,2025,Y,off-season,New Year's Day,Fall,Low Season,N,3,Asia Pacific Harvest
+728,20240825,2025-06-01,Saturday,49,0,December,10,Winter,2024,Y,off-season,New Year's Day,Winter,Off Season,Y,2,Central America Harvest
+729,20240102,2026-01-04,Saturday,0,4,October,0,Spring,2025,N,shoulder,Thanksgiving,Winter,High Season,N,2,Off Harvest
+874,20241031,2025-11-09,Monday,19,9,November,3,Spring,2024,Y,shoulder,Christmas,Winter,High Season,Y,2,Asia Pacific Harvest
+713,20240101,2025-11-16,Monday,0,4,October,0,Spring,2023,Y,off-season,Labor Day,Winter,Peak Season,N,1,Central America Harvest
+1121,20241031,2025-08-02,Tuesday,44,3,June,0,Spring,2024,Y,off-season,Thanksgiving,Summer,High Season,N,3,Africa Harvest
+421,20240701,2025-08-05,Tuesday,25,0,February,5,Fall,2025,Y,off-season,Easter,Fall,Peak Season,Y,3,Off Harvest
+1275,20241225,2025-03-01,Tuesday,45,16,August,3,Summer,2025,Y,off-season,Valentine's Day,Winter,Low Season,Y,2,South America Harvest
+659,20240701,2025-03-02,Tuesday,30,14,April,0,Summer,2025,Y,off-season,Labor Day,Fall,Off Season,Y,1,Asia Pacific Harvest
+72,20241031,2025-03-21,Wednesday,25,3,October,0,Winter,2024,Y,off-season,Thanksgiving,Winter,Peak Season,Y,2,Asia Pacific Harvest
+853,20241031,2025-03-15,Tuesday,21,9,August,0,Winter,2024,Y,shoulder,Valentine's Day,Spring,Low Season,Y,0,Off Harvest
+355,20240825,2025-10-23,Saturday,50,9,September,4,Winter,2023,Y,off-season,Labor Day,Winter,Peak Season,Y,2,Central America Harvest
+183,20241225,2025-10-17,Saturday,50,6,December,3,Fall,2023,N,peak,Christmas,Winter,Peak Season,Y,4,Asia Pacific Harvest
+5,20241031,2025-12-21,Saturday,36,7,September,3,Winter,2023,Y,off-season,Memorial Day,Winter,Peak Season,N,3,South America Harvest
+1246,20231201,2025-10-25,Monday,89,11,October,1,Fall,2023,N,peak,Black Friday,Winter,Off Season,N,3,South America Harvest
+1214,20231201,2025-10-29,Friday,0,6,August,3,Fall,2025,N,shoulder,Independence Day,Fall,High Season,N,3,Off Harvest
+188,20231201,2025-10-27,Sunday,45,2,November,4,Fall,2023,Y,peak,Labor Day,Summer,High Season,N,3,Asia Pacific Harvest
+973,20240102,2025-04-28,Sunday,7,0,August,2,Fall,2025,N,off-season,Christmas,Winter,High Season,N,3,Central America Harvest
+778,20240315,2025-03-07,Friday,30,1,July,2,Spring,2024,Y,peak,Easter,Fall,Off Season,N,1,Africa Harvest
+799,20240825,2025-12-16,Sunday,48,3,July,2,Spring,2023,N,peak,Christmas,Fall,Low Season,Y,3,South America Harvest
+66,20240825,2025-04-19,Tuesday,3,8,May,8,Spring,2024,N,peak,None,Summer,Low Season,N,0,Asia Pacific Harvest
+1295,20231201,2025-10-16,Thursday,99,6,August,2,Winter,2023,N,peak,New Year's Day,Spring,Low Season,Y,6,Central America Harvest
+425,20240825,2025-06-02,Wednesday,18,8,July,3,Spring,2024,N,peak,Easter,Summer,Off Season,Y,1,Africa Harvest
+629,20240701,2025-12-10,Friday,27,1,August,0,Summer,2023,Y,peak,None,Fall,Peak Season,Y,5,South America Harvest
+346,20231201,2025-11-20,Wednesday,46,8,October,4,Fall,2024,N,peak,Black Friday,Spring,Off Season,Y,6,Asia Pacific Harvest
+222,20231201,2025-11-01,Sunday,45,5,April,1,Summer,2025,N,peak,Memorial Day,Fall,Off Season,Y,10,South America Harvest

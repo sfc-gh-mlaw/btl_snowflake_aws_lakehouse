@@ -1,0 +1,1001 @@
+ENTITY_ID,CUSTOMER_ID,AGE_GROUP,GENDER_CATEGORY,INCOME_SEGMENT,EDUCATION_LEVEL,LOCATION_STATE,LOCATION_TYPE,HOUSEHOLD_SIZE,COFFEE_CONSUMPTION_LEVEL,CUSTOMER_SEGMENT,LIFESTYLE_CATEGORY,REGISTRATION_DATE,PREFERRED_CONTACT_METHOD
+1001,CUST_006,18-24,Undisclosed,Under 35K,Master,FL,Suburban,2,Heavy,Value,Budget Minded,2025-08-17,Email
+438,CUST_008,65+,Female,35-50K,High School,NY,Suburban,5,Heavy,VIP,Eco Friendly,2025-08-28,Email
+523,CUST_004,55-64,Undisclosed,75-100K,High School,FL,Rural,1,Moderate,Value,Budget Minded,2025-03-03,Email
+3,CUST_003,55-64,Other,Under 35K,Associate,WA,Urban,4,Heavy,Value,Eco Friendly,2025-03-08,SMS
+1276,CUST_003,45-54,Female,35-50K,Associate,WA,Suburban,4,Heavy,VIP,Eco Friendly,2025-05-01,SMS
+501,CUST_008,65+,Female,Under 35K,Bachelor,GA,Suburban,5,Moderate,VIP,Health Conscious,2025-03-21,Email
+1209,CUST_005,45-54,Female,75-100K,High School,OH,Rural,1,Light,Value,Health Conscious,2025-09-07,SMS
+10,CUST_001,45-54,Male,50-75K,Associate,PA,Rural,6+,Light,Standard,Eco Friendly,2025-12-05,Mail
+13,CUST_005,35-44,Other,35-50K,Bachelor,OR,Rural,6+,Light,Standard,Convenience Focused,2025-06-15,SMS
+1202,CUST_003,25-34,Male,50-75K,High School,IL,Rural,1,Moderate,New,Convenience Focused,2025-09-15,Phone
+674,CUST_007,25-34,Other,100K+,PhD,TX,Rural,5,Heavy,New,Health Conscious,2025-02-20,Email
+878,CUST_006,35-44,Female,100K+,PhD,TX,Rural,1,Moderate,Value,Convenience Focused,2025-04-10,SMS
+749,CUST_005,25-34,Female,50-75K,Bachelor,PA,Rural,1,Light,Value,Gourmet Enthusiast,2025-12-27,Mail
+682,CUST_008,55-64,Undisclosed,Under 35K,Master,OR,Urban,3,Moderate,Standard,Eco Friendly,2025-05-01,Mail
+260,CUST_002,18-24,Male,50-75K,Bachelor,TX,Rural,2,Heavy,Standard,Budget Minded,2025-02-24,Phone
+1075,CUST_004,25-34,Undisclosed,100K+,PhD,NY,Rural,4,Heavy,VIP,Budget Minded,2025-11-04,Phone
+1212,CUST_005,35-44,Female,50-75K,Bachelor,TX,Suburban,5,Light,New,Budget Minded,2025-02-14,Email
+889,CUST_007,25-34,Other,100K+,Master,OR,Rural,3,Moderate,Standard,Budget Minded,2026-01-09,SMS
+1158,CUST_008,18-24,Undisclosed,100K+,High School,OR,Rural,1,Light,VIP,Convenience Focused,2025-09-21,Email
+918,CUST_001,35-44,Male,50-75K,Bachelor,OH,Rural,1,Heavy,Value,Budget Minded,2025-12-22,Phone
+700,CUST_008,45-54,Male,50-75K,Master,OH,Urban,5,Light,Standard,Convenience Focused,2025-08-12,Email
+416,CUST_005,35-44,Female,100K+,PhD,CA,Rural,4,Light,Premium,Gourmet Enthusiast,2025-04-24,SMS
+1031,CUST_002,18-24,Male,Under 35K,High School,TX,Rural,1,Light,New,Gourmet Enthusiast,2025-07-15,Email
+1033,CUST_006,55-64,Male,35-50K,Bachelor,FL,Urban,4,Moderate,Standard,Health Conscious,2025-06-29,Mail
+1165,CUST_004,25-34,Undisclosed,35-50K,Some College,IL,Suburban,6+,Heavy,VIP,Budget Minded,2025-03-29,Email
+908,CUST_008,45-54,Other,Under 35K,Bachelor,PA,Rural,2,Light,VIP,Health Conscious,2025-11-18,Mail
+81,CUST_003,45-54,Female,100K+,High School,OH,Urban,3,Heavy,Standard,Health Conscious,2025-07-21,Email
+911,CUST_007,35-44,Other,100K+,High School,WA,Urban,6+,Light,Standard,Health Conscious,2025-06-01,Email
+123,CUST_005,25-34,Male,35-50K,Bachelor,FL,Rural,3,Moderate,New,Gourmet Enthusiast,2025-07-07,SMS
+1286,CUST_001,45-54,Other,75-100K,Associate,WA,Urban,5,Moderate,VIP,Convenience Focused,2025-02-01,App Notification
+391,CUST_006,65+,Undisclosed,100K+,Some College,TX,Suburban,6+,Light,Value,Gourmet Enthusiast,2025-11-04,Mail
+708,CUST_008,18-24,Female,50-75K,PhD,NY,Suburban,1,Moderate,Standard,Health Conscious,2025-01-30,Email
+1095,CUST_006,45-54,Undisclosed,50-75K,Bachelor,PA,Rural,5,Light,Premium,Convenience Focused,2025-05-20,Mail
+1249,CUST_005,35-44,Undisclosed,35-50K,Master,FL,Urban,1,Heavy,Premium,Health Conscious,2025-04-22,Email
+640,CUST_006,18-24,Male,50-75K,Some College,OH,Suburban,2,Moderate,New,Convenience Focused,2025-03-05,Mail
+868,CUST_007,25-34,Undisclosed,35-50K,Associate,NY,Rural,6+,Light,New,Convenience Focused,2026-01-08,App Notification
+823,CUST_003,65+,Female,100K+,Master,FL,Urban,5,Moderate,Standard,Gourmet Enthusiast,2025-07-17,Email
+450,CUST_006,35-44,Male,35-50K,High School,WA,Rural,4,Moderate,Standard,Health Conscious,2025-08-31,App Notification
+398,CUST_004,35-44,Undisclosed,75-100K,Master,FL,Suburban,2,Heavy,Value,Health Conscious,2025-10-17,Phone
+532,CUST_007,45-54,Male,50-75K,High School,NY,Rural,5,Moderate,Premium,Gourmet Enthusiast,2025-12-01,Mail
+698,CUST_008,45-54,Female,Under 35K,High School,TX,Rural,1,Moderate,New,Eco Friendly,2025-03-02,App Notification
+568,CUST_008,35-44,Female,75-100K,Associate,OH,Urban,1,Moderate,Standard,Eco Friendly,2025-07-09,App Notification
+1023,CUST_003,18-24,Undisclosed,Under 35K,Associate,OH,Suburban,3,Light,New,Gourmet Enthusiast,2025-11-12,Mail
+902,CUST_005,55-64,Other,50-75K,Some College,GA,Suburban,2,Heavy,VIP,Eco Friendly,2025-12-18,SMS
+1167,CUST_007,45-54,Female,50-75K,PhD,WA,Urban,5,Heavy,Standard,Budget Minded,2025-06-14,Email
+934,CUST_006,35-44,Other,Under 35K,PhD,FL,Rural,4,Light,VIP,Health Conscious,2025-04-12,SMS
+737,CUST_002,35-44,Male,50-75K,Master,TX,Rural,4,Moderate,VIP,Budget Minded,2025-02-13,Phone
+536,CUST_003,25-34,Male,100K+,Master,NY,Urban,6+,Light,New,Health Conscious,2025-11-14,App Notification
+205,CUST_007,35-44,Male,100K+,High School,OH,Rural,5,Light,Premium,Budget Minded,2025-12-28,Email
+695,CUST_003,25-34,Undisclosed,50-75K,Associate,OR,Rural,4,Moderate,Value,Budget Minded,2025-03-13,Mail
+1226,CUST_004,45-54,Undisclosed,Under 35K,Master,OH,Urban,2,Heavy,New,Eco Friendly,2025-08-16,Mail
+877,CUST_003,18-24,Other,100K+,Bachelor,IL,Suburban,6+,Light,Premium,Eco Friendly,2025-08-16,Email
+777,CUST_005,18-24,Other,100K+,Master,CA,Rural,6+,Moderate,New,Convenience Focused,2025-08-04,App Notification
+533,CUST_001,25-34,Male,75-100K,Associate,PA,Urban,6+,Heavy,Value,Gourmet Enthusiast,2025-09-09,Phone
+1041,CUST_005,35-44,Male,75-100K,Bachelor,PA,Rural,2,Heavy,Premium,Budget Minded,2025-11-09,Email
+315,CUST_005,18-24,Other,100K+,High School,IL,Suburban,6+,Heavy,New,Budget Minded,2025-04-01,App Notification
+694,CUST_007,65+,Other,75-100K,Some College,FL,Suburban,2,Heavy,Value,Health Conscious,2025-07-30,Email
+1281,CUST_006,65+,Undisclosed,50-75K,Bachelor,NY,Suburban,3,Moderate,Premium,Gourmet Enthusiast,2025-02-07,Email
+1294,CUST_003,45-54,Male,35-50K,High School,OR,Suburban,3,Moderate,Premium,Health Conscious,2025-08-20,App Notification
+1262,CUST_002,45-54,Other,100K+,Master,NY,Suburban,1,Moderate,Standard,Eco Friendly,2025-10-09,SMS
+693,CUST_005,65+,Undisclosed,100K+,Bachelor,TX,Rural,5,Heavy,Standard,Eco Friendly,2025-05-05,App Notification
+714,CUST_002,65+,Female,Under 35K,Some College,FL,Rural,1,Moderate,New,Gourmet Enthusiast,2025-07-27,Email
+1290,CUST_007,45-54,Male,35-50K,Associate,PA,Rural,1,Moderate,New,Convenience Focused,2025-08-12,SMS
+988,CUST_002,18-24,Male,35-50K,Master,OH,Suburban,5,Light,Value,Convenience Focused,2025-11-13,SMS
+1264,CUST_006,45-54,Undisclosed,35-50K,Bachelor,GA,Suburban,5,Heavy,New,Gourmet Enthusiast,2025-12-02,Email
+206,CUST_002,45-54,Other,50-75K,Master,TX,Suburban,3,Heavy,VIP,Eco Friendly,2025-10-08,Email
+1285,CUST_004,18-24,Female,75-100K,PhD,NY,Urban,2,Moderate,Standard,Convenience Focused,2025-08-29,SMS
+688,CUST_001,55-64,Female,50-75K,High School,NY,Urban,1,Light,VIP,Convenience Focused,2025-03-03,Email
+949,CUST_007,65+,Female,Under 35K,PhD,FL,Rural,6+,Moderate,Value,Budget Minded,2025-02-25,Mail
+760,CUST_004,45-54,Other,50-75K,Bachelor,GA,Urban,2,Heavy,Value,Convenience Focused,2026-01-11,App Notification
+1153,CUST_002,55-64,Undisclosed,35-50K,Associate,OR,Rural,6+,Moderate,Value,Convenience Focused,2025-03-28,SMS
+696,CUST_008,45-54,Other,35-50K,Associate,TX,Rural,4,Moderate,New,Budget Minded,2025-05-30,App Notification
+592,CUST_002,45-54,Male,Under 35K,Some College,IL,Rural,6+,Moderate,Value,Health Conscious,2025-10-20,Mail
+1184,CUST_005,18-24,Female,100K+,Some College,IL,Urban,5,Moderate,Value,Budget Minded,2025-08-03,App Notification
+328,CUST_006,18-24,Male,35-50K,Some College,PA,Suburban,5,Heavy,Standard,Convenience Focused,2025-09-30,Email
+87,CUST_002,55-64,Other,50-75K,PhD,OH,Suburban,2,Light,Value,Convenience Focused,2025-08-01,Email
+219,CUST_004,35-44,Female,75-100K,Master,PA,Suburban,5,Moderate,VIP,Gourmet Enthusiast,2025-05-10,Phone
+181,CUST_005,55-64,Other,75-100K,Associate,CA,Suburban,3,Light,Value,Health Conscious,2025-05-02,Phone
+734,CUST_005,65+,Other,50-75K,Bachelor,OH,Rural,2,Moderate,New,Gourmet Enthusiast,2025-04-24,Phone
+778,CUST_006,18-24,Female,35-50K,PhD,WA,Suburban,4,Moderate,Premium,Gourmet Enthusiast,2025-05-03,SMS
+562,CUST_007,25-34,Undisclosed,50-75K,Bachelor,CA,Urban,4,Light,VIP,Eco Friendly,2025-09-29,App Notification
+530,CUST_008,25-34,Female,35-50K,High School,WA,Urban,6+,Heavy,New,Convenience Focused,2025-07-19,Phone
+685,CUST_007,25-34,Undisclosed,35-50K,Master,IL,Urban,1,Light,Value,Budget Minded,2025-03-20,Phone
+1297,CUST_007,35-44,Female,35-50K,Some College,CA,Rural,4,Light,Standard,Eco Friendly,2025-02-16,Email
+466,CUST_002,35-44,Other,Under 35K,Some College,GA,Rural,1,Heavy,Value,Gourmet Enthusiast,2025-04-29,Email
+156,CUST_004,45-54,Undisclosed,35-50K,High School,CA,Urban,4,Moderate,Premium,Health Conscious,2025-11-17,Email
+792,CUST_008,45-54,Undisclosed,100K+,Master,GA,Suburban,4,Moderate,New,Health Conscious,2025-05-30,App Notification
+307,CUST_001,65+,Other,75-100K,PhD,FL,Urban,4,Light,Premium,Health Conscious,2025-10-29,Phone
+963,CUST_004,45-54,Male,35-50K,PhD,NY,Suburban,4,Light,VIP,Eco Friendly,2025-01-17,Mail
+944,CUST_008,45-54,Other,35-50K,Bachelor,PA,Rural,6+,Moderate,Value,Gourmet Enthusiast,2025-05-18,App Notification
+607,CUST_003,65+,Male,75-100K,Associate,CA,Suburban,3,Moderate,Premium,Budget Minded,2025-08-29,App Notification
+422,CUST_007,25-34,Other,Under 35K,PhD,IL,Urban,1,Heavy,New,Gourmet Enthusiast,2025-09-27,Email
+855,CUST_006,25-34,Undisclosed,35-50K,High School,PA,Rural,3,Light,Premium,Eco Friendly,2025-06-22,SMS
+1145,CUST_002,65+,Undisclosed,50-75K,Bachelor,PA,Rural,5,Moderate,Value,Eco Friendly,2025-06-22,Phone
+1230,CUST_003,25-34,Other,100K+,Some College,OR,Urban,3,Light,New,Gourmet Enthusiast,2025-10-12,Email
+1189,CUST_006,45-54,Female,50-75K,Some College,WA,Urban,4,Heavy,VIP,Budget Minded,2025-03-18,Mail
+184,CUST_006,45-54,Female,50-75K,Some College,GA,Urban,6+,Light,Premium,Eco Friendly,2025-04-27,App Notification
+1065,CUST_002,18-24,Other,100K+,PhD,IL,Urban,5,Heavy,New,Convenience Focused,2025-08-21,Mail
+77,CUST_007,25-34,Female,75-100K,Some College,OH,Rural,4,Light,Standard,Budget Minded,2025-08-06,Email
+1224,CUST_001,55-64,Other,50-75K,PhD,FL,Suburban,5,Moderate,VIP,Convenience Focused,2025-06-08,SMS
+867,CUST_008,18-24,Other,75-100K,Some College,PA,Urban,5,Light,New,Gourmet Enthusiast,2026-01-13,Phone
+857,CUST_008,25-34,Other,35-50K,Master,OH,Urban,6+,Moderate,New,Eco Friendly,2025-01-19,Phone
+346,CUST_005,18-24,Undisclosed,35-50K,High School,WA,Suburban,6+,Moderate,Value,Convenience Focused,2025-04-09,Mail
+1071,CUST_003,25-34,Female,100K+,High School,NY,Rural,4,Heavy,Value,Convenience Focused,2025-06-11,Email
+104,CUST_001,45-54,Other,75-100K,Master,FL,Rural,1,Heavy,VIP,Health Conscious,2026-01-09,App Notification
+962,CUST_005,35-44,Undisclosed,75-100K,Some College,TX,Suburban,1,Moderate,VIP,Eco Friendly,2025-05-21,Mail
+1008,CUST_001,25-34,Female,100K+,High School,GA,Suburban,5,Heavy,Value,Gourmet Enthusiast,2025-08-25,SMS
+959,CUST_003,18-24,Other,75-100K,PhD,IL,Suburban,6+,Light,Value,Budget Minded,2025-10-24,Mail
+675,CUST_007,65+,Male,75-100K,Associate,WA,Suburban,5,Moderate,Standard,Budget Minded,2025-06-12,Mail
+349,CUST_004,18-24,Undisclosed,75-100K,PhD,FL,Urban,3,Heavy,Standard,Gourmet Enthusiast,2026-01-09,Phone
+495,CUST_005,18-24,Undisclosed,75-100K,PhD,NY,Suburban,1,Moderate,Standard,Convenience Focused,2025-08-15,Email
+822,CUST_003,18-24,Other,75-100K,Associate,OH,Suburban,6+,Moderate,Standard,Convenience Focused,2025-08-01,Mail
+187,CUST_002,65+,Male,50-75K,Bachelor,OR,Urban,4,Moderate,New,Convenience Focused,2025-05-17,Phone
+1087,CUST_007,18-24,Female,100K+,Bachelor,FL,Urban,5,Moderate,VIP,Convenience Focused,2025-03-26,Phone
+731,CUST_008,55-64,Female,75-100K,Master,TX,Urban,4,Light,Premium,Health Conscious,2025-02-16,SMS
+853,CUST_002,25-34,Other,75-100K,Associate,WA,Suburban,3,Light,Value,Budget Minded,2026-01-07,Email
+780,CUST_001,55-64,Other,50-75K,Master,PA,Suburban,5,Moderate,Value,Gourmet Enthusiast,2025-05-27,App Notification
+1256,CUST_005,55-64,Undisclosed,Under 35K,Bachelor,OR,Suburban,5,Moderate,Standard,Health Conscious,2025-10-10,Mail
+995,CUST_001,55-64,Other,75-100K,Bachelor,OH,Urban,3,Light,Premium,Eco Friendly,2025-08-18,Phone
+906,CUST_005,45-54,Other,75-100K,PhD,GA,Suburban,4,Moderate,Value,Gourmet Enthusiast,2025-04-23,Phone
+153,CUST_002,35-44,Female,35-50K,Associate,TX,Suburban,2,Heavy,Value,Budget Minded,2025-01-30,App Notification
+713,CUST_002,18-24,Other,75-100K,High School,GA,Rural,5,Heavy,Premium,Gourmet Enthusiast,2025-04-27,Mail
+933,CUST_006,45-54,Undisclosed,75-100K,Associate,NY,Urban,2,Moderate,New,Convenience Focused,2025-07-25,Mail
+86,CUST_005,65+,Undisclosed,50-75K,PhD,TX,Suburban,6+,Heavy,VIP,Budget Minded,2025-08-09,SMS
+1275,CUST_001,55-64,Male,100K+,High School,WA,Rural,6+,Heavy,Value,Health Conscious,2025-10-24,SMS
+271,CUST_002,25-34,Other,50-75K,Some College,OH,Suburban,6+,Moderate,VIP,Convenience Focused,2025-04-30,SMS
+245,CUST_007,35-44,Other,35-50K,High School,CA,Urban,4,Heavy,New,Gourmet Enthusiast,2026-01-15,App Notification
+677,CUST_006,55-64,Female,35-50K,Some College,FL,Rural,3,Heavy,New,Budget Minded,2025-02-01,SMS
+1201,CUST_003,25-34,Other,50-75K,Associate,FL,Rural,1,Heavy,Standard,Gourmet Enthusiast,2025-05-24,Phone
+717,CUST_004,45-54,Undisclosed,100K+,Some College,WA,Suburban,6+,Light,Standard,Budget Minded,2025-03-11,Phone
+1126,CUST_003,45-54,Male,75-100K,Some College,OR,Suburban,6+,Moderate,Premium,Eco Friendly,2025-05-24,SMS
+200,CUST_003,65+,Male,35-50K,High School,CA,Urban,5,Moderate,VIP,Gourmet Enthusiast,2025-07-17,Mail
+892,CUST_005,45-54,Undisclosed,35-50K,Bachelor,GA,Urban,3,Light,VIP,Health Conscious,2025-10-26,SMS
+1102,CUST_002,25-34,Undisclosed,35-50K,Associate,NY,Rural,1,Heavy,New,Gourmet Enthusiast,2026-01-06,Phone
+993,CUST_007,18-24,Undisclosed,35-50K,PhD,NY,Urban,6+,Light,New,Convenience Focused,2025-09-25,SMS
+300,CUST_004,25-34,Male,Under 35K,PhD,CA,Urban,3,Light,New,Eco Friendly,2025-09-15,Mail
+419,CUST_008,55-64,Male,35-50K,Some College,OR,Suburban,4,Heavy,Premium,Budget Minded,2025-11-19,Phone
+913,CUST_004,35-44,Other,100K+,Some College,OR,Rural,1,Moderate,Value,Gourmet Enthusiast,2025-08-30,App Notification
+1174,CUST_007,35-44,Undisclosed,75-100K,PhD,GA,Suburban,4,Light,Value,Eco Friendly,2025-06-18,Email
+105,CUST_003,65+,Undisclosed,Under 35K,Associate,CA,Rural,3,Light,Premium,Eco Friendly,2025-02-27,Email
+1062,CUST_002,35-44,Other,35-50K,PhD,OR,Urban,2,Heavy,Premium,Health Conscious,2025-09-24,App Notification
+274,CUST_008,45-54,Female,Under 35K,Associate,TX,Urban,4,Heavy,VIP,Gourmet Enthusiast,2025-02-18,Email
+794,CUST_007,18-24,Other,100K+,PhD,WA,Urban,1,Heavy,Value,Convenience Focused,2025-09-06,Phone
+1197,CUST_004,55-64,Male,75-100K,Associate,GA,Suburban,5,Light,Premium,Convenience Focused,2025-06-29,Phone
+1210,CUST_002,25-34,Other,Under 35K,High School,NY,Urban,4,Moderate,Premium,Gourmet Enthusiast,2025-07-02,Email
+17,CUST_008,35-44,Female,50-75K,PhD,WA,Urban,4,Light,New,Convenience Focused,2026-01-08,Email
+68,CUST_003,45-54,Other,100K+,Associate,NY,Urban,5,Moderate,Premium,Convenience Focused,2025-03-11,Phone
+73,CUST_005,25-34,Female,Under 35K,Associate,WA,Suburban,2,Heavy,New,Budget Minded,2025-02-23,Mail
+151,CUST_007,25-34,Male,35-50K,PhD,OR,Urban,2,Heavy,VIP,Convenience Focused,2025-11-21,Mail
+411,CUST_008,25-34,Female,100K+,Associate,FL,Rural,3,Moderate,Standard,Gourmet Enthusiast,2025-07-26,Mail
+1195,CUST_004,35-44,Female,50-75K,Master,OH,Urban,1,Heavy,Standard,Gourmet Enthusiast,2025-03-04,Phone
+787,CUST_001,55-64,Undisclosed,50-75K,PhD,CA,Urban,2,Light,Premium,Budget Minded,2025-12-23,Phone
+233,CUST_003,18-24,Other,Under 35K,Some College,PA,Suburban,5,Heavy,Standard,Health Conscious,2025-10-06,SMS
+453,CUST_006,65+,Other,100K+,PhD,WA,Rural,6+,Moderate,Value,Convenience Focused,2025-11-17,SMS
+385,CUST_006,45-54,Female,Under 35K,Bachelor,OR,Rural,6+,Moderate,Standard,Convenience Focused,2025-12-03,Phone
+145,CUST_002,45-54,Male,Under 35K,Associate,OH,Rural,5,Heavy,Standard,Health Conscious,2025-02-27,Mail
+767,CUST_006,55-64,Other,35-50K,PhD,PA,Suburban,2,Heavy,Value,Convenience Focused,2025-04-21,SMS
+967,CUST_002,35-44,Other,100K+,Bachelor,TX,Urban,5,Light,Standard,Gourmet Enthusiast,2025-09-06,Email
+106,CUST_006,65+,Female,100K+,High School,GA,Suburban,1,Heavy,Value,Convenience Focused,2025-09-27,App Notification
+1198,CUST_004,35-44,Other,35-50K,Bachelor,FL,Urban,6+,Moderate,Standard,Eco Friendly,2025-11-30,Email
+721,CUST_006,25-34,Other,Under 35K,Bachelor,PA,Rural,5,Moderate,Value,Health Conscious,2025-07-17,Phone
+773,CUST_003,35-44,Other,50-75K,High School,WA,Urban,1,Heavy,Premium,Eco Friendly,2025-05-31,Email
+1234,CUST_005,55-64,Male,75-100K,PhD,IL,Rural,6+,Moderate,Value,Gourmet Enthusiast,2025-09-14,Mail
+646,CUST_008,45-54,Female,100K+,Bachelor,NY,Urban,5,Heavy,VIP,Eco Friendly,2025-09-13,Email
+75,CUST_001,65+,Female,35-50K,High School,OR,Suburban,5,Light,Standard,Health Conscious,2025-07-27,Mail
+351,CUST_004,18-24,Male,50-75K,PhD,CA,Rural,6+,Heavy,VIP,Eco Friendly,2025-07-30,SMS
+926,CUST_002,55-64,Female,50-75K,Master,IL,Suburban,3,Moderate,VIP,Gourmet Enthusiast,2025-07-29,Mail
+1228,CUST_006,55-64,Male,75-100K,Bachelor,OR,Urban,1,Moderate,New,Health Conscious,2025-04-15,Email
+280,CUST_008,18-24,Female,35-50K,Some College,IL,Suburban,2,Heavy,VIP,Budget Minded,2025-05-19,Mail
+18,CUST_004,18-24,Undisclosed,75-100K,Some College,CA,Suburban,1,Light,Standard,Eco Friendly,2025-06-26,App Notification
+383,CUST_008,55-64,Male,Under 35K,PhD,GA,Suburban,1,Heavy,VIP,Eco Friendly,2025-06-08,Mail
+56,CUST_007,18-24,Male,50-75K,High School,GA,Rural,6+,Moderate,VIP,Eco Friendly,2025-10-28,SMS
+766,CUST_001,18-24,Undisclosed,75-100K,Associate,TX,Urban,5,Moderate,Premium,Health Conscious,2025-07-18,Mail
+347,CUST_003,55-64,Undisclosed,100K+,Master,FL,Rural,6+,Heavy,Premium,Health Conscious,2026-01-14,Phone
+175,CUST_004,18-24,Other,50-75K,Associate,CA,Rural,3,Heavy,New,Gourmet Enthusiast,2025-12-20,Phone
+1115,CUST_007,65+,Female,35-50K,Bachelor,CA,Urban,5,Moderate,New,Convenience Focused,2025-11-07,Email
+1086,CUST_007,25-34,Male,Under 35K,Some College,FL,Suburban,5,Moderate,Value,Budget Minded,2025-12-06,App Notification
+890,CUST_007,45-54,Female,100K+,Associate,PA,Rural,3,Heavy,VIP,Gourmet Enthusiast,2025-06-03,App Notification
+409,CUST_006,25-34,Undisclosed,75-100K,Bachelor,NY,Suburban,1,Moderate,Standard,Budget Minded,2025-02-01,SMS
+283,CUST_008,55-64,Female,Under 35K,High School,FL,Rural,2,Heavy,New,Convenience Focused,2025-04-21,Email
+1117,CUST_005,25-34,Male,50-75K,High School,CA,Urban,6+,Moderate,VIP,Health Conscious,2025-05-14,Email
+186,CUST_005,25-34,Undisclosed,75-100K,Master,WA,Urban,4,Heavy,Value,Gourmet Enthusiast,2025-01-31,SMS
+838,CUST_008,25-34,Female,100K+,Bachelor,IL,Suburban,6+,Moderate,Standard,Eco Friendly,2025-10-06,Phone
+1089,CUST_002,35-44,Female,75-100K,Associate,PA,Suburban,5,Heavy,Premium,Convenience Focused,2025-08-13,SMS
+617,CUST_003,55-64,Female,100K+,Master,TX,Suburban,1,Moderate,New,Health Conscious,2025-01-28,SMS
+709,CUST_004,18-24,Undisclosed,50-75K,High School,PA,Suburban,5,Moderate,New,Convenience Focused,2025-03-20,SMS
+548,CUST_005,35-44,Female,50-75K,Some College,TX,Rural,1,Moderate,Value,Gourmet Enthusiast,2025-05-29,Mail
+915,CUST_002,25-34,Male,50-75K,Master,NY,Rural,2,Moderate,Premium,Convenience Focused,2025-04-08,SMS
+1136,CUST_002,45-54,Male,75-100K,PhD,WA,Suburban,5,Moderate,Premium,Eco Friendly,2025-07-28,SMS
+295,CUST_007,55-64,Undisclosed,100K+,PhD,NY,Urban,5,Light,Standard,Budget Minded,2025-10-28,Mail
+502,CUST_004,35-44,Female,Under 35K,Associate,GA,Urban,5,Heavy,New,Health Conscious,2025-11-17,App Notification
+279,CUST_005,55-64,Male,100K+,Bachelor,OR,Suburban,4,Moderate,Premium,Gourmet Enthusiast,2025-01-24,App Notification
+572,CUST_006,35-44,Male,Under 35K,Some College,NY,Rural,1,Light,Standard,Budget Minded,2025-04-22,App Notification
+53,CUST_007,18-24,Other,75-100K,Bachelor,OR,Rural,6+,Light,VIP,Budget Minded,2025-07-11,App Notification
+202,CUST_005,18-24,Female,Under 35K,Master,CA,Urban,4,Moderate,New,Health Conscious,2025-12-03,Phone
+455,CUST_002,65+,Other,35-50K,Bachelor,FL,Rural,1,Moderate,Value,Eco Friendly,2025-09-09,SMS
+891,CUST_001,18-24,Undisclosed,100K+,Associate,OH,Urban,6+,Light,VIP,Budget Minded,2025-05-20,App Notification
+670,CUST_007,25-34,Undisclosed,35-50K,Bachelor,CA,Suburban,2,Light,Premium,Gourmet Enthusiast,2025-10-31,Email
+129,CUST_007,25-34,Undisclosed,100K+,Master,OH,Urban,5,Light,New,Gourmet Enthusiast,2025-07-29,Mail
+624,CUST_002,55-64,Female,35-50K,High School,TX,Urban,2,Light,VIP,Eco Friendly,2025-10-06,SMS
+632,CUST_006,18-24,Other,50-75K,Bachelor,TX,Suburban,4,Light,Value,Health Conscious,2025-07-27,App Notification
+673,CUST_004,65+,Other,50-75K,Associate,NY,Suburban,6+,Light,Standard,Gourmet Enthusiast,2025-10-20,SMS
+804,CUST_004,25-34,Female,35-50K,Master,OH,Urban,3,Light,VIP,Health Conscious,2025-05-07,Phone
+958,CUST_001,45-54,Other,Under 35K,Associate,FL,Rural,6+,Heavy,Value,Gourmet Enthusiast,2025-11-02,Email
+1032,CUST_008,25-34,Other,50-75K,Associate,OH,Urban,2,Heavy,New,Eco Friendly,2025-07-30,Phone
+800,CUST_001,65+,Female,75-100K,High School,CA,Suburban,2,Light,Value,Eco Friendly,2025-04-30,App Notification
+60,CUST_004,65+,Male,Under 35K,Master,OR,Suburban,4,Heavy,Premium,Health Conscious,2025-11-19,Mail
+763,CUST_008,65+,Female,50-75K,Bachelor,IL,Rural,1,Heavy,VIP,Budget Minded,2025-06-08,SMS
+1259,CUST_004,35-44,Male,Under 35K,Bachelor,OR,Suburban,3,Heavy,Premium,Gourmet Enthusiast,2025-03-08,App Notification
+756,CUST_001,65+,Undisclosed,50-75K,High School,OR,Rural,6+,Heavy,New,Budget Minded,2025-03-14,Phone
+465,CUST_008,25-34,Male,50-75K,High School,TX,Rural,4,Moderate,Premium,Eco Friendly,2025-11-22,Email
+1148,CUST_003,45-54,Other,50-75K,Master,TX,Rural,6+,Light,VIP,Health Conscious,2025-11-10,App Notification
+1020,CUST_006,25-34,Male,35-50K,Master,TX,Rural,1,Light,VIP,Health Conscious,2025-05-09,Email
+340,CUST_008,18-24,Other,Under 35K,Associate,WA,Suburban,5,Heavy,Value,Health Conscious,2025-11-25,SMS
+858,CUST_005,35-44,Other,35-50K,PhD,IL,Rural,3,Heavy,VIP,Eco Friendly,2025-07-29,Email
+1179,CUST_005,55-64,Male,Under 35K,PhD,IL,Urban,4,Heavy,Premium,Gourmet Enthusiast,2025-12-05,Mail
+1132,CUST_002,65+,Male,Under 35K,High School,TX,Urban,3,Light,VIP,Eco Friendly,2025-12-15,App Notification
+920,CUST_007,18-24,Female,Under 35K,Bachelor,WA,Urban,4,Heavy,New,Budget Minded,2025-06-22,Phone
+989,CUST_002,25-34,Undisclosed,35-50K,Bachelor,FL,Rural,6+,Light,VIP,Eco Friendly,2025-09-01,Phone
+627,CUST_007,55-64,Undisclosed,75-100K,PhD,IL,Suburban,6+,Heavy,VIP,Gourmet Enthusiast,2025-09-23,SMS
+578,CUST_004,18-24,Other,100K+,Associate,CA,Urban,5,Moderate,Premium,Convenience Focused,2025-09-22,SMS
+558,CUST_005,45-54,Male,100K+,Associate,NY,Urban,6+,Light,Premium,Eco Friendly,2025-01-22,Phone
+545,CUST_007,18-24,Other,35-50K,High School,WA,Rural,4,Heavy,New,Eco Friendly,2025-07-26,App Notification
+1141,CUST_006,25-34,Other,75-100K,Some College,FL,Rural,4,Moderate,Standard,Gourmet Enthusiast,2026-01-15,Phone
+812,CUST_008,25-34,Undisclosed,35-50K,High School,OR,Urban,6+,Light,Standard,Convenience Focused,2025-02-06,Phone
+1274,CUST_002,55-64,Male,50-75K,Master,PA,Rural,5,Light,Standard,Convenience Focused,2026-01-10,Mail
+454,CUST_002,65+,Female,50-75K,Bachelor,OR,Suburban,2,Moderate,Value,Gourmet Enthusiast,2025-06-26,Mail
+940,CUST_006,25-34,Male,100K+,Master,OR,Urban,6+,Heavy,VIP,Eco Friendly,2025-07-14,Mail
+44,CUST_007,18-24,Female,100K+,Master,NY,Urban,6+,Moderate,Standard,Convenience Focused,2025-05-18,Email
+665,CUST_003,55-64,Other,Under 35K,Some College,NY,Rural,6+,Light,Premium,Eco Friendly,2026-01-03,App Notification
+618,CUST_007,55-64,Undisclosed,75-100K,Some College,PA,Urban,5,Light,Premium,Health Conscious,2025-05-29,SMS
+798,CUST_005,45-54,Male,35-50K,PhD,PA,Rural,1,Moderate,VIP,Convenience Focused,2025-01-25,Email
+648,CUST_001,25-34,Female,100K+,Bachelor,OH,Rural,2,Moderate,Value,Convenience Focused,2025-04-04,Phone
+5,CUST_001,18-24,Other,Under 35K,High School,TX,Urban,3,Moderate,Standard,Health Conscious,2025-04-20,SMS
+896,CUST_008,25-34,Male,50-75K,Some College,CA,Urban,6+,Light,VIP,Gourmet Enthusiast,2025-07-01,Email
+842,CUST_002,35-44,Male,100K+,Master,IL,Rural,6+,Heavy,Value,Gourmet Enthusiast,2025-02-24,App Notification
+921,CUST_006,35-44,Female,35-50K,Associate,OH,Urban,2,Heavy,New,Eco Friendly,2025-04-09,Mail
+108,CUST_005,55-64,Other,75-100K,High School,IL,Urban,3,Light,Value,Health Conscious,2025-02-17,Email
+510,CUST_007,35-44,Male,75-100K,Associate,OR,Rural,5,Heavy,Premium,Gourmet Enthusiast,2025-08-13,App Notification
+978,CUST_008,18-24,Male,50-75K,Bachelor,NY,Suburban,4,Light,New,Health Conscious,2026-01-01,SMS
+88,CUST_008,35-44,Other,100K+,Associate,OR,Urban,2,Heavy,Value,Budget Minded,2025-12-28,App Notification
+1211,CUST_004,18-24,Male,50-75K,PhD,WA,Suburban,2,Heavy,Premium,Budget Minded,2025-04-24,Email
+112,CUST_001,35-44,Undisclosed,100K+,High School,OH,Rural,5,Heavy,New,Eco Friendly,2025-03-22,Mail
+475,CUST_007,45-54,Female,100K+,Master,GA,Suburban,5,Light,VIP,Health Conscious,2025-08-15,App Notification
+467,CUST_007,45-54,Male,50-75K,Bachelor,TX,Suburban,1,Moderate,Value,Gourmet Enthusiast,2025-08-16,Mail
+1284,CUST_007,18-24,Other,50-75K,Associate,FL,Suburban,4,Heavy,VIP,Budget Minded,2025-09-28,Mail
+573,CUST_003,25-34,Other,50-75K,Associate,WA,Urban,4,Heavy,Value,Health Conscious,2025-09-22,App Notification
+1157,CUST_004,35-44,Female,100K+,Associate,PA,Suburban,3,Heavy,VIP,Eco Friendly,2025-04-02,App Notification
+1232,CUST_007,25-34,Female,50-75K,Associate,OH,Rural,4,Moderate,New,Gourmet Enthusiast,2025-10-22,App Notification
+1247,CUST_001,65+,Male,100K+,Associate,OR,Suburban,1,Heavy,Value,Gourmet Enthusiast,2025-06-17,App Notification
+1007,CUST_005,65+,Other,75-100K,Associate,TX,Rural,2,Heavy,New,Budget Minded,2025-08-06,Mail
+1027,CUST_005,35-44,Female,100K+,Master,NY,Rural,6+,Heavy,New,Gourmet Enthusiast,2025-11-22,Phone
+886,CUST_002,25-34,Undisclosed,50-75K,Master,FL,Suburban,3,Moderate,VIP,Gourmet Enthusiast,2025-06-06,App Notification
+982,CUST_003,18-24,Female,Under 35K,PhD,IL,Rural,2,Light,New,Health Conscious,2025-10-23,Mail
+1046,CUST_001,65+,Female,75-100K,Bachelor,GA,Suburban,2,Light,Standard,Health Conscious,2025-03-01,SMS
+1045,CUST_008,55-64,Other,75-100K,Associate,TX,Suburban,1,Light,Standard,Eco Friendly,2025-09-15,Email
+1034,CUST_006,25-34,Female,75-100K,Master,TX,Urban,3,Moderate,Value,Eco Friendly,2025-06-05,Phone
+927,CUST_004,25-34,Female,50-75K,Associate,TX,Suburban,6+,Moderate,Value,Eco Friendly,2025-11-22,Email
+1082,CUST_007,65+,Male,35-50K,Master,FL,Urban,4,Light,Standard,Health Conscious,2025-02-17,App Notification
+1251,CUST_008,65+,Male,100K+,Some College,PA,Rural,4,Heavy,VIP,Health Conscious,2025-03-24,Email
+1250,CUST_004,65+,Other,75-100K,Associate,OH,Rural,2,Light,VIP,Convenience Focused,2025-12-31,App Notification
+191,CUST_007,65+,Undisclosed,100K+,High School,PA,Rural,4,Light,Value,Eco Friendly,2025-03-26,SMS
+964,CUST_003,45-54,Other,Under 35K,Associate,TX,Suburban,4,Moderate,Standard,Convenience Focused,2025-02-15,App Notification
+970,CUST_004,18-24,Male,75-100K,Associate,NY,Rural,2,Light,Standard,Health Conscious,2025-08-13,SMS
+1186,CUST_006,65+,Other,100K+,PhD,OR,Suburban,4,Heavy,Value,Health Conscious,2025-06-18,Email
+754,CUST_003,25-34,Female,Under 35K,Associate,WA,Suburban,5,Heavy,Standard,Eco Friendly,2025-11-14,App Notification
+363,CUST_003,18-24,Undisclosed,50-75K,Master,IL,Rural,2,Light,VIP,Gourmet Enthusiast,2025-02-19,Mail
+1216,CUST_006,25-34,Male,100K+,Bachelor,PA,Suburban,6+,Heavy,Value,Health Conscious,2025-03-14,Email
+615,CUST_006,18-24,Other,100K+,Some College,FL,Suburban,6+,Light,Value,Convenience Focused,2025-07-08,Email
+217,CUST_003,55-64,Male,35-50K,Bachelor,OH,Urban,4,Light,Standard,Convenience Focused,2025-02-16,SMS
+1206,CUST_006,65+,Other,35-50K,High School,CA,Rural,4,Heavy,Value,Gourmet Enthusiast,2025-04-18,App Notification
+1180,CUST_004,55-64,Male,100K+,High School,PA,Rural,5,Light,Premium,Convenience Focused,2025-04-03,App Notification
+195,CUST_008,25-34,Female,75-100K,Bachelor,PA,Suburban,2,Heavy,VIP,Convenience Focused,2025-03-05,SMS
+946,CUST_004,45-54,Other,35-50K,Some College,IL,Suburban,4,Heavy,Standard,Health Conscious,2025-11-30,Email
+323,CUST_008,55-64,Male,100K+,PhD,WA,Urban,4,Light,New,Gourmet Enthusiast,2025-05-14,Phone
+907,CUST_001,35-44,Female,75-100K,Some College,OR,Urban,2,Moderate,New,Eco Friendly,2025-03-13,Email
+1235,CUST_006,18-24,Female,75-100K,PhD,CA,Urban,2,Moderate,VIP,Convenience Focused,2025-07-08,Phone
+644,CUST_003,55-64,Undisclosed,50-75K,PhD,TX,Urban,4,Light,VIP,Eco Friendly,2025-10-29,Email
+834,CUST_004,65+,Other,100K+,Associate,PA,Urban,5,Moderate,Premium,Eco Friendly,2025-11-29,Email
+1010,CUST_007,35-44,Female,35-50K,Bachelor,FL,Urban,5,Heavy,Standard,Convenience Focused,2025-02-28,Phone
+824,CUST_008,18-24,Female,50-75K,Master,OR,Suburban,6+,Light,Standard,Eco Friendly,2025-04-08,SMS
+460,CUST_002,45-54,Female,35-50K,PhD,OH,Rural,1,Light,VIP,Health Conscious,2025-05-17,App Notification
+132,CUST_008,55-64,Male,35-50K,High School,IL,Urban,1,Heavy,Premium,Budget Minded,2025-09-04,Phone
+866,CUST_004,65+,Undisclosed,Under 35K,Master,OH,Suburban,5,Moderate,Value,Health Conscious,2025-08-18,Mail
+1282,CUST_003,65+,Male,Under 35K,Some College,GA,Urban,5,Heavy,Premium,Eco Friendly,2025-12-13,Email
+776,CUST_001,65+,Male,35-50K,Bachelor,PA,Rural,5,Moderate,Value,Budget Minded,2025-04-12,Phone
+1118,CUST_006,45-54,Other,100K+,Master,TX,Rural,5,Moderate,Value,Gourmet Enthusiast,2025-02-13,SMS
+1244,CUST_001,45-54,Other,100K+,PhD,WA,Rural,1,Heavy,New,Convenience Focused,2025-06-24,Mail
+729,CUST_002,35-44,Other,75-100K,Associate,PA,Suburban,1,Moderate,VIP,Gourmet Enthusiast,2025-03-19,App Notification
+747,CUST_008,25-34,Other,35-50K,High School,OH,Urban,6+,Heavy,Standard,Eco Friendly,2025-09-25,Phone
+1125,CUST_004,55-64,Female,75-100K,Associate,TX,Rural,6+,Heavy,Premium,Eco Friendly,2025-07-26,App Notification
+1005,CUST_003,55-64,Male,Under 35K,Some College,CA,Urban,6+,Moderate,Premium,Convenience Focused,2025-03-10,Email
+546,CUST_005,45-54,Undisclosed,75-100K,PhD,IL,Urban,4,Moderate,VIP,Eco Friendly,2025-10-05,App Notification
+557,CUST_001,25-34,Undisclosed,75-100K,Some College,TX,Urban,1,Heavy,Premium,Convenience Focused,2025-05-03,Phone
+113,CUST_003,55-64,Female,50-75K,PhD,FL,Suburban,4,Heavy,Standard,Health Conscious,2025-11-14,SMS
+1221,CUST_001,18-24,Female,75-100K,PhD,IL,Urban,6+,Light,Premium,Health Conscious,2025-12-20,Phone
+1142,CUST_005,35-44,Undisclosed,Under 35K,Some College,CA,Rural,5,Heavy,Value,Gourmet Enthusiast,2025-08-16,SMS
+1094,CUST_007,45-54,Female,50-75K,Associate,NY,Suburban,6+,Light,VIP,Convenience Focused,2025-05-09,SMS
+239,CUST_002,35-44,Male,35-50K,Some College,FL,Rural,2,Light,VIP,Convenience Focused,2025-12-25,Mail
+881,CUST_002,65+,Female,35-50K,Master,WA,Rural,6+,Moderate,New,Gourmet Enthusiast,2025-05-01,Email
+998,CUST_005,25-34,Undisclosed,50-75K,Master,WA,Urban,1,Heavy,Standard,Gourmet Enthusiast,2025-02-13,App Notification
+496,CUST_004,18-24,Undisclosed,35-50K,Master,NY,Rural,5,Moderate,Value,Budget Minded,2025-08-01,SMS
+1237,CUST_006,55-64,Other,100K+,Bachelor,FL,Rural,6+,Heavy,New,Convenience Focused,2026-01-09,App Notification
+241,CUST_005,18-24,Other,50-75K,Master,FL,Suburban,3,Light,Standard,Gourmet Enthusiast,2025-12-12,Mail
+883,CUST_008,18-24,Female,35-50K,Some College,FL,Urban,2,Moderate,New,Convenience Focused,2025-08-01,Email
+931,CUST_007,45-54,Undisclosed,100K+,High School,OH,Rural,1,Heavy,Value,Budget Minded,2025-10-03,Email
+1037,CUST_005,65+,Male,100K+,Some College,NY,Suburban,6+,Light,New,Eco Friendly,2025-06-29,SMS
+684,CUST_005,45-54,Undisclosed,50-75K,Some College,NY,Suburban,3,Light,Value,Budget Minded,2025-08-28,Email
+379,CUST_002,55-64,Undisclosed,50-75K,High School,TX,Suburban,2,Heavy,VIP,Convenience Focused,2025-09-21,Phone
+121,CUST_008,18-24,Other,35-50K,Bachelor,PA,Suburban,4,Moderate,Premium,Convenience Focused,2025-10-02,Email
+1017,CUST_005,55-64,Other,Under 35K,Some College,TX,Suburban,6+,Light,Value,Health Conscious,2025-10-21,SMS
+1140,CUST_005,65+,Male,35-50K,PhD,TX,Urban,1,Moderate,New,Eco Friendly,2025-06-09,Email
+752,CUST_001,35-44,Female,35-50K,Bachelor,OR,Rural,6+,Heavy,VIP,Health Conscious,2025-08-15,SMS
+473,CUST_008,65+,Undisclosed,50-75K,High School,FL,Suburban,6+,Heavy,VIP,Convenience Focused,2025-03-08,Mail
+434,CUST_006,35-44,Undisclosed,50-75K,Associate,IL,Rural,2,Heavy,Premium,Convenience Focused,2025-08-30,Email
+635,CUST_003,45-54,Male,100K+,PhD,FL,Urban,1,Moderate,Standard,Budget Minded,2025-01-24,App Notification
+504,CUST_004,35-44,Male,100K+,Bachelor,CA,Urban,5,Light,Standard,Health Conscious,2025-02-18,Mail
+604,CUST_005,35-44,Female,100K+,Master,PA,Urban,2,Moderate,VIP,Health Conscious,2025-01-23,SMS
+357,CUST_007,55-64,Other,Under 35K,Bachelor,FL,Suburban,1,Light,Premium,Eco Friendly,2025-07-28,Phone
+1018,CUST_002,45-54,Female,Under 35K,PhD,IL,Urban,3,Light,New,Gourmet Enthusiast,2025-10-25,Mail
+514,CUST_005,25-34,Female,100K+,Associate,IL,Urban,3,Light,Premium,Gourmet Enthusiast,2025-06-21,Mail
+154,CUST_008,25-34,Undisclosed,75-100K,High School,OH,Suburban,4,Light,Premium,Eco Friendly,2025-02-08,Mail
+564,CUST_005,55-64,Other,75-100K,Some College,NY,Urban,2,Light,Premium,Eco Friendly,2025-06-26,Mail
+464,CUST_004,18-24,Other,35-50K,Some College,TX,Urban,1,Moderate,VIP,Health Conscious,2025-06-01,App Notification
+479,CUST_005,25-34,Undisclosed,100K+,Master,TX,Urban,3,Light,New,Gourmet Enthusiast,2025-06-01,App Notification
+540,CUST_002,35-44,Other,50-75K,Bachelor,TX,Urban,1,Light,VIP,Eco Friendly,2025-04-14,Phone
+909,CUST_007,65+,Female,Under 35K,Bachelor,OR,Suburban,6+,Moderate,Premium,Budget Minded,2025-06-02,Mail
+252,CUST_008,25-34,Undisclosed,100K+,Some College,CA,Suburban,3,Moderate,Standard,Gourmet Enthusiast,2025-08-22,Phone
+408,CUST_001,25-34,Other,75-100K,Bachelor,IL,Suburban,3,Light,Premium,Budget Minded,2025-12-05,Phone
+1120,CUST_005,55-64,Other,Under 35K,Some College,FL,Rural,6+,Light,VIP,Health Conscious,2025-10-28,Phone
+1188,CUST_007,45-54,Male,100K+,Bachelor,CA,Rural,5,Light,Standard,Convenience Focused,2025-12-15,App Notification
+246,CUST_004,65+,Other,100K+,PhD,CA,Suburban,5,Moderate,Premium,Health Conscious,2025-03-07,Email
+1266,CUST_005,55-64,Other,100K+,Some College,FL,Urban,6+,Light,Premium,Gourmet Enthusiast,2025-02-15,Email
+135,CUST_004,25-34,Male,50-75K,Master,TX,Suburban,5,Moderate,Value,Budget Minded,2025-10-23,Mail
+793,CUST_005,65+,Female,100K+,Some College,OH,Suburban,2,Heavy,Premium,Gourmet Enthusiast,2025-10-07,Phone
+407,CUST_007,18-24,Male,35-50K,High School,WA,Suburban,4,Moderate,Value,Budget Minded,2025-05-01,SMS
+605,CUST_003,25-34,Other,35-50K,Bachelor,TX,Rural,6+,Moderate,Premium,Budget Minded,2025-04-08,Email
+1255,CUST_008,65+,Female,50-75K,Bachelor,CA,Urban,1,Heavy,New,Eco Friendly,2025-01-17,App Notification
+750,CUST_004,35-44,Other,100K+,PhD,PA,Suburban,4,Moderate,Premium,Budget Minded,2025-05-09,Phone
+34,CUST_005,55-64,Undisclosed,Under 35K,Some College,FL,Suburban,5,Moderate,Standard,Health Conscious,2025-11-30,Email
+1278,CUST_007,18-24,Male,Under 35K,Associate,OH,Urban,2,Heavy,VIP,Gourmet Enthusiast,2025-11-03,App Notification
+1162,CUST_005,45-54,Undisclosed,50-75K,High School,WA,Suburban,4,Moderate,VIP,Eco Friendly,2025-01-27,App Notification
+291,CUST_006,65+,Undisclosed,100K+,Some College,OR,Rural,1,Heavy,New,Convenience Focused,2025-03-06,Mail
+2,CUST_001,35-44,Undisclosed,35-50K,Some College,IL,Suburban,2,Heavy,Value,Budget Minded,2025-10-30,Email
+779,CUST_006,35-44,Undisclosed,50-75K,PhD,FL,Suburban,5,Light,Standard,Budget Minded,2025-06-24,Mail
+746,CUST_003,25-34,Other,100K+,Some College,OH,Suburban,1,Moderate,New,Eco Friendly,2025-04-11,Phone
+854,CUST_008,45-54,Undisclosed,100K+,Some College,FL,Rural,1,Light,Premium,Budget Minded,2025-12-26,Mail
+941,CUST_001,18-24,Female,35-50K,Master,WA,Rural,6+,Light,New,Health Conscious,2025-07-11,SMS
+612,CUST_005,45-54,Other,100K+,Bachelor,GA,Suburban,4,Light,VIP,Eco Friendly,2025-04-23,Email
+1139,CUST_003,25-34,Male,50-75K,PhD,WA,Suburban,1,Heavy,Standard,Eco Friendly,2025-07-04,App Notification
+1225,CUST_001,45-54,Other,Under 35K,Bachelor,WA,Rural,6+,Moderate,Standard,Convenience Focused,2025-05-19,Phone
+1240,CUST_008,25-34,Other,35-50K,Associate,GA,Suburban,4,Light,Standard,Budget Minded,2025-10-28,App Notification
+22,CUST_007,25-34,Male,Under 35K,Associate,OH,Rural,3,Heavy,Standard,Convenience Focused,2025-08-22,Mail
+726,CUST_001,18-24,Other,75-100K,Associate,NY,Suburban,4,Moderate,Standard,Eco Friendly,2025-05-25,App Notification
+210,CUST_007,45-54,Undisclosed,100K+,Associate,PA,Suburban,1,Heavy,Standard,Convenience Focused,2025-11-30,Email
+507,CUST_004,35-44,Undisclosed,100K+,Some College,PA,Suburban,3,Heavy,Value,Budget Minded,2025-10-03,Email
+1203,CUST_005,25-34,Undisclosed,75-100K,Bachelor,OR,Suburban,6+,Heavy,VIP,Health Conscious,2025-07-29,App Notification
+1173,CUST_003,18-24,Other,75-100K,Associate,FL,Suburban,6+,Heavy,New,Health Conscious,2025-11-25,Mail
+397,CUST_007,35-44,Undisclosed,Under 35K,High School,OH,Rural,6+,Light,Standard,Convenience Focused,2025-07-26,Phone
+33,CUST_001,18-24,Undisclosed,35-50K,High School,CA,Rural,1,Light,Premium,Health Conscious,2025-08-11,Email
+190,CUST_008,18-24,Undisclosed,75-100K,Some College,TX,Rural,1,Light,Standard,Budget Minded,2025-09-16,Email
+1248,CUST_005,45-54,Other,35-50K,High School,TX,Urban,4,Heavy,Value,Gourmet Enthusiast,2025-09-23,Phone
+94,CUST_006,45-54,Male,Under 35K,PhD,CA,Suburban,5,Heavy,VIP,Eco Friendly,2025-02-06,App Notification
+826,CUST_006,35-44,Female,100K+,Bachelor,CA,Rural,4,Light,Value,Budget Minded,2026-01-13,Email
+169,CUST_007,35-44,Male,100K+,Associate,OH,Suburban,3,Heavy,Standard,Convenience Focused,2025-08-17,Email
+1090,CUST_006,35-44,Female,Under 35K,High School,PA,Urban,2,Moderate,Standard,Health Conscious,2025-03-10,SMS
+193,CUST_002,55-64,Female,50-75K,Some College,NY,Urban,4,Moderate,VIP,Health Conscious,2025-04-21,Mail
+162,CUST_001,18-24,Female,Under 35K,Master,CA,Suburban,2,Light,Premium,Budget Minded,2025-11-05,Email
+862,CUST_006,25-34,Other,Under 35K,Master,NY,Rural,3,Heavy,Premium,Convenience Focused,2025-05-19,App Notification
+516,CUST_005,55-64,Other,50-75K,Master,CA,Urban,1,Moderate,VIP,Health Conscious,2025-02-26,App Notification
+1223,CUST_005,35-44,Female,35-50K,Bachelor,OR,Rural,6+,Moderate,Standard,Convenience Focused,2025-09-06,Phone
+799,CUST_002,25-34,Male,75-100K,High School,OR,Rural,3,Moderate,Value,Budget Minded,2025-03-06,Phone
+986,CUST_004,18-24,Female,50-75K,Some College,FL,Rural,5,Light,Premium,Budget Minded,2025-02-19,App Notification
+1272,CUST_005,45-54,Male,35-50K,High School,GA,Rural,2,Heavy,Standard,Eco Friendly,2025-06-11,Mail
+791,CUST_001,18-24,Other,50-75K,Associate,WA,Rural,4,Heavy,VIP,Health Conscious,2025-09-23,Email
+974,CUST_002,65+,Undisclosed,75-100K,Bachelor,WA,Rural,5,Moderate,New,Health Conscious,2026-01-07,Mail
+91,CUST_003,55-64,Undisclosed,50-75K,Associate,OR,Rural,6+,Moderate,VIP,Budget Minded,2025-12-02,Phone
+374,CUST_002,18-24,Female,100K+,Master,IL,Urban,3,Moderate,VIP,Eco Friendly,2025-03-23,Mail
+1289,CUST_002,45-54,Female,35-50K,Master,FL,Rural,1,Moderate,Premium,Budget Minded,2025-02-26,Mail
+703,CUST_002,45-54,Other,75-100K,Some College,FL,Urban,4,Heavy,Standard,Gourmet Enthusiast,2025-09-30,Phone
+782,CUST_003,65+,Female,Under 35K,Some College,TX,Rural,1,Moderate,Value,Eco Friendly,2025-11-02,Phone
+1193,CUST_007,45-54,Other,75-100K,Some College,IL,Suburban,4,Light,Value,Budget Minded,2025-02-17,Mail
+1051,CUST_007,18-24,Undisclosed,75-100K,Bachelor,NY,Suburban,6+,Light,Value,Gourmet Enthusiast,2025-02-18,Mail
+797,CUST_002,18-24,Male,100K+,Some College,WA,Urban,6+,Moderate,Premium,Budget Minded,2025-09-05,Phone
+185,CUST_008,35-44,Undisclosed,100K+,Master,NY,Urban,1,Moderate,Standard,Gourmet Enthusiast,2025-02-26,Email
+719,CUST_007,65+,Other,100K+,Bachelor,FL,Urban,6+,Heavy,VIP,Gourmet Enthusiast,2025-06-09,Mail
+547,CUST_001,35-44,Female,Under 35K,PhD,PA,Suburban,5,Light,Value,Eco Friendly,2025-09-30,Phone
+1076,CUST_003,55-64,Male,50-75K,Master,TX,Suburban,6+,Moderate,Standard,Convenience Focused,2025-11-29,SMS
+741,CUST_004,35-44,Other,Under 35K,PhD,WA,Suburban,2,Moderate,VIP,Eco Friendly,2025-09-18,SMS
+431,CUST_001,35-44,Other,75-100K,PhD,CA,Suburban,4,Light,New,Gourmet Enthusiast,2025-11-26,App Notification
+609,CUST_004,18-24,Other,50-75K,Bachelor,OR,Suburban,3,Light,Value,Eco Friendly,2025-08-25,SMS
+213,CUST_004,35-44,Female,Under 35K,PhD,CA,Rural,2,Heavy,VIP,Budget Minded,2025-02-23,Phone
+942,CUST_002,55-64,Female,75-100K,PhD,OH,Suburban,6+,Moderate,Premium,Budget Minded,2025-09-09,App Notification
+869,CUST_003,18-24,Undisclosed,35-50K,Master,OR,Rural,5,Heavy,VIP,Budget Minded,2025-01-23,SMS
+446,CUST_004,35-44,Male,50-75K,Some College,IL,Suburban,6+,Moderate,Premium,Budget Minded,2025-08-31,App Notification
+1036,CUST_007,65+,Other,35-50K,Master,FL,Suburban,6+,Moderate,Premium,Budget Minded,2025-09-21,Email
+1084,CUST_001,55-64,Female,35-50K,Master,OH,Urban,6+,Heavy,Premium,Budget Minded,2025-07-18,Phone
+856,CUST_004,25-34,Male,35-50K,Bachelor,WA,Urban,5,Heavy,Standard,Health Conscious,2025-04-30,Email
+336,CUST_004,18-24,Male,35-50K,Associate,NY,Urban,6+,Moderate,VIP,Eco Friendly,2025-04-25,App Notification
+232,CUST_002,55-64,Other,50-75K,Associate,OR,Rural,1,Light,New,Convenience Focused,2025-12-10,Mail
+1143,CUST_008,25-34,Other,50-75K,Bachelor,PA,Suburban,2,Heavy,Value,Budget Minded,2025-12-23,Phone
+401,CUST_008,18-24,Other,35-50K,PhD,OH,Suburban,5,Heavy,VIP,Health Conscious,2025-06-16,Mail
+43,CUST_005,35-44,Female,100K+,Bachelor,OH,Suburban,2,Light,VIP,Eco Friendly,2025-08-19,Phone
+1019,CUST_003,65+,Undisclosed,100K+,High School,GA,Urban,4,Light,Value,Eco Friendly,2026-01-07,Mail
+1080,CUST_008,45-54,Undisclosed,35-50K,Bachelor,NY,Rural,4,Light,Value,Eco Friendly,2025-11-16,Mail
+521,CUST_006,65+,Female,50-75K,Associate,CA,Suburban,2,Moderate,Premium,Gourmet Enthusiast,2025-09-29,Mail
+1096,CUST_005,25-34,Other,100K+,PhD,GA,Urban,6+,Moderate,VIP,Health Conscious,2025-07-24,SMS
+518,CUST_002,65+,Female,75-100K,Bachelor,TX,Urban,5,Heavy,Premium,Budget Minded,2025-04-19,Phone
+492,CUST_004,55-64,Undisclosed,35-50K,Associate,OR,Suburban,6+,Moderate,VIP,Health Conscious,2025-04-05,SMS
+922,CUST_006,55-64,Undisclosed,Under 35K,Associate,CA,Suburban,5,Moderate,Value,Eco Friendly,2025-05-23,Email
+1121,CUST_002,55-64,Female,35-50K,PhD,IL,Urban,6+,Moderate,Standard,Convenience Focused,2025-06-23,Phone
+610,CUST_003,55-64,Other,100K+,PhD,OR,Suburban,1,Light,VIP,Health Conscious,2025-11-25,App Notification
+679,CUST_002,18-24,Other,75-100K,Bachelor,PA,Rural,6+,Moderate,Premium,Budget Minded,2025-06-09,SMS
+1107,CUST_001,45-54,Female,35-50K,Bachelor,GA,Suburban,6+,Moderate,New,Gourmet Enthusiast,2025-10-15,Phone
+1097,CUST_002,18-24,Other,35-50K,Bachelor,GA,Rural,5,Heavy,Standard,Budget Minded,2025-09-27,App Notification
+146,CUST_005,18-24,Undisclosed,Under 35K,Associate,FL,Rural,2,Moderate,Premium,Eco Friendly,2025-11-17,Email
+549,CUST_001,18-24,Other,75-100K,Bachelor,IL,Urban,5,Light,Premium,Eco Friendly,2025-05-24,SMS
+566,CUST_001,18-24,Male,50-75K,Some College,OR,Suburban,1,Heavy,New,Budget Minded,2025-09-22,SMS
+813,CUST_005,25-34,Female,75-100K,PhD,OH,Suburban,6+,Light,VIP,Budget Minded,2025-05-05,Mail
+1044,CUST_003,25-34,Undisclosed,75-100K,Some College,FL,Urban,2,Heavy,Standard,Convenience Focused,2025-03-12,Email
+1131,CUST_005,65+,Male,75-100K,PhD,OH,Urban,1,Light,New,Health Conscious,2025-03-28,Mail
+1300,CUST_006,18-24,Other,100K+,Bachelor,PA,Rural,1,Heavy,Value,Eco Friendly,2025-12-24,SMS
+555,CUST_007,18-24,Male,50-75K,PhD,GA,Rural,1,Moderate,Premium,Health Conscious,2025-05-16,SMS
+1025,CUST_003,55-64,Male,100K+,PhD,IL,Rural,6+,Light,Premium,Eco Friendly,2025-04-05,Phone
+69,CUST_002,35-44,Undisclosed,Under 35K,Master,OR,Urban,4,Moderate,Premium,Convenience Focused,2026-01-13,Mail
+404,CUST_004,65+,Undisclosed,75-100K,Bachelor,CA,Rural,3,Moderate,Value,Budget Minded,2025-11-18,Phone
+1199,CUST_005,35-44,Male,100K+,Some College,FL,Rural,4,Heavy,Premium,Health Conscious,2025-11-22,Phone
+313,CUST_006,45-54,Undisclosed,50-75K,Bachelor,GA,Urban,2,Moderate,New,Convenience Focused,2025-12-18,Mail
+1238,CUST_002,25-34,Other,50-75K,Associate,NY,Urban,1,Moderate,Standard,Gourmet Enthusiast,2025-05-03,Phone
+387,CUST_007,55-64,Undisclosed,50-75K,Bachelor,IL,Rural,1,Light,Standard,Health Conscious,2025-04-13,SMS
+394,CUST_008,55-64,Undisclosed,50-75K,Bachelor,GA,Urban,4,Moderate,Value,Convenience Focused,2025-11-20,Mail
+552,CUST_003,65+,Female,35-50K,Bachelor,TX,Urban,4,Light,Premium,Eco Friendly,2025-02-13,App Notification
+257,CUST_005,25-34,Male,35-50K,Master,WA,Rural,5,Heavy,VIP,Gourmet Enthusiast,2025-04-18,Mail
+1114,CUST_002,65+,Other,100K+,High School,WA,Urban,1,Moderate,Standard,Eco Friendly,2025-10-25,App Notification
+802,CUST_001,45-54,Other,Under 35K,PhD,WA,Urban,6+,Heavy,VIP,Convenience Focused,2025-12-30,Mail
+535,CUST_003,25-34,Male,35-50K,High School,FL,Suburban,5,Moderate,VIP,Gourmet Enthusiast,2025-08-30,App Notification
+1298,CUST_003,45-54,Female,75-100K,Master,TX,Suburban,4,Moderate,Standard,Budget Minded,2025-09-01,App Notification
+739,CUST_002,55-64,Female,Under 35K,High School,WA,Urban,2,Moderate,VIP,Budget Minded,2025-04-14,Email
+1185,CUST_002,25-34,Female,50-75K,Some College,NY,Suburban,6+,Heavy,New,Health Conscious,2025-05-16,SMS
+916,CUST_004,35-44,Other,75-100K,Master,WA,Urban,5,Light,Value,Budget Minded,2025-09-09,SMS
+1000,CUST_002,65+,Female,100K+,Some College,OR,Urban,4,Light,Value,Gourmet Enthusiast,2025-04-23,Phone
+996,CUST_007,25-34,Other,75-100K,High School,CA,Urban,1,Heavy,Value,Gourmet Enthusiast,2025-09-02,Mail
+1292,CUST_006,35-44,Female,Under 35K,PhD,IL,Urban,2,Light,New,Eco Friendly,2025-08-20,Mail
+238,CUST_003,25-34,Female,100K+,PhD,GA,Rural,5,Moderate,Value,Budget Minded,2025-12-11,SMS
+1236,CUST_006,45-54,Female,35-50K,PhD,IL,Rural,2,Moderate,Premium,Gourmet Enthusiast,2025-01-26,Email
+1270,CUST_003,55-64,Undisclosed,75-100K,High School,FL,Urban,5,Light,Standard,Gourmet Enthusiast,2025-12-26,Phone
+629,CUST_003,45-54,Undisclosed,Under 35K,PhD,FL,Suburban,6+,Heavy,Value,Gourmet Enthusiast,2025-12-19,Email
+1050,CUST_006,45-54,Undisclosed,Under 35K,PhD,OR,Suburban,2,Heavy,VIP,Health Conscious,2025-09-28,App Notification
+1204,CUST_005,18-24,Undisclosed,75-100K,Associate,CA,Urban,5,Moderate,VIP,Gourmet Enthusiast,2025-07-21,Email
+147,CUST_007,25-34,Male,75-100K,Master,OH,Rural,1,Moderate,New,Health Conscious,2025-01-22,Phone
+971,CUST_002,45-54,Male,50-75K,PhD,GA,Urban,1,Moderate,New,Convenience Focused,2025-11-28,App Notification
+542,CUST_007,25-34,Male,50-75K,Associate,GA,Rural,6+,Moderate,New,Gourmet Enthusiast,2025-11-27,Phone
+613,CUST_007,65+,Male,35-50K,Master,CA,Rural,6+,Heavy,Standard,Health Conscious,2025-02-23,Email
+577,CUST_002,55-64,Male,100K+,Associate,CA,Urban,4,Heavy,Standard,Gourmet Enthusiast,2025-04-18,App Notification
+115,CUST_007,45-54,Undisclosed,75-100K,Some College,IL,Urban,6+,Heavy,Value,Health Conscious,2026-01-10,SMS
+1072,CUST_007,25-34,Male,100K+,Bachelor,WA,Urban,1,Light,VIP,Health Conscious,2025-11-23,Phone
+1002,CUST_007,25-34,Undisclosed,100K+,PhD,FL,Rural,2,Light,Premium,Gourmet Enthusiast,2025-01-31,SMS
+985,CUST_007,18-24,Female,Under 35K,Associate,OH,Urban,4,Heavy,VIP,Convenience Focused,2025-09-01,Mail
+807,CUST_004,45-54,Female,35-50K,Associate,IL,Urban,6+,Heavy,Standard,Gourmet Enthusiast,2025-03-01,Email
+372,CUST_007,55-64,Other,35-50K,Bachelor,FL,Suburban,4,Heavy,VIP,Health Conscious,2025-01-26,SMS
+98,CUST_008,35-44,Male,100K+,Bachelor,PA,Rural,1,Moderate,Value,Convenience Focused,2025-03-14,Phone
+356,CUST_002,65+,Male,100K+,Bachelor,GA,Urban,2,Moderate,New,Gourmet Enthusiast,2025-09-01,SMS
+738,CUST_006,25-34,Other,35-50K,High School,WA,Urban,1,Light,Standard,Budget Minded,2025-07-18,Mail
+418,CUST_008,25-34,Undisclosed,Under 35K,High School,IL,Suburban,2,Heavy,Standard,Gourmet Enthusiast,2025-02-09,SMS
+179,CUST_005,45-54,Female,75-100K,PhD,PA,Rural,5,Moderate,New,Health Conscious,2025-06-05,Phone
+515,CUST_004,55-64,Other,35-50K,Some College,PA,Urban,4,Moderate,New,Health Conscious,2025-08-15,App Notification
+1161,CUST_003,45-54,Other,50-75K,High School,CA,Suburban,4,Moderate,VIP,Health Conscious,2025-05-06,Email
+1004,CUST_001,18-24,Female,35-50K,PhD,OH,Rural,5,Moderate,New,Budget Minded,2025-04-27,Email
+1003,CUST_003,35-44,Female,100K+,Associate,OH,Urban,4,Heavy,Standard,Budget Minded,2025-09-19,App Notification
+326,CUST_008,45-54,Male,50-75K,Master,WA,Urban,5,Moderate,Standard,Gourmet Enthusiast,2025-02-25,Email
+1067,CUST_004,45-54,Female,Under 35K,Some College,PA,Urban,2,Moderate,Premium,Gourmet Enthusiast,2025-10-04,Mail
+432,CUST_005,35-44,Undisclosed,35-50K,Some College,OR,Suburban,6+,Heavy,Standard,Eco Friendly,2025-01-17,App Notification
+170,CUST_008,55-64,Undisclosed,50-75K,Bachelor,FL,Suburban,2,Moderate,Premium,Eco Friendly,2025-08-02,App Notification
+14,CUST_008,35-44,Other,100K+,High School,IL,Suburban,4,Moderate,Standard,Eco Friendly,2025-12-31,Mail
+199,CUST_008,55-64,Female,35-50K,Some College,OR,Rural,3,Light,Standard,Health Conscious,2025-06-19,App Notification
+503,CUST_008,25-34,Female,35-50K,PhD,FL,Suburban,6+,Moderate,New,Eco Friendly,2025-04-03,App Notification
+428,CUST_001,45-54,Undisclosed,75-100K,Some College,WA,Rural,3,Heavy,VIP,Budget Minded,2025-08-27,SMS
+1208,CUST_002,18-24,Male,50-75K,PhD,NY,Rural,3,Heavy,Premium,Eco Friendly,2025-10-17,Mail
+231,CUST_006,65+,Undisclosed,Under 35K,Associate,FL,Suburban,6+,Moderate,Standard,Gourmet Enthusiast,2025-12-21,Phone
+136,CUST_001,65+,Male,35-50K,Associate,CA,Urban,5,Light,Value,Eco Friendly,2025-07-09,Email
+110,CUST_008,55-64,Undisclosed,35-50K,Some College,WA,Urban,6+,Moderate,Value,Convenience Focused,2025-09-07,App Notification
+1040,CUST_005,45-54,Other,100K+,High School,TX,Rural,3,Heavy,Premium,Gourmet Enthusiast,2025-12-16,Email
+1104,CUST_002,45-54,Undisclosed,Under 35K,PhD,GA,Suburban,6+,Heavy,New,Eco Friendly,2025-09-15,App Notification
+581,CUST_007,65+,Undisclosed,75-100K,Associate,PA,Rural,3,Moderate,New,Eco Friendly,2025-10-11,Phone
+144,CUST_006,55-64,Male,75-100K,Master,CA,Rural,4,Heavy,Standard,Gourmet Enthusiast,2025-06-20,Phone
+1192,CUST_007,25-34,Other,100K+,Master,CA,Rural,4,Light,Value,Gourmet Enthusiast,2025-04-27,Mail
+819,CUST_002,25-34,Undisclosed,35-50K,Associate,TX,Rural,5,Light,VIP,Convenience Focused,2025-12-13,Email
+1009,CUST_005,18-24,Female,100K+,Bachelor,TX,Urban,3,Heavy,VIP,Convenience Focused,2025-07-03,Mail
+1135,CUST_008,35-44,Male,35-50K,Associate,FL,Rural,3,Heavy,New,Convenience Focused,2025-10-05,SMS
+980,CUST_004,35-44,Other,Under 35K,Bachelor,FL,Urban,2,Light,VIP,Gourmet Enthusiast,2025-08-31,Phone
+599,CUST_001,65+,Other,50-75K,Bachelor,PA,Urban,5,Heavy,Value,Health Conscious,2025-10-19,Email
+543,CUST_008,35-44,Male,100K+,Some College,OR,Rural,1,Light,New,Gourmet Enthusiast,2025-03-03,Mail
+821,CUST_002,45-54,Undisclosed,75-100K,Bachelor,OH,Urban,1,Moderate,VIP,Eco Friendly,2025-04-06,Email
+809,CUST_004,45-54,Undisclosed,100K+,Master,IL,Suburban,5,Heavy,VIP,Health Conscious,2025-01-25,App Notification
+424,CUST_002,65+,Male,50-75K,Bachelor,OR,Suburban,2,Light,Standard,Eco Friendly,2025-10-12,Phone
+1127,CUST_001,18-24,Female,Under 35K,Master,WA,Urban,4,Light,Standard,Health Conscious,2025-09-03,App Notification
+1109,CUST_005,55-64,Undisclosed,Under 35K,Associate,IL,Urban,4,Moderate,Premium,Eco Friendly,2025-05-18,App Notification
+220,CUST_005,25-34,Undisclosed,35-50K,Bachelor,CA,Suburban,1,Heavy,VIP,Budget Minded,2025-07-31,Phone
+1242,CUST_003,25-34,Undisclosed,50-75K,Associate,WA,Urban,5,Light,Standard,Convenience Focused,2025-05-23,App Notification
+1093,CUST_006,45-54,Male,50-75K,Associate,OH,Suburban,5,Moderate,Standard,Convenience Focused,2025-11-08,SMS
+370,CUST_006,65+,Other,35-50K,Some College,WA,Rural,4,Moderate,Value,Health Conscious,2025-03-26,Mail
+442,CUST_008,18-24,Undisclosed,50-75K,Master,CA,Urban,2,Light,Premium,Health Conscious,2025-09-03,Email
+166,CUST_006,65+,Undisclosed,Under 35K,Bachelor,GA,Urban,1,Moderate,Premium,Convenience Focused,2025-11-11,Phone
+955,CUST_004,55-64,Female,75-100K,Master,PA,Urban,1,Light,Value,Convenience Focused,2025-03-07,SMS
+1261,CUST_005,45-54,Other,75-100K,Master,NY,Rural,6+,Heavy,Premium,Health Conscious,2025-11-18,App Notification
+997,CUST_003,45-54,Other,Under 35K,Some College,OH,Urban,6+,Heavy,VIP,Eco Friendly,2025-10-28,SMS
+1016,CUST_005,65+,Other,100K+,Bachelor,PA,Urban,3,Moderate,Premium,Eco Friendly,2025-11-17,SMS
+406,CUST_006,65+,Female,100K+,Bachelor,FL,Suburban,5,Heavy,Standard,Budget Minded,2026-01-05,Email
+459,CUST_001,45-54,Female,75-100K,High School,PA,Rural,1,Heavy,New,Eco Friendly,2025-11-27,Email
+269,CUST_008,45-54,Other,50-75K,Bachelor,OR,Urban,6+,Heavy,Standard,Health Conscious,2025-05-13,Email
+1028,CUST_001,18-24,Other,75-100K,Some College,NY,Urban,6+,Light,Standard,Budget Minded,2025-02-17,SMS
+235,CUST_008,25-34,Other,75-100K,Associate,FL,Rural,6+,Heavy,Standard,Health Conscious,2025-10-21,Phone
+244,CUST_008,55-64,Undisclosed,100K+,Associate,WA,Rural,4,Moderate,Premium,Health Conscious,2026-01-11,Phone
+463,CUST_006,35-44,Other,35-50K,PhD,OR,Urban,2,Moderate,New,Budget Minded,2025-02-08,Phone
+240,CUST_007,25-34,Other,35-50K,Master,OR,Rural,5,Heavy,Standard,Eco Friendly,2025-10-25,SMS
+1150,CUST_004,18-24,Female,Under 35K,Associate,PA,Urban,1,Moderate,Value,Gourmet Enthusiast,2025-04-18,Phone
+1048,CUST_007,25-34,Undisclosed,Under 35K,Master,WA,Urban,3,Light,VIP,Budget Minded,2025-04-26,App Notification
+1079,CUST_002,45-54,Other,35-50K,High School,OH,Suburban,2,Heavy,Premium,Health Conscious,2025-08-11,SMS
+491,CUST_007,35-44,Male,Under 35K,High School,IL,Urban,2,Light,New,Eco Friendly,2025-10-09,SMS
+284,CUST_008,18-24,Undisclosed,75-100K,High School,OH,Suburban,6+,Moderate,Standard,Convenience Focused,2025-07-07,App Notification
+680,CUST_001,25-34,Male,Under 35K,PhD,GA,Suburban,4,Moderate,New,Convenience Focused,2025-02-24,Mail
+655,CUST_005,25-34,Male,Under 35K,Associate,GA,Suburban,5,Light,Standard,Budget Minded,2025-08-24,App Notification
+1038,CUST_007,18-24,Other,100K+,High School,OH,Urban,3,Heavy,Value,Health Conscious,2025-01-27,SMS
+900,CUST_004,55-64,Female,50-75K,PhD,TX,Suburban,5,Heavy,VIP,Gourmet Enthusiast,2025-10-06,Email
+28,CUST_004,18-24,Other,100K+,Master,NY,Suburban,2,Heavy,New,Gourmet Enthusiast,2026-01-03,Email
+143,CUST_003,18-24,Male,100K+,Associate,IL,Rural,1,Moderate,Value,Convenience Focused,2025-07-06,App Notification
+850,CUST_008,45-54,Female,100K+,Bachelor,FL,Urban,1,Light,Premium,Health Conscious,2025-09-08,SMS
+1172,CUST_008,45-54,Female,35-50K,Master,NY,Suburban,3,Light,VIP,Budget Minded,2025-03-06,App Notification
+1231,CUST_008,25-34,Undisclosed,100K+,High School,PA,Urban,2,Moderate,VIP,Eco Friendly,2025-03-30,App Notification
+786,CUST_003,55-64,Female,Under 35K,Some College,TX,Rural,5,Moderate,Premium,Eco Friendly,2025-09-03,App Notification
+470,CUST_002,55-64,Male,50-75K,Master,CA,Suburban,4,Light,Value,Health Conscious,2025-10-10,Mail
+376,CUST_003,25-34,Male,Under 35K,Master,OR,Rural,5,Heavy,Premium,Eco Friendly,2025-04-23,Email
+40,CUST_008,65+,Male,75-100K,PhD,IL,Rural,6+,Moderate,New,Gourmet Enthusiast,2025-03-31,SMS
+1233,CUST_007,55-64,Female,100K+,Bachelor,OH,Suburban,6+,Moderate,Premium,Eco Friendly,2025-05-26,SMS
+925,CUST_003,55-64,Undisclosed,50-75K,Bachelor,GA,Rural,2,Heavy,New,Convenience Focused,2025-02-06,Phone
+814,CUST_005,18-24,Undisclosed,75-100K,Bachelor,WA,Suburban,5,Light,Standard,Budget Minded,2025-02-03,SMS
+1103,CUST_006,18-24,Male,35-50K,Associate,PA,Suburban,3,Light,Standard,Convenience Focused,2025-02-03,Mail
+803,CUST_004,25-34,Male,50-75K,Master,OR,Suburban,1,Light,Standard,Eco Friendly,2025-07-17,Email
+484,CUST_003,18-24,Undisclosed,75-100K,High School,OH,Urban,1,Moderate,New,Budget Minded,2025-06-13,App Notification
+92,CUST_004,35-44,Other,75-100K,Master,PA,Rural,1,Heavy,Standard,Eco Friendly,2025-10-06,App Notification
+427,CUST_003,35-44,Male,50-75K,PhD,IL,Urban,4,Heavy,Standard,Budget Minded,2025-09-03,SMS
+699,CUST_004,25-34,Undisclosed,35-50K,Some College,NY,Urban,3,Light,Standard,Budget Minded,2025-03-28,Email
+643,CUST_005,55-64,Female,75-100K,PhD,OR,Suburban,6+,Light,Standard,Convenience Focused,2026-01-08,Mail
+1134,CUST_006,45-54,Male,35-50K,Associate,GA,Rural,5,Light,Value,Eco Friendly,2025-12-31,Email
+26,CUST_001,45-54,Male,75-100K,Bachelor,NY,Urban,4,Moderate,New,Convenience Focused,2025-04-20,Email
+816,CUST_006,45-54,Male,Under 35K,Bachelor,GA,Suburban,2,Light,New,Budget Minded,2025-08-26,Email
+654,CUST_004,18-24,Female,100K+,Some College,PA,Rural,2,Moderate,VIP,Eco Friendly,2025-02-15,App Notification
+1138,CUST_006,55-64,Undisclosed,35-50K,Master,CA,Rural,4,Light,Premium,Budget Minded,2025-03-07,Mail
+443,CUST_006,25-34,Undisclosed,35-50K,High School,OR,Rural,4,Moderate,Premium,Eco Friendly,2025-04-14,App Notification
+1160,CUST_004,25-34,Male,50-75K,Some College,TX,Suburban,2,Moderate,New,Budget Minded,2025-03-11,Phone
+405,CUST_008,65+,Female,50-75K,Bachelor,FL,Suburban,6+,Light,Value,Health Conscious,2025-04-09,SMS
+1243,CUST_001,65+,Female,50-75K,Associate,IL,Rural,4,Moderate,New,Health Conscious,2025-03-22,App Notification
+167,CUST_006,18-24,Other,Under 35K,Bachelor,PA,Suburban,6+,Light,VIP,Budget Minded,2025-03-20,Phone
+723,CUST_008,35-44,Male,35-50K,Master,WA,Rural,1,Heavy,Standard,Convenience Focused,2025-04-14,Email
+229,CUST_005,18-24,Other,50-75K,Associate,NY,Rural,1,Light,Standard,Gourmet Enthusiast,2025-12-21,Mail
+733,CUST_006,45-54,Undisclosed,50-75K,High School,TX,Suburban,4,Moderate,Premium,Budget Minded,2025-12-17,Mail
+525,CUST_004,35-44,Other,50-75K,Some College,FL,Suburban,3,Heavy,Standard,Eco Friendly,2025-03-21,Phone
+1021,CUST_002,18-24,Male,35-50K,Associate,NY,Rural,4,Heavy,Value,Eco Friendly,2025-10-14,Mail
+1163,CUST_004,65+,Female,Under 35K,Associate,CA,Urban,6+,Moderate,New,Gourmet Enthusiast,2026-01-03,Phone
+173,CUST_006,18-24,Undisclosed,50-75K,Associate,OH,Suburban,1,Moderate,Standard,Gourmet Enthusiast,2025-06-06,Phone
+1227,CUST_004,35-44,Undisclosed,50-75K,Master,OH,Suburban,4,Moderate,Standard,Budget Minded,2025-05-14,Phone
+84,CUST_008,35-44,Undisclosed,75-100K,PhD,CA,Rural,1,Heavy,Premium,Convenience Focused,2025-07-24,App Notification
+596,CUST_006,25-34,Other,Under 35K,Bachelor,FL,Rural,3,Moderate,Value,Budget Minded,2025-05-19,Phone
+569,CUST_008,55-64,Male,75-100K,PhD,OH,Rural,6+,Light,New,Health Conscious,2025-12-24,Email
+16,CUST_004,45-54,Undisclosed,100K+,Bachelor,NY,Urban,4,Moderate,VIP,Gourmet Enthusiast,2025-05-09,App Notification
+1078,CUST_001,35-44,Female,Under 35K,PhD,OH,Suburban,5,Moderate,Value,Convenience Focused,2025-05-28,Phone
+668,CUST_006,55-64,Undisclosed,75-100K,Bachelor,IL,Rural,3,Light,Standard,Eco Friendly,2025-10-29,Email
+651,CUST_001,65+,Male,100K+,Master,OH,Suburban,5,Light,Premium,Gourmet Enthusiast,2025-02-16,SMS
+114,CUST_008,45-54,Undisclosed,100K+,Associate,TX,Urban,1,Moderate,Standard,Gourmet Enthusiast,2025-11-20,Phone
+1024,CUST_006,45-54,Other,100K+,Bachelor,TX,Rural,2,Light,VIP,Eco Friendly,2025-04-30,Email
+334,CUST_001,55-64,Other,35-50K,Associate,CA,Rural,3,Light,Standard,Health Conscious,2026-01-15,App Notification
+1039,CUST_008,35-44,Undisclosed,35-50K,PhD,OH,Rural,2,Moderate,VIP,Budget Minded,2025-08-11,Phone
+1239,CUST_004,35-44,Other,50-75K,Associate,CA,Suburban,2,Heavy,Value,Health Conscious,2025-05-02,Email
+421,CUST_005,55-64,Undisclosed,50-75K,PhD,NY,Urban,4,Moderate,Standard,Budget Minded,2025-04-30,Email
+375,CUST_007,18-24,Female,35-50K,PhD,TX,Rural,1,Light,Standard,Gourmet Enthusiast,2025-11-30,SMS
+50,CUST_008,45-54,Female,35-50K,Associate,CA,Rural,4,Light,Standard,Eco Friendly,2025-02-05,Email
+1258,CUST_002,45-54,Female,75-100K,Bachelor,CA,Suburban,3,Moderate,Premium,Health Conscious,2025-08-24,SMS
+474,CUST_005,25-34,Male,35-50K,Bachelor,WA,Urban,2,Moderate,New,Gourmet Enthusiast,2025-06-27,SMS
+526,CUST_008,65+,Other,35-50K,Master,OH,Suburban,2,Light,VIP,Eco Friendly,2025-02-08,Mail
+414,CUST_001,55-64,Male,Under 35K,Master,GA,Suburban,5,Heavy,Standard,Health Conscious,2025-03-15,App Notification
+1112,CUST_002,45-54,Undisclosed,35-50K,PhD,TX,Rural,1,Heavy,Standard,Budget Minded,2025-01-24,Email
+923,CUST_007,35-44,Male,75-100K,PhD,TX,Rural,6+,Moderate,VIP,Eco Friendly,2025-02-16,Mail
+361,CUST_006,18-24,Female,35-50K,Associate,TX,Urban,1,Moderate,Value,Eco Friendly,2025-05-23,Mail
+1253,CUST_002,25-34,Male,50-75K,Some College,NY,Rural,5,Heavy,Value,Convenience Focused,2025-09-28,Mail
+939,CUST_007,25-34,Female,100K+,Some College,GA,Suburban,4,Heavy,New,Eco Friendly,2025-04-05,Email
+851,CUST_006,65+,Other,50-75K,Associate,NY,Suburban,2,Light,Value,Health Conscious,2025-06-07,Email
+661,CUST_002,45-54,Other,50-75K,Bachelor,NY,Urban,5,Heavy,Premium,Gourmet Enthusiast,2025-04-14,Phone
+968,CUST_001,55-64,Other,75-100K,PhD,NY,Urban,2,Heavy,Premium,Budget Minded,2025-03-26,Phone
+457,CUST_006,18-24,Female,50-75K,Some College,OH,Suburban,3,Light,Value,Health Conscious,2025-09-21,Phone
+292,CUST_006,25-34,Female,75-100K,Master,OH,Rural,1,Moderate,New,Gourmet Enthusiast,2025-03-17,App Notification
+1190,CUST_004,45-54,Undisclosed,100K+,Bachelor,TX,Rural,1,Heavy,Premium,Budget Minded,2025-05-22,Phone
+788,CUST_002,18-24,Female,35-50K,PhD,GA,Suburban,3,Heavy,Premium,Gourmet Enthusiast,2025-04-06,SMS
+1182,CUST_002,55-64,Female,50-75K,Associate,CA,Rural,1,Moderate,Value,Health Conscious,2026-01-03,Phone
+150,CUST_008,18-24,Male,Under 35K,Master,PA,Urban,6+,Heavy,Premium,Eco Friendly,2025-11-12,SMS
+775,CUST_006,65+,Female,100K+,High School,IL,Rural,6+,Moderate,VIP,Budget Minded,2025-07-28,Email
+972,CUST_007,65+,Other,35-50K,PhD,NY,Urban,2,Moderate,New,Gourmet Enthusiast,2025-01-23,App Notification
+138,CUST_005,45-54,Undisclosed,100K+,Bachelor,CA,Rural,1,Moderate,Premium,Health Conscious,2025-11-06,Email
+451,CUST_001,35-44,Other,35-50K,PhD,CA,Suburban,4,Heavy,Standard,Eco Friendly,2025-11-02,SMS
+608,CUST_006,55-64,Male,100K+,Associate,WA,Urban,3,Light,Premium,Budget Minded,2025-03-19,Mail
+830,CUST_004,65+,Other,50-75K,Associate,TX,Suburban,4,Moderate,New,Gourmet Enthusiast,2026-01-10,Phone
+1299,CUST_001,35-44,Other,35-50K,High School,GA,Rural,5,Moderate,VIP,Convenience Focused,2025-06-25,Phone
+58,CUST_001,45-54,Female,100K+,High School,PA,Urban,5,Moderate,VIP,Gourmet Enthusiast,2025-10-16,SMS
+285,CUST_003,45-54,Female,50-75K,PhD,TX,Suburban,6+,Heavy,VIP,Health Conscious,2025-09-12,Mail
+78,CUST_003,45-54,Female,100K+,Bachelor,PA,Urban,6+,Heavy,VIP,Convenience Focused,2025-05-16,Phone
+345,CUST_001,45-54,Undisclosed,50-75K,High School,OH,Suburban,6+,Moderate,Standard,Convenience Focused,2025-10-01,Email
+1168,CUST_008,18-24,Undisclosed,35-50K,Associate,IL,Rural,1,Moderate,Premium,Budget Minded,2025-11-15,SMS
+1229,CUST_002,55-64,Female,75-100K,PhD,FL,Suburban,6+,Moderate,Standard,Gourmet Enthusiast,2025-08-15,Email
+366,CUST_004,35-44,Other,50-75K,Bachelor,CA,Rural,2,Heavy,VIP,Health Conscious,2025-09-17,Phone
+172,CUST_004,55-64,Female,50-75K,Master,GA,Suburban,2,Heavy,New,Gourmet Enthusiast,2025-03-17,App Notification
+1012,CUST_004,35-44,Other,100K+,Master,TX,Rural,1,Moderate,New,Convenience Focused,2025-12-27,Phone
+1175,CUST_001,55-64,Undisclosed,75-100K,High School,GA,Suburban,2,Light,Value,Gourmet Enthusiast,2026-01-04,Mail
+97,CUST_008,45-54,Other,100K+,Bachelor,FL,Urban,6+,Heavy,Value,Budget Minded,2025-10-19,Phone
+19,CUST_002,25-34,Female,35-50K,PhD,WA,Rural,3,Light,New,Health Conscious,2025-08-28,SMS
+768,CUST_005,35-44,Other,35-50K,PhD,OH,Rural,1,Moderate,Standard,Budget Minded,2025-09-21,Email
+1151,CUST_003,25-34,Male,100K+,Master,FL,Urban,6+,Moderate,New,Health Conscious,2025-11-12,App Notification
+1130,CUST_004,35-44,Other,75-100K,High School,GA,Rural,5,Heavy,Premium,Gourmet Enthusiast,2025-07-28,Phone
+1088,CUST_001,18-24,Other,100K+,Some College,OR,Suburban,3,Heavy,Premium,Health Conscious,2026-01-13,Mail
+598,CUST_008,45-54,Male,35-50K,Master,PA,Suburban,5,Light,Value,Eco Friendly,2025-04-06,Mail
+482,CUST_006,45-54,Male,100K+,Bachelor,OR,Rural,6+,Moderate,Value,Health Conscious,2025-09-24,Mail
+1287,CUST_004,18-24,Male,35-50K,High School,NY,Rural,6+,Moderate,VIP,Convenience Focused,2025-01-16,Phone
+188,CUST_003,25-34,Other,50-75K,Some College,NY,Urban,6+,Heavy,New,Budget Minded,2025-09-27,Mail
+1277,CUST_006,35-44,Female,100K+,High School,GA,Rural,6+,Heavy,Premium,Convenience Focused,2025-03-20,Mail
+1099,CUST_005,65+,Male,100K+,Master,FL,Urban,6+,Heavy,Value,Gourmet Enthusiast,2025-06-03,Email
+953,CUST_004,35-44,Female,50-75K,Some College,PA,Suburban,2,Moderate,VIP,Budget Minded,2025-03-06,App Notification
+863,CUST_008,55-64,Female,100K+,High School,OR,Suburban,3,Heavy,VIP,Budget Minded,2025-11-18,SMS
+67,CUST_002,45-54,Female,35-50K,Bachelor,GA,Urban,1,Heavy,New,Convenience Focused,2025-12-19,SMS
+751,CUST_003,35-44,Other,50-75K,Some College,WA,Urban,2,Moderate,Value,Convenience Focused,2025-03-07,Email
+429,CUST_008,35-44,Female,50-75K,PhD,FL,Urban,6+,Heavy,Premium,Budget Minded,2025-03-18,Phone
+1220,CUST_008,25-34,Undisclosed,35-50K,Bachelor,FL,Rural,1,Heavy,Premium,Health Conscious,2025-12-15,App Notification
+399,CUST_004,65+,Male,75-100K,Some College,GA,Suburban,3,Light,New,Eco Friendly,2025-06-16,App Notification
+621,CUST_006,55-64,Male,35-50K,Associate,TX,Suburban,5,Heavy,VIP,Health Conscious,2025-01-29,App Notification
+99,CUST_006,45-54,Other,35-50K,Master,NY,Suburban,4,Light,VIP,Eco Friendly,2025-03-17,SMS
+784,CUST_003,55-64,Other,50-75K,PhD,TX,Rural,2,Heavy,Value,Budget Minded,2025-09-10,Email
+1252,CUST_004,65+,Other,50-75K,High School,OH,Suburban,2,Heavy,Premium,Health Conscious,2025-01-28,SMS
+310,CUST_002,45-54,Other,35-50K,PhD,WA,Urban,1,Moderate,VIP,Eco Friendly,2025-06-09,Email
+1213,CUST_008,18-24,Other,100K+,Some College,GA,Urban,5,Moderate,New,Eco Friendly,2025-02-09,Phone
+487,CUST_002,25-34,Other,35-50K,Some College,NY,Suburban,3,Light,Premium,Gourmet Enthusiast,2025-12-22,Mail
+936,CUST_008,25-34,Male,100K+,High School,TX,Suburban,4,Moderate,Value,Convenience Focused,2025-08-20,SMS
+1074,CUST_001,45-54,Undisclosed,100K+,Master,PA,Urban,4,Heavy,Premium,Budget Minded,2025-06-23,SMS
+1178,CUST_002,18-24,Other,75-100K,PhD,NY,Suburban,5,Light,VIP,Gourmet Enthusiast,2025-06-01,Mail
+1047,CUST_005,55-64,Undisclosed,100K+,Bachelor,FL,Rural,4,Moderate,Value,Health Conscious,2025-05-01,Email
+628,CUST_006,65+,Other,Under 35K,Master,IL,Rural,4,Heavy,VIP,Budget Minded,2025-12-09,Mail
+979,CUST_008,65+,Undisclosed,Under 35K,Master,CA,Rural,2,Light,New,Gourmet Enthusiast,2025-09-11,Email
+517,CUST_003,65+,Other,50-75K,High School,IL,Rural,4,Moderate,Premium,Budget Minded,2025-08-05,App Notification
+250,CUST_007,55-64,Other,35-50K,Some College,IL,Rural,5,Moderate,Standard,Health Conscious,2025-08-18,SMS
+1196,CUST_003,45-54,Undisclosed,50-75K,Bachelor,FL,Urban,1,Light,Standard,Budget Minded,2025-12-10,Mail
+537,CUST_003,45-54,Female,50-75K,Master,OH,Urban,5,Light,Standard,Budget Minded,2025-10-03,SMS
+865,CUST_004,25-34,Male,Under 35K,Master,OR,Suburban,5,Light,Standard,Gourmet Enthusiast,2025-12-28,Phone
+483,CUST_002,65+,Female,Under 35K,Some College,CA,Urban,4,Moderate,New,Eco Friendly,2025-09-30,Phone
+1273,CUST_004,65+,Other,35-50K,High School,FL,Urban,4,Heavy,VIP,Budget Minded,2025-06-20,App Notification
+1122,CUST_007,18-24,Male,75-100K,PhD,CA,Suburban,4,Light,VIP,Eco Friendly,2025-06-20,App Notification
+378,CUST_001,18-24,Undisclosed,Under 35K,PhD,OR,Rural,1,Moderate,New,Convenience Focused,2025-01-16,Email
+305,CUST_006,55-64,Female,100K+,Master,IL,Rural,5,Heavy,Value,Budget Minded,2025-03-12,App Notification
+539,CUST_003,25-34,Female,Under 35K,Master,OH,Urban,5,Moderate,Value,Health Conscious,2025-08-20,Email
+847,CUST_007,35-44,Other,100K+,Some College,WA,Suburban,5,Moderate,Premium,Gourmet Enthusiast,2025-11-21,SMS
+1106,CUST_008,18-24,Female,50-75K,Bachelor,GA,Suburban,6+,Heavy,Value,Budget Minded,2025-01-22,SMS
+203,CUST_003,45-54,Undisclosed,50-75K,Bachelor,IL,Suburban,6+,Moderate,VIP,Gourmet Enthusiast,2025-02-13,App Notification
+841,CUST_005,18-24,Undisclosed,75-100K,Associate,OR,Suburban,3,Heavy,Premium,Health Conscious,2025-07-04,Mail
+1064,CUST_006,45-54,Other,35-50K,Master,PA,Suburban,1,Light,Value,Budget Minded,2025-10-01,Phone
+1159,CUST_008,45-54,Other,75-100K,High School,GA,Urban,1,Moderate,VIP,Gourmet Enthusiast,2025-11-01,SMS
+207,CUST_003,35-44,Female,50-75K,Associate,NY,Suburban,3,Moderate,VIP,Convenience Focused,2025-04-10,Phone
+1164,CUST_001,35-44,Male,100K+,Bachelor,OR,Urban,2,Light,Value,Budget Minded,2025-07-09,Mail
+1155,CUST_006,55-64,Undisclosed,50-75K,Some College,NY,Rural,5,Heavy,New,Gourmet Enthusiast,2025-03-12,App Notification
+196,CUST_003,55-64,Other,50-75K,High School,FL,Rural,3,Heavy,Standard,Budget Minded,2025-02-02,Email
+452,CUST_007,35-44,Undisclosed,35-50K,High School,GA,Suburban,5,Moderate,New,Health Conscious,2025-09-13,Mail
+477,CUST_003,45-54,Female,75-100K,High School,WA,Urban,4,Light,New,Budget Minded,2025-09-12,App Notification
+1169,CUST_004,55-64,Other,50-75K,Some College,WA,Urban,4,Heavy,Value,Convenience Focused,2025-12-27,Email
+511,CUST_001,18-24,Male,100K+,Master,FL,Suburban,2,Light,Value,Budget Minded,2025-02-24,SMS
+771,CUST_008,45-54,Male,50-75K,High School,CA,Suburban,4,Light,Standard,Gourmet Enthusiast,2025-04-13,Mail
+919,CUST_006,55-64,Female,Under 35K,High School,PA,Rural,6+,Light,Premium,Health Conscious,2025-04-08,Mail
+11,CUST_008,45-54,Other,100K+,Associate,PA,Rural,5,Heavy,Value,Budget Minded,2025-10-23,App Notification
+722,CUST_003,18-24,Undisclosed,Under 35K,Some College,PA,Rural,1,Heavy,Value,Convenience Focused,2025-11-25,SMS
+189,CUST_003,55-64,Male,Under 35K,High School,OH,Rural,6+,Moderate,Premium,Eco Friendly,2025-04-04,Mail
+1200,CUST_007,18-24,Other,50-75K,Master,FL,Rural,2,Light,New,Convenience Focused,2025-12-24,Phone
+448,CUST_002,18-24,Female,75-100K,Bachelor,IL,Urban,1,Moderate,VIP,Gourmet Enthusiast,2025-05-24,Mail
+625,CUST_006,18-24,Undisclosed,Under 35K,Master,CA,Urban,1,Moderate,Premium,Eco Friendly,2025-02-13,Mail
+1070,CUST_005,18-24,Undisclosed,Under 35K,PhD,NY,Urban,2,Heavy,Value,Eco Friendly,2025-10-24,App Notification
+1073,CUST_001,65+,Female,100K+,Bachelor,IL,Rural,2,Heavy,Standard,Budget Minded,2025-03-16,App Notification
+126,CUST_001,25-34,Other,75-100K,High School,TX,Suburban,4,Heavy,New,Eco Friendly,2025-03-28,SMS
+353,CUST_006,25-34,Male,50-75K,High School,PA,Suburban,1,Light,Standard,Health Conscious,2025-05-21,Mail
+715,CUST_004,35-44,Undisclosed,Under 35K,Associate,IL,Rural,1,Heavy,Value,Health Conscious,2025-03-01,SMS
+198,CUST_001,65+,Other,Under 35K,PhD,GA,Urban,3,Moderate,VIP,Budget Minded,2025-10-02,App Notification
+286,CUST_003,25-34,Female,100K+,Some College,OH,Suburban,5,Moderate,Premium,Eco Friendly,2025-03-09,SMS
+774,CUST_005,18-24,Other,100K+,Master,OH,Urban,5,Light,New,Eco Friendly,2025-12-28,Email
+400,CUST_003,55-64,Male,75-100K,Bachelor,OR,Rural,6+,Light,Value,Budget Minded,2025-11-12,App Notification
+1271,CUST_003,35-44,Undisclosed,75-100K,Bachelor,CA,Urban,3,Light,Standard,Health Conscious,2025-07-10,App Notification
+745,CUST_002,25-34,Undisclosed,100K+,Bachelor,IL,Suburban,2,Light,Premium,Health Conscious,2025-08-21,App Notification
+1147,CUST_004,25-34,Female,100K+,Master,FL,Rural,3,Moderate,VIP,Gourmet Enthusiast,2025-02-03,Email
+1108,CUST_001,35-44,Male,Under 35K,Bachelor,GA,Rural,6+,Light,VIP,Convenience Focused,2025-11-12,App Notification
+268,CUST_001,18-24,Female,100K+,Master,OH,Urban,2,Light,VIP,Health Conscious,2025-11-29,Email
+656,CUST_001,45-54,Male,50-75K,Bachelor,TX,Rural,2,Heavy,New,Gourmet Enthusiast,2025-10-10,App Notification
+828,CUST_006,55-64,Undisclosed,Under 35K,High School,GA,Suburban,4,Moderate,Premium,Health Conscious,2025-04-13,SMS
+1014,CUST_001,18-24,Female,50-75K,Some College,NY,Rural,3,Heavy,Value,Health Conscious,2025-08-23,Mail
+489,CUST_005,45-54,Female,100K+,Master,NY,Suburban,4,Heavy,New,Eco Friendly,2025-12-15,Email
+781,CUST_004,25-34,Female,75-100K,Associate,OH,Urban,4,Light,VIP,Health Conscious,2025-03-28,App Notification
+125,CUST_001,45-54,Male,50-75K,Bachelor,GA,Suburban,6+,Moderate,New,Eco Friendly,2025-10-19,Email
+748,CUST_007,35-44,Female,Under 35K,Master,PA,Urban,2,Heavy,Premium,Gourmet Enthusiast,2025-09-20,App Notification
+1177,CUST_008,35-44,Female,50-75K,Master,CA,Suburban,4,Light,Standard,Budget Minded,2025-08-30,Phone
+585,CUST_003,55-64,Undisclosed,Under 35K,Master,PA,Rural,4,Moderate,New,Convenience Focused,2025-09-30,Mail
+620,CUST_002,25-34,Undisclosed,100K+,Master,GA,Urban,1,Heavy,Value,Gourmet Enthusiast,2025-07-26,Phone
+1254,CUST_004,35-44,Female,50-75K,Associate,PA,Urban,1,Heavy,Standard,Convenience Focused,2025-10-03,SMS
+1280,CUST_005,18-24,Undisclosed,50-75K,High School,WA,Urban,4,Heavy,Value,Eco Friendly,2025-04-20,Phone
+935,CUST_003,35-44,Female,50-75K,Some College,TX,Rural,2,Heavy,VIP,Health Conscious,2025-10-22,Email
+161,CUST_003,55-64,Other,Under 35K,PhD,FL,Urban,4,Light,Standard,Convenience Focused,2025-05-17,SMS
+7,CUST_005,25-34,Male,Under 35K,Master,GA,Urban,6+,Light,New,Gourmet Enthusiast,2025-06-08,Phone
+1217,CUST_003,45-54,Undisclosed,50-75K,High School,WA,Suburban,5,Moderate,New,Eco Friendly,2025-11-04,Phone
+1013,CUST_002,45-54,Undisclosed,50-75K,Associate,PA,Rural,3,Moderate,Value,Budget Minded,2025-10-14,SMS
+840,CUST_008,45-54,Female,Under 35K,Bachelor,IL,Suburban,6+,Moderate,Premium,Health Conscious,2025-07-02,SMS
+1194,CUST_008,65+,Other,35-50K,PhD,IL,Rural,6+,Heavy,Premium,Gourmet Enthusiast,2025-02-04,SMS
+499,CUST_001,45-54,Male,75-100K,Associate,WA,Urban,1,Light,Premium,Eco Friendly,2026-01-03,Email
+1113,CUST_001,65+,Male,100K+,Master,PA,Urban,1,Light,Value,Eco Friendly,2025-07-27,App Notification
+538,CUST_004,65+,Female,75-100K,PhD,GA,Rural,1,Moderate,VIP,Convenience Focused,2025-05-28,Email
+849,CUST_002,25-34,Male,100K+,Bachelor,TX,Urban,4,Moderate,New,Eco Friendly,2025-06-22,Mail
+142,CUST_001,45-54,Undisclosed,50-75K,Bachelor,NY,Urban,4,Light,Premium,Convenience Focused,2025-10-22,Mail
+382,CUST_007,65+,Other,50-75K,Associate,CA,Rural,2,Light,New,Budget Minded,2025-03-12,App Notification
+1176,CUST_005,45-54,Undisclosed,50-75K,Some College,IL,Suburban,3,Moderate,Value,Convenience Focused,2025-01-18,Mail
+1052,CUST_002,65+,Undisclosed,Under 35K,Bachelor,FL,Suburban,5,Heavy,Standard,Health Conscious,2025-11-01,SMS
+844,CUST_005,25-34,Undisclosed,50-75K,PhD,TX,Rural,4,Heavy,Standard,Health Conscious,2025-10-20,Mail
+602,CUST_005,18-24,Female,100K+,Some College,GA,Rural,6+,Heavy,VIP,Budget Minded,2025-09-01,Mail
+1110,CUST_002,18-24,Other,35-50K,Bachelor,GA,Urban,6+,Light,Value,Eco Friendly,2025-03-15,SMS
+290,CUST_002,55-64,Other,100K+,Bachelor,GA,Rural,4,Heavy,Premium,Budget Minded,2025-12-18,Mail
+808,CUST_001,65+,Male,35-50K,Associate,TX,Urban,1,Moderate,New,Eco Friendly,2025-07-13,SMS
+1133,CUST_002,65+,Other,35-50K,High School,CA,Urban,4,Light,Standard,Budget Minded,2025-11-21,SMS
+1049,CUST_002,65+,Undisclosed,50-75K,Some College,OH,Rural,1,Heavy,Premium,Eco Friendly,2025-03-13,Phone
+831,CUST_005,18-24,Male,50-75K,Associate,FL,Rural,3,Light,VIP,Health Conscious,2025-08-17,App Notification
+93,CUST_001,65+,Female,100K+,Bachelor,FL,Suburban,6+,Light,New,Health Conscious,2025-10-07,Phone
+116,CUST_004,65+,Female,35-50K,PhD,WA,Rural,6+,Moderate,Standard,Eco Friendly,2025-01-20,App Notification
+1265,CUST_008,65+,Undisclosed,50-75K,Master,OR,Suburban,3,Heavy,Value,Eco Friendly,2025-08-23,Phone
+885,CUST_008,25-34,Other,100K+,Some College,IL,Suburban,2,Light,New,Gourmet Enthusiast,2025-11-13,SMS
+884,CUST_002,45-54,Male,Under 35K,Some College,WA,Suburban,4,Light,Standard,Convenience Focused,2025-08-01,Mail
+586,CUST_008,18-24,Undisclosed,Under 35K,Some College,WA,Urban,3,Moderate,Premium,Budget Minded,2025-09-23,SMS
+606,CUST_007,55-64,Male,100K+,Bachelor,WA,Urban,3,Heavy,VIP,Budget Minded,2025-10-27,Mail
+1063,CUST_001,55-64,Male,35-50K,Associate,OR,Urban,2,Light,Value,Budget Minded,2025-05-25,Mail
+587,CUST_004,65+,Female,Under 35K,Master,WA,Suburban,6+,Moderate,VIP,Budget Minded,2025-01-15,Email
+639,CUST_008,18-24,Undisclosed,Under 35K,Associate,NY,Suburban,4,Light,VIP,Budget Minded,2025-03-11,Email
+519,CUST_008,18-24,Female,100K+,PhD,NY,Suburban,6+,Heavy,VIP,Health Conscious,2025-11-23,Phone
+402,CUST_007,65+,Other,35-50K,Bachelor,PA,Urban,4,Moderate,Standard,Eco Friendly,2025-08-24,App Notification
+657,CUST_006,35-44,Male,75-100K,Master,OH,Suburban,3,Light,Premium,Gourmet Enthusiast,2025-01-20,App Notification
+1260,CUST_003,55-64,Other,Under 35K,High School,GA,Rural,2,Moderate,New,Gourmet Enthusiast,2025-10-10,SMS
+263,CUST_008,25-34,Female,75-100K,Associate,CA,Suburban,4,Light,Value,Gourmet Enthusiast,2025-06-12,Email
+1053,CUST_008,45-54,Female,100K+,High School,GA,Urban,3,Light,Standard,Health Conscious,2025-05-02,Email
+192,CUST_001,65+,Male,100K+,Master,IL,Suburban,1,Light,Value,Convenience Focused,2025-10-25,SMS
+1066,CUST_006,65+,Undisclosed,100K+,Some College,OR,Rural,3,Light,New,Convenience Focused,2025-02-12,Phone
+1137,CUST_001,18-24,Female,35-50K,Bachelor,NY,Suburban,5,Light,Premium,Health Conscious,2025-01-25,Email
+29,CUST_003,45-54,Female,50-75K,High School,FL,Suburban,2,Heavy,VIP,Budget Minded,2025-01-25,Phone
+1214,CUST_006,18-24,Other,Under 35K,Bachelor,WA,Urban,2,Moderate,Value,Budget Minded,2025-08-15,SMS
+928,CUST_002,55-64,Other,75-100K,Associate,WA,Rural,3,Heavy,New,Budget Minded,2025-08-06,SMS
+137,CUST_007,65+,Undisclosed,Under 35K,High School,OH,Urban,1,Heavy,Standard,Eco Friendly,2025-10-09,App Notification
+973,CUST_005,25-34,Other,75-100K,PhD,OH,Rural,3,Heavy,Standard,Convenience Focused,2025-09-26,SMS
+977,CUST_005,65+,Male,Under 35K,PhD,WA,Rural,5,Heavy,Premium,Eco Friendly,2025-10-05,SMS
+1100,CUST_007,45-54,Male,50-75K,Some College,NY,Rural,2,Moderate,VIP,Eco Friendly,2025-02-28,SMS
+101,CUST_002,45-54,Other,75-100K,High School,WA,Suburban,2,Heavy,New,Gourmet Enthusiast,2025-03-17,SMS
+976,CUST_001,35-44,Female,100K+,PhD,CA,Rural,4,Moderate,Premium,Health Conscious,2025-08-31,Mail
+47,CUST_008,45-54,Male,50-75K,PhD,FL,Urban,5,Heavy,Standard,Gourmet Enthusiast,2025-03-21,SMS
+369,CUST_001,35-44,Other,50-75K,Bachelor,GA,Urban,5,Heavy,VIP,Eco Friendly,2025-05-27,Mail
+567,CUST_004,18-24,Undisclosed,75-100K,Master,NY,Rural,2,Heavy,Standard,Health Conscious,2025-11-01,SMS
+938,CUST_003,18-24,Male,100K+,PhD,PA,Rural,5,Heavy,Value,Eco Friendly,2025-03-09,Email
+929,CUST_008,18-24,Male,35-50K,Bachelor,FL,Urban,1,Heavy,Value,Gourmet Enthusiast,2025-02-02,SMS
+716,CUST_002,65+,Male,Under 35K,PhD,OR,Suburban,1,Moderate,New,Eco Friendly,2025-01-30,Phone
+204,CUST_002,45-54,Male,100K+,Associate,CA,Rural,2,Heavy,New,Health Conscious,2025-07-23,SMS
+480,CUST_007,18-24,Undisclosed,50-75K,Master,CA,Urban,6+,Moderate,Standard,Eco Friendly,2025-02-22,Email
+441,CUST_008,25-34,Undisclosed,50-75K,Bachelor,IL,Urban,3,Light,Premium,Gourmet Enthusiast,2025-09-27,SMS
+898,CUST_004,45-54,Female,75-100K,Associate,IL,Urban,2,Light,Premium,Budget Minded,2025-09-21,Email
+178,CUST_005,45-54,Female,Under 35K,Some College,WA,Suburban,4,Light,VIP,Gourmet Enthusiast,2026-01-05,Mail
+1116,CUST_003,65+,Male,50-75K,Master,OH,Suburban,4,Light,Premium,Convenience Focused,2025-10-10,SMS
+458,CUST_003,18-24,Female,Under 35K,PhD,WA,Rural,4,Moderate,Value,Convenience Focused,2025-09-27,Email
+965,CUST_003,18-24,Female,35-50K,Bachelor,NY,Urban,4,Moderate,Premium,Budget Minded,2026-01-01,Phone
+871,CUST_005,55-64,Other,35-50K,Associate,PA,Rural,5,Heavy,Value,Gourmet Enthusiast,2025-10-17,App Notification
+740,CUST_003,25-34,Male,35-50K,Bachelor,OR,Suburban,4,Moderate,New,Eco Friendly,2025-07-23,App Notification
+332,CUST_005,55-64,Male,100K+,Bachelor,CA,Urban,6+,Heavy,Standard,Gourmet Enthusiast,2025-09-26,Email
+1043,CUST_006,55-64,Undisclosed,35-50K,Associate,NY,Rural,1,Moderate,Standard,Budget Minded,2025-09-09,SMS
+1059,CUST_005,55-64,Female,Under 35K,PhD,WA,Urban,5,Heavy,Value,Budget Minded,2025-08-30,App Notification
+216,CUST_005,35-44,Undisclosed,100K+,PhD,TX,Urban,1,Heavy,Premium,Gourmet Enthusiast,2025-01-29,Mail
+1055,CUST_008,18-24,Other,35-50K,Associate,TX,Urban,4,Heavy,New,Eco Friendly,2025-10-11,SMS
+652,CUST_001,65+,Female,50-75K,High School,CA,Urban,5,Moderate,Value,Gourmet Enthusiast,2026-01-05,SMS
+1156,CUST_006,45-54,Undisclosed,35-50K,Some College,NY,Rural,3,Moderate,Premium,Gourmet Enthusiast,2025-11-20,Phone
+588,CUST_007,55-64,Other,75-100K,Associate,IL,Rural,6+,Heavy,Premium,Budget Minded,2025-10-16,App Notification
+1098,CUST_003,45-54,Female,35-50K,Associate,IL,Rural,5,Heavy,Premium,Convenience Focused,2025-09-25,SMS
+1166,CUST_006,45-54,Female,35-50K,Master,WA,Urban,6+,Light,New,Health Conscious,2025-08-20,Phone
+904,CUST_002,35-44,Undisclosed,100K+,High School,CA,Rural,6+,Heavy,New,Convenience Focused,2025-08-24,Email
+157,CUST_006,55-64,Other,50-75K,PhD,NY,Suburban,3,Light,Premium,Budget Minded,2025-09-22,SMS
+49,CUST_007,35-44,Other,100K+,Master,WA,Rural,2,Light,Standard,Eco Friendly,2025-06-19,Mail
+1069,CUST_001,45-54,Other,Under 35K,High School,FL,Rural,6+,Heavy,New,Eco Friendly,2025-12-11,App Notification
+637,CUST_001,18-24,Other,35-50K,Associate,TX,Rural,3,Heavy,VIP,Eco Friendly,2025-05-03,Mail
+237,CUST_006,35-44,Undisclosed,50-75K,PhD,PA,Urban,3,Moderate,Premium,Gourmet Enthusiast,2025-02-06,Email
+872,CUST_004,18-24,Female,100K+,Some College,GA,Suburban,2,Heavy,VIP,Convenience Focused,2025-09-04,App Notification
+1077,CUST_007,45-54,Undisclosed,Under 35K,PhD,CA,Rural,1,Moderate,New,Gourmet Enthusiast,2025-11-13,Phone
+1083,CUST_002,55-64,Male,50-75K,PhD,NY,Urban,4,Moderate,Standard,Health Conscious,2025-09-20,App Notification
+1058,CUST_001,45-54,Other,100K+,Bachelor,GA,Rural,6+,Moderate,Premium,Eco Friendly,2025-09-24,Email
+377,CUST_008,18-24,Other,Under 35K,PhD,IL,Rural,3,Moderate,Premium,Convenience Focused,2025-09-07,SMS
+1170,CUST_008,65+,Female,Under 35K,PhD,GA,Rural,5,Heavy,New,Health Conscious,2025-12-28,SMS
+444,CUST_008,25-34,Female,75-100K,Master,FL,Urban,5,Heavy,Standard,Budget Minded,2025-04-22,Mail
+1283,CUST_006,35-44,Other,Under 35K,Bachelor,FL,Rural,4,Heavy,VIP,Budget Minded,2025-07-10,App Notification
+1035,CUST_005,65+,Female,35-50K,Associate,WA,Urban,6+,Moderate,Value,Eco Friendly,2025-03-26,Email
+317,CUST_007,35-44,Undisclosed,100K+,Some College,FL,Urban,4,Moderate,Standard,Gourmet Enthusiast,2026-01-13,App Notification
+155,CUST_007,35-44,Male,35-50K,Bachelor,WA,Urban,3,Light,Premium,Gourmet Enthusiast,2025-09-01,App Notification
+772,CUST_002,45-54,Other,50-75K,Associate,OR,Rural,1,Light,Standard,Budget Minded,2025-12-13,SMS
+288,CUST_005,35-44,Undisclosed,100K+,PhD,WA,Urban,1,Moderate,Value,Convenience Focused,2025-05-27,Email
+1124,CUST_007,18-24,Other,35-50K,Some College,FL,Suburban,2,Heavy,VIP,Health Conscious,2025-03-15,SMS
+308,CUST_008,35-44,Male,35-50K,PhD,IL,Suburban,5,Heavy,Standard,Health Conscious,2025-04-16,App Notification
+702,CUST_007,25-34,Female,100K+,High School,CA,Urban,1,Heavy,New,Convenience Focused,2025-07-22,Mail
+253,CUST_006,25-34,Female,35-50K,Some College,IL,Rural,4,Light,New,Budget Minded,2025-02-02,Mail
+221,CUST_007,35-44,Other,100K+,Master,OR,Suburban,3,Light,New,Gourmet Enthusiast,2025-06-01,Phone
+287,CUST_006,25-34,Other,Under 35K,Some College,NY,Rural,3,Light,New,Health Conscious,2025-06-07,Phone
+293,CUST_003,55-64,Other,Under 35K,PhD,GA,Suburban,2,Heavy,New,Health Conscious,2025-01-18,Mail
+704,CUST_002,18-24,Female,75-100K,PhD,IL,Suburban,6+,Light,New,Gourmet Enthusiast,2025-02-04,Phone
+576,CUST_003,55-64,Male,75-100K,Associate,OR,Urban,3,Heavy,Standard,Convenience Focused,2025-04-08,Phone
+1187,CUST_003,45-54,Female,35-50K,High School,PA,Rural,3,Moderate,Standard,Budget Minded,2025-04-06,Phone
+481,CUST_007,45-54,Male,75-100K,High School,PA,Suburban,3,Moderate,Value,Gourmet Enthusiast,2025-06-08,App Notification
+352,CUST_008,25-34,Female,75-100K,Some College,IL,Rural,6+,Light,Standard,Gourmet Enthusiast,2025-10-26,App Notification
+381,CUST_003,18-24,Undisclosed,50-75K,Some College,PA,Urban,2,Heavy,New,Convenience Focused,2025-08-19,Mail
+529,CUST_007,65+,Female,75-100K,Associate,OH,Suburban,3,Heavy,VIP,Budget Minded,2025-07-04,SMS
+1219,CUST_007,35-44,Other,Under 35K,Some College,CA,Rural,3,Heavy,VIP,Convenience Focused,2025-03-11,Email
+265,CUST_005,55-64,Female,100K+,PhD,FL,Rural,1,Moderate,Value,Convenience Focused,2025-09-11,Email
+266,CUST_001,18-24,Undisclosed,100K+,High School,PA,Urban,2,Heavy,Value,Convenience Focused,2025-10-31,Phone
+1029,CUST_004,25-34,Other,Under 35K,Some College,OR,Rural,2,Heavy,VIP,Convenience Focused,2025-01-21,Phone
+437,CUST_004,18-24,Female,100K+,High School,FL,Urban,4,Moderate,VIP,Gourmet Enthusiast,2025-11-20,Email
+168,CUST_007,25-34,Other,35-50K,Bachelor,PA,Suburban,4,Heavy,VIP,Eco Friendly,2025-05-03,Mail
+950,CUST_003,25-34,Other,75-100K,Master,PA,Rural,1,Heavy,Premium,Health Conscious,2025-08-05,App Notification
+389,CUST_004,65+,Female,75-100K,Some College,CA,Suburban,6+,Heavy,New,Eco Friendly,2025-12-21,Email
+309,CUST_006,55-64,Female,100K+,Associate,NY,Urban,1,Heavy,Standard,Eco Friendly,2025-02-14,Email
+314,CUST_002,55-64,Male,100K+,Some College,IL,Rural,6+,Light,Premium,Convenience Focused,2025-07-20,Email
+579,CUST_005,45-54,Female,Under 35K,PhD,NY,Rural,2,Moderate,New,Convenience Focused,2025-08-15,Phone
+103,CUST_001,35-44,Female,50-75K,Some College,TX,Suburban,4,Moderate,Value,Health Conscious,2025-01-27,Phone
+658,CUST_006,25-34,Other,50-75K,Some College,TX,Urban,5,Moderate,VIP,Health Conscious,2025-02-21,SMS
+1129,CUST_008,55-64,Undisclosed,50-75K,Some College,GA,Suburban,4,Light,Value,Gourmet Enthusiast,2025-12-18,Phone
+666,CUST_004,65+,Female,Under 35K,Bachelor,OH,Urban,1,Light,Premium,Budget Minded,2025-11-23,Phone
+259,CUST_001,45-54,Male,Under 35K,Some College,GA,Rural,2,Light,Premium,Budget Minded,2026-01-04,Email
+1245,CUST_007,18-24,Other,75-100K,Associate,IL,Urban,6+,Light,New,Gourmet Enthusiast,2025-04-12,Phone
+282,CUST_005,55-64,Female,100K+,PhD,OH,Urban,1,Heavy,New,Health Conscious,2025-05-07,App Notification
+642,CUST_002,65+,Female,50-75K,Some College,PA,Suburban,6+,Moderate,New,Eco Friendly,2025-07-09,Email
+1293,CUST_002,35-44,Female,35-50K,Bachelor,CA,Rural,1,Light,Standard,Gourmet Enthusiast,2025-10-22,SMS
+214,CUST_005,35-44,Undisclosed,Under 35K,Some College,CA,Suburban,2,Moderate,New,Health Conscious,2025-01-15,App Notification
+1181,CUST_007,55-64,Male,75-100K,Bachelor,WA,Rural,2,Moderate,Premium,Budget Minded,2025-12-05,Email
+645,CUST_008,45-54,Male,Under 35K,Master,PA,Rural,3,Heavy,Premium,Eco Friendly,2025-05-18,Phone
+85,CUST_004,18-24,Other,50-75K,Some College,CA,Urban,2,Heavy,VIP,Budget Minded,2025-06-28,Email
+676,CUST_004,35-44,Other,Under 35K,High School,CA,Suburban,1,Light,Value,Eco Friendly,2025-10-13,Mail
+678,CUST_008,65+,Female,Under 35K,Master,CA,Urban,3,Light,VIP,Convenience Focused,2025-06-17,Email
+769,CUST_002,25-34,Male,75-100K,Bachelor,FL,Suburban,3,Heavy,Value,Eco Friendly,2025-01-22,Phone
+1068,CUST_008,18-24,Female,50-75K,High School,CA,Rural,5,Heavy,VIP,Health Conscious,2025-09-09,SMS
+1092,CUST_008,25-34,Undisclosed,35-50K,Master,PA,Rural,5,Heavy,VIP,Budget Minded,2025-07-15,Mail
+1022,CUST_003,18-24,Female,100K+,High School,FL,Rural,5,Heavy,VIP,Health Conscious,2025-05-28,Mail
+1011,CUST_001,65+,Male,50-75K,Some College,OH,Suburban,1,Light,VIP,Gourmet Enthusiast,2025-06-26,App Notification
+304,CUST_001,45-54,Other,100K+,Some College,CA,Rural,3,Heavy,VIP,Budget Minded,2025-09-06,SMS
+251,CUST_007,35-44,Other,50-75K,Associate,IL,Rural,3,Heavy,Value,Convenience Focused,2025-05-23,Mail
+1279,CUST_002,25-34,Other,Under 35K,Associate,WA,Rural,2,Heavy,New,Gourmet Enthusiast,2025-04-12,Mail
+276,CUST_005,45-54,Male,50-75K,Some College,NY,Urban,3,Moderate,Standard,Gourmet Enthusiast,2025-04-23,App Notification
+486,CUST_003,25-34,Other,35-50K,Some College,TX,Rural,4,Light,VIP,Budget Minded,2025-06-29,Email
+380,CUST_007,18-24,Other,Under 35K,Associate,CA,Urban,5,Moderate,New,Gourmet Enthusiast,2025-02-20,Email
+981,CUST_008,65+,Undisclosed,35-50K,Associate,IL,Urban,5,Light,Premium,Eco Friendly,2025-07-15,SMS
+1054,CUST_002,18-24,Female,35-50K,Some College,OR,Suburban,3,Moderate,Value,Health Conscious,2025-09-04,Email
+163,CUST_008,65+,Undisclosed,75-100K,Master,FL,Rural,4,Heavy,New,Budget Minded,2025-10-02,App Notification
+701,CUST_008,45-54,Other,35-50K,Associate,OH,Urban,1,Moderate,Standard,Eco Friendly,2025-11-23,Phone
+1146,CUST_008,45-54,Other,35-50K,Master,FL,Suburban,6+,Moderate,VIP,Convenience Focused,2025-06-15,Email
+994,CUST_004,65+,Undisclosed,Under 35K,Some College,PA,Suburban,5,Moderate,Premium,Eco Friendly,2025-07-30,Email
+333,CUST_006,45-54,Undisclosed,100K+,Bachelor,IL,Rural,3,Heavy,Premium,Eco Friendly,2025-09-05,SMS
+90,CUST_003,45-54,Other,50-75K,Some College,OR,Urban,3,Light,VIP,Budget Minded,2025-10-07,Email
+631,CUST_003,45-54,Undisclosed,100K+,Master,NY,Urban,1,Moderate,Value,Gourmet Enthusiast,2025-12-22,App Notification
+600,CUST_004,55-64,Female,35-50K,Master,OR,Rural,1,Moderate,VIP,Gourmet Enthusiast,2025-12-17,Phone
+485,CUST_005,65+,Male,Under 35K,High School,TX,Suburban,2,Heavy,Value,Eco Friendly,2025-11-01,App Notification
+960,CUST_004,35-44,Male,75-100K,Master,TX,Suburban,3,Moderate,VIP,Gourmet Enthusiast,2025-05-01,Phone
+74,CUST_007,25-34,Male,35-50K,Associate,CA,Rural,2,Light,New,Eco Friendly,2026-01-06,Email
+1030,CUST_003,65+,Male,75-100K,Associate,PA,Rural,5,Light,Value,Eco Friendly,2025-04-03,Phone
+513,CUST_003,25-34,Male,Under 35K,Some College,PA,Urban,2,Heavy,Value,Convenience Focused,2025-03-31,App Notification
+1060,CUST_004,65+,Male,100K+,Associate,OR,Suburban,5,Heavy,New,Health Conscious,2025-04-23,Email
+209,CUST_001,65+,Other,100K+,Associate,PA,Urban,3,Heavy,Premium,Gourmet Enthusiast,2025-07-22,Phone
+932,CUST_003,18-24,Female,35-50K,Some College,IL,Urban,2,Moderate,Premium,Health Conscious,2025-05-28,Phone
+249,CUST_002,65+,Female,75-100K,Some College,OR,Rural,2,Moderate,New,Eco Friendly,2025-06-16,Email
+827,CUST_006,55-64,Male,50-75K,High School,WA,Suburban,5,Heavy,Standard,Budget Minded,2025-08-15,Mail
+461,CUST_003,65+,Undisclosed,50-75K,Bachelor,OH,Suburban,1,Light,VIP,Budget Minded,2025-02-06,App Notification
+176,CUST_002,45-54,Other,100K+,PhD,IL,Urban,1,Heavy,Standard,Budget Minded,2025-10-15,Email
+301,CUST_001,45-54,Other,50-75K,High School,GA,Rural,4,Heavy,Premium,Health Conscious,2025-07-18,Mail
+641,CUST_007,65+,Other,50-75K,High School,WA,Urban,6+,Light,New,Convenience Focused,2025-02-28,Mail
+1056,CUST_008,65+,Undisclosed,75-100K,PhD,CA,Suburban,6+,Heavy,Premium,Gourmet Enthusiast,2025-12-02,App Notification
+917,CUST_008,35-44,Female,75-100K,Bachelor,PA,Suburban,2,Moderate,Value,Eco Friendly,2025-08-25,Email
+1241,CUST_003,45-54,Female,75-100K,Some College,FL,Suburban,5,Moderate,New,Eco Friendly,2025-12-26,Mail
+1128,CUST_008,35-44,Other,50-75K,Master,WA,Urban,5,Light,Standard,Gourmet Enthusiast,2025-09-10,Phone
+201,CUST_002,18-24,Female,100K+,High School,IL,Urban,4,Moderate,Value,Budget Minded,2025-04-05,Mail
+638,CUST_007,55-64,Undisclosed,75-100K,Bachelor,OH,Suburban,4,Moderate,Value,Gourmet Enthusiast,2026-01-10,SMS
+1154,CUST_005,35-44,Male,Under 35K,Master,WA,Urban,5,Light,Standard,Convenience Focused,2025-10-20,Mail
+1057,CUST_001,65+,Female,50-75K,PhD,IL,Suburban,4,Moderate,VIP,Health Conscious,2025-07-27,SMS
+1171,CUST_005,18-24,Female,50-75K,High School,TX,Urban,4,Light,New,Gourmet Enthusiast,2025-02-01,SMS
+818,CUST_001,18-24,Undisclosed,75-100K,Bachelor,OR,Suburban,4,Moderate,Standard,Health Conscious,2025-01-15,Email
+131,CUST_008,35-44,Other,75-100K,Bachelor,FL,Rural,4,Light,VIP,Budget Minded,2025-12-21,Mail
+410,CUST_001,65+,Undisclosed,50-75K,Some College,TX,Urban,1,Light,Value,Gourmet Enthusiast,2025-03-20,Email
+991,CUST_002,55-64,Male,Under 35K,Master,FL,Urban,5,Heavy,New,Eco Friendly,2025-09-23,Email
+70,CUST_004,45-54,Female,75-100K,High School,FL,Suburban,2,Heavy,Premium,Eco Friendly,2025-07-30,Email
+395,CUST_002,18-24,Other,Under 35K,Bachelor,PA,Urban,3,Moderate,New,Budget Minded,2025-03-24,App Notification
+903,CUST_003,35-44,Other,50-75K,Master,TX,Rural,1,Heavy,Standard,Convenience Focused,2025-09-28,Email
+563,CUST_006,18-24,Other,35-50K,Some College,IL,Urban,3,Light,VIP,Gourmet Enthusiast,2025-08-04,Mail
+732,CUST_002,65+,Female,100K+,Associate,IL,Urban,2,Light,Value,Eco Friendly,2025-03-10,Email
+64,CUST_001,65+,Male,75-100K,Associate,NY,Rural,2,Moderate,New,Health Conscious,2025-10-24,Phone
+255,CUST_005,45-54,Other,Under 35K,Associate,IL,Urban,2,Moderate,Premium,Gourmet Enthusiast,2025-09-21,App Notification
+30,CUST_007,45-54,Undisclosed,75-100K,PhD,NY,Urban,3,Light,Premium,Convenience Focused,2025-12-21,Mail
+1291,CUST_005,35-44,Undisclosed,50-75K,Master,IL,Suburban,2,Heavy,Premium,Health Conscious,2025-08-30,App Notification
+843,CUST_003,25-34,Other,Under 35K,Some College,GA,Suburban,2,Moderate,VIP,Convenience Focused,2025-01-31,Phone
+362,CUST_001,25-34,Undisclosed,75-100K,PhD,IL,Suburban,6+,Moderate,Value,Budget Minded,2025-05-31,Email
+1144,CUST_002,25-34,Undisclosed,75-100K,Bachelor,WA,Rural,6+,Light,Standard,Budget Minded,2025-10-14,Phone
+1205,CUST_004,45-54,Male,100K+,Some College,OR,Suburban,2,Moderate,Premium,Gourmet Enthusiast,2025-09-11,Mail
+810,CUST_004,65+,Male,100K+,Master,TX,Rural,2,Heavy,Standard,Health Conscious,2025-05-13,Mail
+1246,CUST_005,55-64,Other,100K+,Associate,GA,Rural,3,Moderate,New,Eco Friendly,2025-05-30,App Notification
+742,CUST_004,18-24,Male,Under 35K,Some College,FL,Suburban,4,Heavy,New,Budget Minded,2025-11-01,Mail
+1042,CUST_008,25-34,Undisclosed,75-100K,Some College,TX,Suburban,4,Heavy,Value,Budget Minded,2025-08-03,App Notification
+1152,CUST_003,25-34,Male,50-75K,Some College,IL,Urban,5,Moderate,New,Convenience Focused,2025-06-05,SMS
+880,CUST_005,18-24,Female,100K+,Some College,CA,Suburban,3,Heavy,VIP,Eco Friendly,2025-11-28,Email
+622,CUST_007,55-64,Other,100K+,Bachelor,TX,Suburban,5,Moderate,Premium,Budget Minded,2025-02-12,Mail
+222,CUST_004,65+,Undisclosed,Under 35K,Some College,OR,Urban,5,Moderate,Premium,Convenience Focused,2025-04-03,SMS
+1296,CUST_002,65+,Undisclosed,100K+,Associate,PA,Urban,4,Light,Value,Eco Friendly,2025-03-14,App Notification
+1119,CUST_004,25-34,Other,100K+,Master,IL,Suburban,3,Light,VIP,Health Conscious,2025-12-10,App Notification
+948,CUST_001,35-44,Male,100K+,Bachelor,NY,Suburban,4,Heavy,New,Budget Minded,2025-07-20,Phone
+208,CUST_007,35-44,Other,75-100K,PhD,TX,Rural,3,Heavy,VIP,Eco Friendly,2025-02-09,SMS
+327,CUST_002,25-34,Male,Under 35K,Some College,PA,Rural,3,Moderate,VIP,Convenience Focused,2025-10-12,App Notification
+937,CUST_003,65+,Female,75-100K,Associate,OR,Rural,6+,Heavy,VIP,Budget Minded,2025-10-18,Mail
+1267,CUST_006,45-54,Undisclosed,50-75K,Associate,PA,Urban,5,Light,Premium,Budget Minded,2025-12-14,SMS
+975,CUST_008,25-34,Female,Under 35K,PhD,GA,Suburban,3,Light,New,Health Conscious,2025-03-15,Phone
+25,CUST_006,35-44,Other,50-75K,Master,FL,Rural,6+,Moderate,Standard,Eco Friendly,2025-09-23,Phone
+551,CUST_003,45-54,Female,75-100K,Associate,OR,Suburban,6+,Moderate,New,Health Conscious,2025-01-26,App Notification
+785,CUST_006,45-54,Other,75-100K,Associate,FL,Rural,2,Light,Value,Convenience Focused,2025-11-30,Mail
+561,CUST_003,18-24,Female,75-100K,PhD,TX,Rural,5,Light,New,Convenience Focused,2025-06-25,SMS
+1015,CUST_002,25-34,Other,35-50K,Some College,WA,Urban,5,Moderate,New,Budget Minded,2025-08-02,Email
+961,CUST_003,65+,Other,Under 35K,High School,OH,Urban,6+,Light,VIP,Eco Friendly,2025-12-14,Mail
+660,CUST_007,35-44,Male,50-75K,Master,CA,Urban,2,Heavy,Value,Health Conscious,2025-09-04,SMS
+1006,CUST_002,55-64,Other,35-50K,Bachelor,OR,Suburban,4,Moderate,Standard,Gourmet Enthusiast,2025-04-11,Mail
+468,CUST_007,18-24,Other,100K+,Associate,TX,Suburban,3,Moderate,New,Eco Friendly,2025-05-23,SMS
+194,CUST_002,55-64,Female,Under 35K,High School,CA,Rural,5,Heavy,VIP,Health Conscious,2025-05-28,Phone
+264,CUST_003,65+,Undisclosed,Under 35K,Associate,CA,Rural,6+,Heavy,Standard,Convenience Focused,2025-09-03,Mail
+1295,CUST_002,35-44,Female,75-100K,Master,NY,Suburban,1,Light,New,Convenience Focused,2025-01-16,Phone
+1207,CUST_002,55-64,Other,75-100K,Bachelor,CA,Suburban,4,Moderate,Premium,Eco Friendly,2025-12-30,Phone
+140,CUST_006,45-54,Male,Under 35K,PhD,PA,Rural,2,Moderate,Premium,Gourmet Enthusiast,2025-07-28,Mail
+817,CUST_006,45-54,Male,Under 35K,Some College,CA,Suburban,1,Light,Standard,Convenience Focused,2025-04-09,SMS
+423,CUST_002,35-44,Female,Under 35K,Some College,OR,Urban,3,Moderate,VIP,Budget Minded,2025-12-21,Mail
+1101,CUST_003,65+,Other,75-100K,Bachelor,TX,Urban,3,Heavy,VIP,Eco Friendly,2025-10-02,Email
+837,CUST_001,55-64,Undisclosed,75-100K,High School,IL,Urban,5,Heavy,Premium,Eco Friendly,2025-06-29,Email
+62,CUST_008,45-54,Male,100K+,Associate,NY,Suburban,5,Heavy,Value,Eco Friendly,2025-09-12,App Notification
+37,CUST_001,65+,Female,35-50K,Master,PA,Rural,2,Light,Premium,Gourmet Enthusiast,2025-01-22,Phone
+707,CUST_005,55-64,Male,35-50K,Bachelor,NY,Suburban,4,Light,New,Convenience Focused,2025-12-13,Email
+735,CUST_007,18-24,Male,75-100K,Bachelor,NY,Urban,1,Heavy,New,Convenience Focused,2025-04-15,Email
+825,CUST_007,18-24,Male,75-100K,Master,WA,Rural,2,Moderate,VIP,Eco Friendly,2025-09-14,App Notification
+182,CUST_008,18-24,Other,100K+,Bachelor,GA,Suburban,4,Moderate,Premium,Gourmet Enthusiast,2025-06-25,SMS
+273,CUST_002,45-54,Undisclosed,50-75K,Master,PA,Suburban,2,Heavy,Value,Health Conscious,2025-07-28,SMS
+689,CUST_005,35-44,Undisclosed,35-50K,Bachelor,OH,Urban,3,Moderate,New,Gourmet Enthusiast,2025-02-11,Phone
+653,CUST_001,18-24,Male,100K+,PhD,OR,Rural,1,Heavy,Premium,Eco Friendly,2025-11-03,SMS
+490,CUST_003,45-54,Other,100K+,Some College,OH,Suburban,4,Light,Value,Gourmet Enthusiast,2025-11-22,Phone
+550,CUST_008,35-44,Undisclosed,75-100K,Bachelor,FL,Rural,4,Moderate,VIP,Gourmet Enthusiast,2025-11-11,Mail
+1026,CUST_004,25-34,Female,Under 35K,High School,FL,Urban,1,Light,VIP,Health Conscious,2025-04-18,App Notification
+59,CUST_007,35-44,Other,35-50K,Associate,PA,Rural,3,Light,New,Budget Minded,2025-06-09,Phone
+302,CUST_006,25-34,Male,Under 35K,Some College,IL,Suburban,5,Moderate,Premium,Health Conscious,2025-09-18,Mail
+879,CUST_008,25-34,Undisclosed,100K+,Some College,OR,Urban,1,Heavy,Premium,Convenience Focused,2025-12-11,App Notification
+1111,CUST_005,18-24,Female,50-75K,Some College,FL,Suburban,2,Moderate,VIP,Convenience Focused,2025-03-03,SMS
+951,CUST_003,65+,Other,75-100K,Master,CA,Suburban,6+,Light,Premium,Gourmet Enthusiast,2025-04-02,Phone
+1222,CUST_004,65+,Undisclosed,35-50K,Master,WA,Rural,3,Heavy,VIP,Budget Minded,2025-03-12,Mail
+497,CUST_007,45-54,Male,35-50K,Associate,FL,Suburban,2,Light,New,Health Conscious,2025-09-25,App Notification
+894,CUST_002,25-34,Other,Under 35K,Master,NY,Rural,5,Light,VIP,Health Conscious,2025-09-25,Mail
+1257,CUST_002,65+,Male,Under 35K,PhD,OH,Suburban,4,Light,New,Health Conscious,2025-09-27,SMS
+227,CUST_008,18-24,Undisclosed,75-100K,High School,NY,Urban,4,Moderate,New,Budget Minded,2025-04-02,App Notification
+1183,CUST_001,45-54,Other,75-100K,High School,TX,Rural,2,Light,New,Health Conscious,2025-08-25,Email
+1191,CUST_002,18-24,Other,35-50K,Bachelor,OR,Rural,1,Moderate,Standard,Eco Friendly,2025-12-16,App Notification
+711,CUST_008,18-24,Other,75-100K,High School,PA,Suburban,6+,Heavy,Value,Health Conscious,2025-08-30,App Notification
+107,CUST_003,35-44,Male,50-75K,PhD,OH,Rural,4,Moderate,VIP,Convenience Focused,2025-03-29,Email
+887,CUST_003,45-54,Undisclosed,35-50K,Bachelor,GA,Suburban,1,Light,Standard,Convenience Focused,2025-09-29,Email
+79,CUST_001,25-34,Other,50-75K,Associate,FL,Urban,1,Light,Standard,Gourmet Enthusiast,2025-12-31,SMS
+1269,CUST_002,45-54,Female,100K+,PhD,CA,Suburban,5,Light,Value,Health Conscious,2025-02-10,SMS
+1215,CUST_003,45-54,Male,100K+,Bachelor,OR,Rural,1,Light,New,Gourmet Enthusiast,2025-06-05,Email
+348,CUST_006,18-24,Male,75-100K,Bachelor,OR,Suburban,4,Moderate,Standard,Gourmet Enthusiast,2025-07-09,SMS
+990,CUST_006,35-44,Other,Under 35K,Bachelor,OH,Urban,6+,Light,Premium,Health Conscious,2025-01-15,Mail
+1288,CUST_006,55-64,Undisclosed,Under 35K,Bachelor,CA,Rural,5,Light,Premium,Gourmet Enthusiast,2025-10-04,Phone
+306,CUST_005,45-54,Female,Under 35K,PhD,FL,Urban,5,Heavy,New,Budget Minded,2025-05-12,Email
+1218,CUST_006,45-54,Male,35-50K,High School,OH,Suburban,5,Heavy,Premium,Budget Minded,2025-03-29,Email
+31,CUST_002,35-44,Other,50-75K,Some College,NY,Suburban,1,Moderate,Standard,Eco Friendly,2025-06-03,Mail
+524,CUST_002,55-64,Male,50-75K,Master,NY,Urban,6+,Light,Standard,Health Conscious,2025-04-02,Email
+365,CUST_007,25-34,Female,35-50K,High School,TX,Rural,5,Moderate,New,Budget Minded,2025-07-07,App Notification
+21,CUST_004,35-44,Male,50-75K,Bachelor,FL,Rural,4,Light,New,Eco Friendly,2025-02-04,SMS
+590,CUST_004,65+,Other,Under 35K,Master,PA,Suburban,1,Heavy,New,Eco Friendly,2025-10-30,Mail
+335,CUST_005,55-64,Undisclosed,75-100K,Some College,TX,Suburban,1,Moderate,Premium,Health Conscious,2025-12-05,Phone
+324,CUST_005,55-64,Other,100K+,Master,OH,Urban,1,Light,Standard,Eco Friendly,2025-09-18,Phone
+630,CUST_005,25-34,Other,Under 35K,Bachelor,IL,Suburban,4,Light,Standard,Gourmet Enthusiast,2025-09-29,SMS
+341,CUST_003,45-54,Other,100K+,Master,NY,Suburban,5,Light,Premium,Budget Minded,2025-04-27,Mail
+1263,CUST_006,45-54,Other,50-75K,Master,TX,Suburban,3,Moderate,Value,Eco Friendly,2025-10-18,Email
+368,CUST_007,65+,Undisclosed,100K+,High School,CA,Urban,1,Light,Value,Gourmet Enthusiast,2025-03-04,Mail
+706,CUST_002,65+,Other,Under 35K,Bachelor,PA,Rural,2,Heavy,Value,Convenience Focused,2025-05-14,Phone
+359,CUST_001,25-34,Female,35-50K,High School,NY,Urban,5,Moderate,New,Gourmet Enthusiast,2025-12-25,App Notification
+836,CUST_004,25-34,Undisclosed,35-50K,Associate,IL,Urban,2,Heavy,New,Convenience Focused,2025-04-18,Email
+1149,CUST_003,45-54,Other,100K+,Some College,TX,Rural,4,Heavy,Value,Eco Friendly,2025-12-27,SMS
+339,CUST_005,18-24,Undisclosed,75-100K,Master,GA,Suburban,2,Heavy,Value,Health Conscious,2025-10-13,Email
+1105,CUST_005,35-44,Undisclosed,75-100K,High School,IL,Rural,2,Heavy,Standard,Convenience Focused,2025-11-02,SMS
+724,CUST_005,18-24,Male,35-50K,PhD,OH,Rural,1,Light,Premium,Eco Friendly,2025-02-16,Mail
+100,CUST_006,65+,Male,75-100K,Associate,FL,Urban,6+,Moderate,VIP,Budget Minded,2025-09-09,Phone
+730,CUST_002,65+,Female,75-100K,Associate,WA,Urban,2,Light,Value,Gourmet Enthusiast,2025-03-21,SMS
+757,CUST_001,65+,Other,75-100K,High School,FL,Urban,4,Heavy,Premium,Budget Minded,2025-02-14,Email
+1091,CUST_005,65+,Female,100K+,Bachelor,OR,Suburban,1,Heavy,Value,Convenience Focused,2025-07-05,Phone
+1085,CUST_006,18-24,Female,Under 35K,Associate,IL,Urban,3,Heavy,Standard,Gourmet Enthusiast,2025-04-12,Email
+76,CUST_001,35-44,Undisclosed,35-50K,Master,PA,Urban,5,Moderate,Standard,Budget Minded,2025-10-31,SMS
+527,CUST_001,65+,Other,35-50K,Master,OR,Urban,2,Moderate,Standard,Health Conscious,2025-02-09,Mail
+1081,CUST_001,45-54,Other,35-50K,Associate,GA,Rural,3,Moderate,Standard,Convenience Focused,2025-09-11,Phone
+1061,CUST_001,25-34,Other,Under 35K,Master,TX,Suburban,5,Moderate,Standard,Gourmet Enthusiast,2025-12-30,Phone
+124,CUST_006,18-24,Male,75-100K,Some College,GA,Suburban,4,Moderate,VIP,Health Conscious,2025-11-04,App Notification
+392,CUST_003,35-44,Male,Under 35K,Master,FL,Rural,1,Light,Premium,Health Conscious,2025-07-08,SMS
+1268,CUST_004,65+,Undisclosed,75-100K,Bachelor,IL,Urban,1,Light,Premium,Gourmet Enthusiast,2025-08-18,SMS
+180,CUST_008,45-54,Other,35-50K,Master,PA,Urban,5,Moderate,Standard,Gourmet Enthusiast,2025-04-27,Email
+1123,CUST_007,25-34,Other,100K+,Bachelor,NY,Urban,5,Moderate,VIP,Convenience Focused,2025-11-12,Mail

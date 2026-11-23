@@ -1,0 +1,400 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: btl pre-work
+
+Metadata:
+  AWS::CloudFormation::Interface:
+    ParameterGroups:
+      - Label: { default: "Lab data" }
+        Parameters: [DataBaseUrl]
+      - Label: { default: "Amazon S3 Tables" }
+        Parameters: [TableBucketName, EnableS3TablesIntegration]
+    ParameterLabels:
+      DataBaseUrl: { default: "Lab files base URL (leave empty to load manually)" }
+      TableBucketName: { default: "S3 table bucket name" }
+      EnableS3TablesIntegration: { default: "Turn on S3 Tables integration with AWS analytics services?" }
+
+Parameters:
+  DataBaseUrl:
+    Type: String
+    Default: ""
+    Description: >-
+      Base URL of the lab repo files. The stack reads DataFiles/<name>.csv and
+      aws/athena_load_raw_iceberg.sql under it. Use https://raw.githubusercontent.com/<owner>/<repo>/main
+      or s3://<bucket>/<prefix>. Leave empty to upload the CSVs and run the Athena script yourself.
+    AllowedPattern: "^$|^(https|s3)://.+[^/]$"
+    ConstraintDescription: "Empty, or an https:// or s3:// URL without a trailing slash."
+  TableBucketName:
+    Type: String
+    Default: btl-coffeerus-gold
+    AllowedPattern: "^[a-z0-9][a-z0-9-]{1,61}[a-z0-9]$"
+    Description: S3 table bucket that Snowflake writes the fact and gold tables into.
+  EnableS3TablesIntegration:
+    Type: String
+    Default: enable
+    AllowedValues: ["enable", "already enabled"]
+    Description: >-
+      enable creates the Glue federated catalog s3tablescatalog so Athena can query S3 Tables.
+      There is one per account and Region: choose "already enabled" if S3 Tables integration
+      with AWS analytics services is already turned on (S3 console, Table buckets).
+
+Conditions:
+  CreateS3TablesCatalog: !Equals [!Ref EnableS3TablesIntegration, "enable"]
+  SeedFromS3: !Equals [!Select [0, !Split ["://", !Sub "${DataBaseUrl}://x"]], "s3"]
+
+Resources:
+  # ---------------------------------------------------------------- storage
+  # New S3 buckets block all public access and use SSE-S3 encryption by default. The template
+  # doesn't set those properties explicitly, because some organizations deny the API calls in an SCP.
+  LakeBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "btl-lakehouse-${AWS::AccountId}-${AWS::Region}"
+
+  GoldTableBucket:
+    Type: AWS::S3Tables::TableBucket
+    Properties:
+      TableBucketName: !Ref TableBucketName
+
+  S3TablesCatalog:
+    Type: AWS::Glue::Catalog
+    Condition: CreateS3TablesCatalog
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      Name: s3tablescatalog
+      Description: S3 Tables integration with AWS analytics services
+      FederatedCatalog:
+        Identifier: !Sub "arn:aws:s3tables:${AWS::Region}:${AWS::AccountId}:bucket/*"
+        ConnectionName: aws:s3tables
+      CreateDatabaseDefaultPermissions:
+        - Principal: { DataLakePrincipalIdentifier: IAM_ALLOWED_PRINCIPALS }
+          Permissions: [ALL]
+      CreateTableDefaultPermissions:
+        - Principal: { DataLakePrincipalIdentifier: IAM_ALLOWED_PRINCIPALS }
+          Permissions: [ALL]
+      AllowFullTableExternalDataAccess: "True"
+
+  # ---------------------------------------------------------------- Glue + Athena
+  GlueStagingDatabase:
+    Type: AWS::Glue::Database
+    Properties:
+      CatalogId: !Ref AWS::AccountId
+      DatabaseInput:
+        Name: coffeerus_staging
+        Description: CSV staging tables (Athena external tables over raw/)
+
+  GlueRawDatabase:
+    Type: AWS::Glue::Database
+    Properties:
+      CatalogId: !Ref AWS::AccountId
+      DatabaseInput:
+        Name: coffeerus_raw
+        Description: CoffeeRUs raw layer - Apache Iceberg tables owned by AWS
+
+  AthenaWorkGroup:
+    Type: AWS::Athena::WorkGroup
+    Properties:
+      Name: btl-lakehouse
+      RecursiveDeleteOption: true
+      WorkGroupConfiguration:
+        EnforceWorkGroupConfiguration: true
+        EngineVersion: { SelectedEngineVersion: "Athena engine version 3" }
+        ResultConfiguration:
+          OutputLocation: !Sub "s3://${LakeBucket}/athena-results/"
+
+  # ---------------------------------------------------------------- Snowflake access
+  SnowflakeAccessPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      ManagedPolicyName: !Sub "btl-snowflake-lakehouse-policy-${AWS::Region}"
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: S3ExternalVolumeObjects
+            Effect: Allow
+            Action: [s3:PutObject, s3:GetObject, s3:GetObjectVersion, s3:DeleteObject, s3:DeleteObjectVersion]
+            Resource: !Sub "arn:aws:s3:::${LakeBucket}/iceberg/*"
+          - Sid: S3ExternalVolumeList
+            Effect: Allow
+            Action: [s3:ListBucket, s3:GetBucketLocation]
+            Resource: !Sub "arn:aws:s3:::${LakeBucket}"
+            Condition: { StringLike: { "s3:prefix": ["iceberg/*"] } }
+          - Sid: GlueIcebergRestCatalogRead
+            Effect: Allow
+            Action: [glue:GetCatalog, glue:GetDatabase, glue:GetDatabases, glue:GetTable, glue:GetTables]
+            Resource:
+              - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:catalog"
+              - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:database/coffeerus_raw"
+              - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:table/coffeerus_raw/*"
+          - Sid: S3TablesReadWrite
+            Effect: Allow
+            Action:
+              - s3tables:GetTableBucket
+              - s3tables:ListNamespaces
+              - s3tables:GetNamespace
+              - s3tables:CreateNamespace
+              - s3tables:DeleteNamespace
+              - s3tables:ListTables
+              - s3tables:GetTable
+              - s3tables:GetTableMetadataLocation
+              - s3tables:UpdateTableMetadataLocation
+              - s3tables:GetTableData
+              - s3tables:PutTableData
+              - s3tables:CreateTable
+              - s3tables:DeleteTable
+              - s3tables:RenameTable
+            Resource:
+              - !GetAtt GoldTableBucket.TableBucketARN
+              - !Sub "${GoldTableBucket.TableBucketARN}/table/*"
+
+  SnowflakeAccessRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub "btl-snowflake-lakehouse-role-${AWS::Region}"
+      Description: >-
+        Assumed by Snowflake for Glue, S3 Tables and the external volume. The trust policy is a
+        placeholder until lab step 1, where you paste the policy CoCo generates.
+      MaxSessionDuration: 43200
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: PlaceholderUntilLabStep1
+            Effect: Allow
+            Principal: { AWS: !Sub "arn:aws:iam::${AWS::AccountId}:root" }
+            Action: sts:AssumeRole
+            Condition: { StringEquals: { "sts:ExternalId": "0000" } }
+      ManagedPolicyArns: [!Ref SnowflakeAccessPolicy]
+
+  AgentCoreGatewayRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub "btl-agentcore-gateway-role-${AWS::Region}"
+      Description: Service role for the optional AgentCore Gateway branch of lab step 8.
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: bedrock-agentcore.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition: { StringEquals: { "aws:SourceAccount": !Ref AWS::AccountId } }
+      Policies:
+        - PolicyName: outbound-api-key
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - bedrock-agentcore:GetWorkloadAccessToken
+                  - bedrock-agentcore:GetResourceApiKey
+                Resource: "*"
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:bedrock-agentcore-identity*"
+
+  # ---------------------------------------------------------------- Phase 6 credentials
+  # Placeholders only. Phase 6 writes the real Snowflake values from CloudShell (hidden input),
+  # so no credential ever appears in this template, the stack, or the console form history.
+  AgentCorePatSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: btl-lakehouse/agentcore-pat
+      Description: Snowflake PAT for BTL_AGENTCORE_SVC (lab Phase 6, branch B). Read by create_gateway.sh.
+      SecretString: '{"token":"SET_IN_PHASE_6"}'
+
+  QuickOAuthSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: btl-lakehouse/quick-oauth
+      Description: Snowflake OAuth client for BTL_QUICK_OAUTH (lab Phase 6, branch A). Copy into the Quick connector form.
+      SecretString: '{"client_id":"SET_IN_PHASE_6","client_secret":"SET_IN_PHASE_6"}'
+
+  # ---------------------------------------------------------------- seed + cleanup
+  SeedFunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub "arn:${AWS::Partition}:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+      Policies:
+        - PolicyName: seed-and-cleanup
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject, s3:DeleteObject, s3:DeleteObjectVersion,
+                         s3:ListBucket, s3:ListBucketVersions, s3:GetBucketLocation, s3:AbortMultipartUpload]
+                Resource: [!GetAtt LakeBucket.Arn, !Sub "${LakeBucket.Arn}/*"]
+              - !If
+                - SeedFromS3
+                - Effect: Allow
+                  Action: s3:GetObject
+                  Resource: !Sub
+                    - "arn:aws:s3:::${SourceBucket}/*"
+                    - SourceBucket: !Select [2, !Split ["/", !Sub "${DataBaseUrl}//x/x"]]
+                - !Ref AWS::NoValue
+              - Effect: Allow
+                Action: [athena:StartQueryExecution, athena:GetQueryExecution, athena:GetQueryResults]
+                Resource: !Sub "arn:aws:athena:${AWS::Region}:${AWS::AccountId}:workgroup/${AthenaWorkGroup}"
+              - Effect: Allow
+                Action: [glue:GetCatalog, glue:GetDatabase, glue:GetDatabases, glue:CreateDatabase,
+                         glue:GetTable, glue:GetTables, glue:CreateTable, glue:UpdateTable, glue:DeleteTable,
+                         glue:GetPartitions, glue:BatchGetPartition]
+                Resource:
+                  - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:catalog"
+                  - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:database/default"
+                  - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:database/coffeerus_*"
+                  - !Sub "arn:aws:glue:${AWS::Region}:${AWS::AccountId}:table/coffeerus_*/*"
+              - Effect: Allow
+                Action: lakeformation:GetDataAccess
+                Resource: "*"
+              - Effect: Allow
+                Action: [s3tables:ListNamespaces, s3tables:ListTables, s3tables:DeleteTable, s3tables:DeleteNamespace]
+                Resource: [!GetAtt GoldTableBucket.TableBucketARN, !Sub "${GoldTableBucket.TableBucketARN}/table/*"]
+
+  SeedFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      Description: Seeds the CoffeeRUs raw lake on create, and empties the lab buckets on delete.
+      Runtime: python3.13
+      Handler: index.handler
+      Timeout: 900
+      MemorySize: 512
+      Role: !GetAtt SeedFunctionRole.Arn
+      Code:
+        ZipFile: |
+          import json, time, urllib.request
+          import boto3
+
+          FILES = ["bean_sales_transactions", "dim_coffee_catalog", "dim_customer_demographics",
+                   "dim_calendar", "customer_engagement_metrics"]
+          s3 = athena = glue = s3t = None
+
+          def clients():
+              global s3, athena, glue, s3t
+              s3, athena, glue, s3t = (boto3.client(n) for n in ("s3", "athena", "glue", "s3tables"))
+
+          def fetch(base, path):
+              url = f"{base}/{path}"
+              if url.startswith("s3://"):
+                  bucket, key = url[5:].split("/", 1)
+                  return s3.get_object(Bucket=bucket, Key=key)["Body"].read()
+              with urllib.request.urlopen(url, timeout=60) as resp:
+                  return resp.read()
+
+          def run(sql, workgroup):
+              qid = athena.start_query_execution(QueryString=sql, WorkGroup=workgroup)["QueryExecutionId"]
+              while True:
+                  status = athena.get_query_execution(QueryExecutionId=qid)["QueryExecution"]["Status"]
+                  if status["State"] in ("SUCCEEDED", "FAILED", "CANCELLED"):
+                      break
+                  time.sleep(2)
+              if status["State"] != "SUCCEEDED":
+                  raise RuntimeError(f"{status['State']}: {status.get('StateChangeReason', '')} | {sql[:120]}")
+              return qid
+
+          def already_seeded():
+              try:
+                  glue.get_table(DatabaseName="coffeerus_raw", Name="bean_sales_transactions")
+                  return True
+              except glue.exceptions.EntityNotFoundException:
+                  return False
+
+          def seed(p):
+              base, bucket, workgroup = p["DataBaseUrl"].rstrip("/"), p["Bucket"], p["WorkGroup"]
+              if not base:
+                  return "not seeded: DataBaseUrl empty, load manually"
+              if already_seeded():
+                  return "already seeded"
+              for name in FILES:
+                  s3.put_object(Bucket=bucket, Key=f"raw/{name}/{name}.csv", Body=fetch(base, f"DataFiles/{name}.csv"))
+              script = fetch(base, "aws/athena_load_raw_iceberg.sql").decode().replace("<s3_bucket>", bucket)
+              body = "\n".join(l for l in script.splitlines() if not l.strip().startswith("--"))
+              for statement in [s.strip() for s in body.split(";") if s.strip()]:
+                  qid = run(statement, workgroup)
+              rows = athena.get_query_results(QueryExecutionId=qid)["ResultSet"]["Rows"][1:]
+              return ", ".join(f"{r['Data'][0]['VarCharValue']}={r['Data'][1]['VarCharValue']}" for r in rows)
+
+          def cleanup(p):
+              arn = p["TableBucketArn"]
+              for ns in s3t.list_namespaces(tableBucketARN=arn).get("namespaces", []):
+                  name = ns["namespace"][0]
+                  for t in s3t.list_tables(tableBucketARN=arn, namespace=name).get("tables", []):
+                      s3t.delete_table(tableBucketARN=arn, namespace=name, name=t["name"])
+                  s3t.delete_namespace(tableBucketARN=arn, namespace=name)
+              boto3.resource("s3").Bucket(p["Bucket"]).object_versions.delete()
+
+          def respond(event, context, status, result, reason=""):
+              # Reply to CloudFormation's pre-signed URL. Written inline because the cfnresponse
+              # helper isn't available to inline functions on newer Python runtimes.
+              body = json.dumps({
+                  "Status": status, "Reason": reason or f"See CloudWatch log stream {context.log_stream_name}",
+                  "PhysicalResourceId": event.get("PhysicalResourceId", "btl-seed"),
+                  "StackId": event["StackId"], "RequestId": event["RequestId"],
+                  "LogicalResourceId": event["LogicalResourceId"], "Data": {"RawRowCounts": result}}).encode()
+              request = urllib.request.Request(event["ResponseURL"], data=body, method="PUT",
+                                               headers={"Content-Type": "", "Content-Length": str(len(body))})
+              urllib.request.urlopen(request, timeout=30).read()
+
+          def handler(event, context):
+              p = event["ResourceProperties"]
+              try:
+                  clients()
+                  if event["RequestType"] == "Delete":
+                      cleanup(p)
+                      result = "cleaned up"
+                  elif event["RequestType"] == "Create":
+                      result = seed(p)
+                  else:
+                      result = "update: no change"
+                  respond(event, context, "SUCCESS", result)
+              except Exception as exc:
+                  print(f"ERROR: {exc}")
+                  status = "SUCCESS" if event["RequestType"] == "Delete" else "FAILED"
+                  respond(event, context, status, "error", str(exc)[:900])
+
+  SeedData:
+    Type: Custom::LakehouseSeed
+    DependsOn: [GlueStagingDatabase, GlueRawDatabase]
+    Properties:
+      ServiceToken: !GetAtt SeedFunction.Arn
+      DataBaseUrl: !Ref DataBaseUrl
+      Bucket: !Ref LakeBucket
+      WorkGroup: !Ref AthenaWorkGroup
+      TableBucketArn: !GetAtt GoldTableBucket.TableBucketARN
+
+Outputs:
+  CoCoLabValues:
+    Description: Paste this whole line into CoCo at the start of the lab.
+    Value: !Sub >-
+      aws_account_id=${AWS::AccountId} aws_region=${AWS::Region} s3_bucket=${LakeBucket}
+      s3tables_bucket=${TableBucketName} iam_role_name=${SnowflakeAccessRole}
+  AwsAccountId:
+    Value: !Ref AWS::AccountId
+  AwsRegion:
+    Value: !Ref AWS::Region
+  S3Bucket:
+    Value: !Ref LakeBucket
+  TableBucketName:
+    Value: !Ref TableBucketName
+  TableBucketArn:
+    Value: !GetAtt GoldTableBucket.TableBucketARN
+  SnowflakeRoleArn:
+    Value: !GetAtt SnowflakeAccessRole.Arn
+  AthenaWorkGroup:
+    Value: !Ref AthenaWorkGroup
+  AgentCoreGatewayRoleArn:
+    Value: !GetAtt AgentCoreGatewayRole.Arn
+  AgentCorePatSecretName:
+    Description: Phase 6 branch B stores the Snowflake PAT here
+    Value: btl-lakehouse/agentcore-pat
+  QuickOAuthSecretName:
+    Description: Phase 6 branch A stores the Snowflake OAuth client here
+    Value: btl-lakehouse/quick-oauth
+  RawRowCounts:
+    Description: Row counts of the 5 Glue Iceberg tables after seeding (expect 1000 each).
+    Value: !GetAtt SeedData.RawRowCounts

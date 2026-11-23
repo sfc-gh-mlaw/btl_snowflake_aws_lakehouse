@@ -1,0 +1,1725 @@
+{
+  "title": "Snowflake x AWS Better Together for Lakehouse",
+  "subtitle": "45-minute hands-on lab: one Apache Iceberg copy in your AWS account, one governed answer, every engine",
+  "columns": {
+    "left": "AWS",
+    "right": "SNOWFLAKE"
+  },
+  "layers": [
+    {
+      "id": "act",
+      "label": "ACT · PHASE 6",
+      "narration": "AWS agents ask Snowflake through a Snowflake-managed MCP server. Amazon Quick connects with OAuth as the signed-in user; an AgentCore Gateway connects with a programmatic access token for a service user. Both credentials are stored in AWS Secrets Manager, never in a file or chat. The server exposes one tool, the Cortex Agent, so no AWS agent gets raw SQL access, and every call runs as BTL_MCP_ROLE.",
+      "left": {
+        "items": [
+          {
+            "name": "Amazon Quick",
+            "sub": "MCP action connector · OAuth",
+            "desc": "Branch A. Quick connects to the MCP server with user OAuth and discovers one action, the CoffeeRUs Lakehouse Analyst. Quick has no scope field, so the session uses the user's default role, BTL_MCP_ROLE."
+          },
+          {
+            "name": "Amazon Bedrock AgentCore",
+            "sub": "Gateway · MCP server target",
+            "desc": "Branch B. An AgentCore Gateway adds the Snowflake MCP server as a target, sending a programmatic access token for a dedicated service user. Inbound calls use AWS IAM."
+          },
+          {
+            "name": "AWS Secrets Manager",
+            "sub": "btl-lakehouse/quick-oauth · agentcore-pat",
+            "desc": "Created by the pre-work stack with placeholders. put_secret.sh stores the Snowflake OAuth client or the token from CloudShell with hidden input; create_gateway.sh reads the token from here."
+          }
+        ]
+      },
+      "right": {
+        "items": [
+          {
+            "name": "Managed MCP server",
+            "sub": "BTL_LAKEHOUSE_MCP",
+            "desc": "Snowflake-managed MCP server with one CORTEX_AGENT_RUN tool. BTL_MCP_ROLE can use only the server, the agent, the semantic view, its tables and the warehouse."
+          },
+          {
+            "name": "Cortex Agent",
+            "sub": "BTL_LAKEHOUSE_AGENT",
+            "desc": "Plans the answer and calls one tool, Cortex Analyst over the semantic view. Runs with the caller's role."
+          },
+          {
+            "name": "OAuth integration",
+            "sub": "BTL_QUICK_OAUTH",
+            "desc": "Snowflake OAuth for Quick, pre-authorized for BTL_MCP_ROLE. In an account with a network policy, an integration-scoped policy lets Quick's token requests in without changing the account policy."
+          },
+          {
+            "name": "Service user + PAT",
+            "sub": "BTL_AGENTCORE_SVC",
+            "desc": "Service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 1 day."
+          }
+        ]
+      },
+      "link": {
+        "label": "MCP · one governed tool",
+        "desc": "Any MCP client calls the same agent. Every call runs as BTL_MCP_ROLE, so Horizon policies apply."
+      }
+    },
+    {
+      "id": "answer",
+      "label": "ANSWER · PHASE 5",
+      "narration": "A semantic view defines net revenue, units and season once, over the S3 Tables fact and the Snowflake-managed dimensions. The agent's answer must match plain SQL over the Glue raw layer: Summer net revenue $79,153.77 and 6,263 units across 8 origins. Athena reads the gold table Snowflake wrote and returns the same number.",
+      "left": {
+        "items": [
+          {
+            "name": "Amazon Athena",
+            "sub": "s3tablescatalog",
+            "desc": "Queries the gold table Snowflake wrote into Amazon S3 Tables, with no connector. Returns the same Summer answer."
+          }
+        ]
+      },
+      "right": {
+        "items": [
+          {
+            "name": "Semantic view",
+            "sub": "BTL_SALES_SV",
+            "desc": "One definition of net revenue, units sold and season (a campaign attribute, never derived from the date), with the golden question as a verified query."
+          },
+          {
+            "name": "Pass gate",
+            "sub": "agent = SQL on Glue raw",
+            "desc": "The agent's answer is compared with plain SQL over the Glue raw table. PASS only if all 8 origins match to the cent: $79,153.77 / 6,263 units."
+          }
+        ]
+      },
+      "link": {
+        "label": "Same answer",
+        "desc": "Athena, Snowflake SQL, the semantic view, the agent and the MCP client all return $79,153.77 / 6,263 units for Summer."
+      }
+    },
+    {
+      "id": "catalog",
+      "label": "CATALOG · PHASES 1-3",
+      "narration": "Two Iceberg REST catalog integrations connect Snowflake to AWS Glue and Amazon S3 Tables, using one IAM role and one trust policy. A read-only catalog-linked database reads the Glue tables in place; a writable one writes into S3 Tables.",
+      "left": {
+        "items": [
+          {
+            "name": "AWS Glue Data Catalog",
+            "sub": "coffeerus_raw · 5 tables",
+            "desc": "Owns the raw layer: 5 Iceberg tables Athena wrote from the CoffeeRUs CSVs, 1,000 rows each."
+          },
+          {
+            "name": "Amazon S3 Tables catalog",
+            "sub": "namespace coffeerus_gold",
+            "desc": "Owns the fact and gold tables. Snowflake created the namespace and tables through the writable catalog-linked database."
+          },
+          {
+            "name": "IAM role",
+            "sub": "one trust policy",
+            "desc": "Snowflake assumes one role for Glue, S3 Tables and the bucket. The trust policy lists Snowflake's IAM user and three external IDs."
+          }
+        ]
+      },
+      "right": {
+        "items": [
+          {
+            "name": "Catalog integrations",
+            "sub": "Glue + S3 Tables · SigV4",
+            "desc": "BTL_GLUE_CAT_INT and BTL_S3T_CAT_INT, Iceberg REST with SigV4. Verified with SYSTEM$VERIFY_CATALOG_INTEGRATION."
+          },
+          {
+            "name": "Catalog-linked DB (read)",
+            "sub": "BTL_RAW_CLD",
+            "desc": "Read-only link to Glue coffeerus_raw. Discovers the tables and reads their Parquet files in place."
+          },
+          {
+            "name": "Catalog-linked DB (write)",
+            "sub": "BTL_GOLD_CLD · read & write",
+            "desc": "Writable link to the S3 table bucket, reusing the S3 Tables catalog integration. CREATE SCHEMA creates the namespace in S3 Tables."
+          },
+          {
+            "name": "Snowflake Horizon Catalog",
+            "sub": "one place to govern",
+            "desc": "Registers linked and managed Iceberg tables together, so the same policies, lineage and discovery apply."
+          }
+        ]
+      },
+      "link": {
+        "label": "Iceberg REST · SigV4",
+        "desc": "Snowflake reaches each AWS catalog through its Iceberg REST endpoint, signing requests as the IAM role."
+      },
+      "sharedBar": {
+        "label": "Apache Iceberg REST API",
+        "desc": "Open catalog API that both AWS and Snowflake engines use to read and write the same Iceberg tables."
+      }
+    },
+    {
+      "id": "storage",
+      "label": "STORAGE · PHASES 2 & 4",
+      "narration": "Every table is Apache Iceberg in the customer's AWS account. One CloudFormation stack sets up the AWS side and loads the raw layer. The raw layer and the Snowflake-managed dimensions sit in one S3 bucket; the fact and gold tables sit in Amazon S3 Tables. Nothing is loaded into Snowflake storage.",
+      "left": {
+        "items": [
+          {
+            "name": "Amazon S3",
+            "sub": "raw/ · iceberg/",
+            "desc": "Holds the CSVs, the Glue Iceberg raw tables under iceberg/raw/ and the Snowflake-managed dims under iceberg/managed/."
+          },
+          {
+            "name": "Amazon S3 Tables",
+            "sub": "fact + gold",
+            "desc": "fact_bean_sales (1,000 rows) and gold_sales_by_origin_season (32 rows). AWS maintains them."
+          },
+          {
+            "name": "AWS CloudFormation",
+            "sub": "btl-prework stack",
+            "desc": "Pre-work: creates the bucket, table bucket, Glue databases, Athena workgroup, IAM roles and the two secrets, then loads the 5 CSVs into Glue Iceberg tables through Athena."
+          }
+        ]
+      },
+      "right": {
+        "items": [
+          {
+            "name": "Snowflake-managed Iceberg",
+            "sub": "DIM_COFFEE · CUSTOMER · DATE",
+            "desc": "CATALOG = 'SNOWFLAKE': Horizon is the catalog, and the Parquet and metadata files land in the customer's bucket (178 / 6 / 31 rows)."
+          },
+          {
+            "name": "External volume",
+            "sub": "BTL_EXT_VOL",
+            "desc": "Snowflake's storage access to s3://<bucket>/iceberg/, for reading the Glue tables and writing the managed dims. S3 Tables uses vended credentials instead."
+          }
+        ]
+      },
+      "link": {
+        "label": "Read + write in place",
+        "desc": "Snowflake reads the raw files and writes the dims, fact and gold back as Iceberg. No export jobs, no copies."
+      }
+    }
+  ],
+  "blueprint": {
+    "header": {
+      "pageTitle": "Snowflake x AWS Better Together for Lakehouse: lab blueprint",
+      "accent": "Snowflake x AWS Better Together",
+      "rest": "for Lakehouse",
+      "tagline": "45-minute hands-on lab · AWS Glue + Amazon S3 Tables + Apache Iceberg + Snowflake Horizon, Cortex AI and managed MCP for Amazon Quick and AgentCore"
+    },
+    "intent": "Interactive blueprint for the 45-minute hands-on lab 'Snowflake x AWS Better Together for Lakehouse'. View 1 is the challenge (copies everywhere); view 2 builds the lab architecture one phase at a time.",
+    "clockMinutes": 45,
+    "clockLabel": "lab clock",
+    "dataSources": [
+      {
+        "type": "file",
+        "path": "Snowflake_AWS_Lakehouse_Skill/phases/*.md (object names, expected numbers, phase order)"
+      },
+      {
+        "type": "file",
+        "path": "DataFiles/bean_sales_transactions.csv (source of the golden answer)"
+      },
+      {
+        "type": "query",
+        "sql": "SELECT \"coffee_bean_origin\" AS origin, ROUND(SUM(\"net_revenue\"), 2) AS net_revenue, SUM(\"units_sold\") AS units_sold FROM BTL_RAW_CLD.\"coffeerus_raw\".\"bean_sales_transactions\" WHERE \"season\" = 'Summer' GROUP BY origin ORDER BY net_revenue DESC"
+      }
+    ],
+    "footer": [
+      {
+        "strong": "Lab data.",
+        "text": "CoffeeRUs is a demo brand and its sales are synthetic. Object names match the lab phase files; the golden answer comes from the CoffeeRUs sales CSV in DataFiles/."
+      },
+      "AWS service icons: official AWS Architecture Icons (package 07/31/2026). Snowflake bug from the official Snowflake logo package. Apache, Apache Iceberg and the Iceberg logo are trademarks of The Apache Software Foundation. Product names and logos are trademarks of their respective owners."
+    ],
+    "views": {
+      "before": {
+        "label": "The challenge",
+        "viewBox": [
+          0,
+          0,
+          1340,
+          520
+        ],
+        "storyTitle": "The challenge today",
+        "overview": {
+          "kicker": "The challenge",
+          "title": "Data fragmented across platforms",
+          "body": "The traditional approach copies data between systems. Raw sales land in Amazon S3; Athena, Snowflake and SageMaker each pull their own copy, under their own permission model.",
+          "points": [
+            "Cost: storage × N copies, plus pipelines to run",
+            "Latency: data is stale by the time it is used",
+            "Governance: different teams see different answers",
+            "“We want multiple teams, tools and engines to work on the same data, without copying it.”"
+          ]
+        },
+        "groups": [
+          {
+            "x": 20,
+            "y": 60,
+            "w": 500,
+            "h": 430,
+            "cls": "aws",
+            "logo": "awslogo",
+            "title": "AWS account",
+            "sub": "Amazon S3 + AWS Glue"
+          },
+          {
+            "x": 795,
+            "y": 60,
+            "w": 520,
+            "h": 430,
+            "cls": "sf",
+            "logo": "sf",
+            "title": "Snowflake account",
+            "sub": "loaded copy"
+          }
+        ],
+        "bands": [],
+        "nodes": [
+          {
+            "id": "raw",
+            "x": 40,
+            "y": 140,
+            "w": 200,
+            "h": 110,
+            "icon": "s3",
+            "title": "Amazon S3",
+            "sub": "Raw sales files (CSV)",
+            "steps": [
+              1,
+              2
+            ],
+            "detail": {
+              "kicker": "AWS · source",
+              "body": "Raw CoffeeRUs sales land in Amazon S3 as files.",
+              "points": [
+                "Every engine needs them in its own form",
+                "Each consumer starts its own copy job"
+              ]
+            }
+          },
+          {
+            "id": "glue",
+            "x": 300,
+            "y": 140,
+            "w": 200,
+            "h": 110,
+            "icon": "glue",
+            "title": "AWS Glue Data Catalog",
+            "sub": "Catalog for AWS engines only",
+            "steps": [
+              3
+            ],
+            "detail": {
+              "kicker": "AWS · catalog",
+              "body": "Glue describes the tables for AWS engines. Snowflake keeps its own separate definitions.",
+              "points": [
+                "Schemas drift between platforms",
+                "Two places to change a column"
+              ]
+            }
+          },
+          {
+            "id": "athena",
+            "x": 40,
+            "y": 340,
+            "w": 200,
+            "h": 95,
+            "icon": "athena",
+            "title": "Athena copy",
+            "sub": "Export job · IAM policy",
+            "steps": [
+              1,
+              3
+            ],
+            "detail": {
+              "kicker": "Copy 1",
+              "body": "Athena reads its own extract, governed by IAM policies.",
+              "points": [
+                "Answer A"
+              ]
+            }
+          },
+          {
+            "id": "sage",
+            "x": 300,
+            "y": 340,
+            "w": 200,
+            "h": 95,
+            "icon": "sage",
+            "title": "SageMaker extract",
+            "sub": "Notebook pull · IAM role",
+            "steps": [
+              1,
+              3
+            ],
+            "detail": {
+              "kicker": "Copy 3",
+              "body": "Data scientists pull another extract into a notebook.",
+              "points": [
+                "Answer C",
+                "Features drift from the dashboards"
+              ]
+            }
+          },
+          {
+            "id": "pipes",
+            "x": 565,
+            "y": 225,
+            "w": 205,
+            "h": 100,
+            "icon": "awslogo",
+            "title": "Sync pipelines",
+            "sub": "Nightly jobs · DE overhead",
+            "steps": [
+              2
+            ],
+            "detail": {
+              "kicker": "Pipelines",
+              "body": "Pipelines move and re-sync the copies every night.",
+              "points": [
+                "Infrastructure and data-engineering overhead",
+                "Fresh data only when the jobs have run"
+              ]
+            }
+          },
+          {
+            "id": "sfcopy",
+            "x": 815,
+            "y": 140,
+            "w": 210,
+            "h": 110,
+            "icon": "sf",
+            "title": "Snowflake copy",
+            "sub": "Nightly COPY INTO · RBAC",
+            "steps": [
+              1,
+              2
+            ],
+            "detail": {
+              "kicker": "Copy 2",
+              "body": "A second full copy is loaded into Snowflake every night.",
+              "points": [
+                "Answer B",
+                "Storage paid twice"
+              ]
+            }
+          },
+          {
+            "id": "sfpol",
+            "x": 1085,
+            "y": 140,
+            "w": 210,
+            "h": 110,
+            "icon": "sf",
+            "title": "Separate policies",
+            "sub": "Masking defined twice",
+            "steps": [
+              3
+            ],
+            "detail": {
+              "kicker": "Governance",
+              "body": "Masking and row access are defined in Snowflake, again in IAM / Lake Formation, and drift apart.",
+              "points": [
+                "Policies applied inconsistently across copies",
+                "No single source of truth"
+              ]
+            }
+          },
+          {
+            "id": "answers",
+            "x": 900,
+            "y": 330,
+            "w": 310,
+            "h": 105,
+            "icon": "sf",
+            "title": "“Which number is right?”",
+            "sub": "Summer net revenue by bean origin: Athena A · Snowflake B · SageMaker C",
+            "steps": [
+              3
+            ],
+            "detail": {
+              "kicker": "The result",
+              "body": "Ask one question in three engines and get three numbers.",
+              "points": [
+                "The CFO cannot tell which one to trust",
+                "Agents trained on copies inherit the confusion"
+              ]
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "b1",
+            "from": "raw",
+            "to": "athena",
+            "pts": [
+              [
+                110,
+                250
+              ],
+              [
+                110,
+                340
+              ]
+            ],
+            "kind": "pain",
+            "dash": true,
+            "label": "copy 1",
+            "lx": 110,
+            "ly": 296,
+            "steps": [
+              1
+            ]
+          },
+          {
+            "id": "b2",
+            "from": "raw",
+            "to": "pipes",
+            "pts": [
+              [
+                240,
+                228
+              ],
+              [
+                272,
+                228
+              ],
+              [
+                272,
+                275
+              ],
+              [
+                565,
+                275
+              ]
+            ],
+            "kind": "pain",
+            "dash": true,
+            "label": "copy 2",
+            "lx": 520,
+            "ly": 263,
+            "steps": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "b3",
+            "from": "pipes",
+            "to": "sfcopy",
+            "pts": [
+              [
+                770,
+                275
+              ],
+              [
+                790,
+                275
+              ],
+              [
+                790,
+                195
+              ],
+              [
+                815,
+                195
+              ]
+            ],
+            "kind": "pain",
+            "dash": true,
+            "label": "nightly",
+            "lx": 770,
+            "ly": 228,
+            "steps": [
+              2
+            ]
+          },
+          {
+            "id": "b4",
+            "from": "raw",
+            "to": "sage",
+            "pts": [
+              [
+                205,
+                250
+              ],
+              [
+                205,
+                305
+              ],
+              [
+                400,
+                305
+              ],
+              [
+                400,
+                340
+              ]
+            ],
+            "kind": "pain",
+            "dash": true,
+            "label": "copy 3",
+            "lx": 330,
+            "ly": 320,
+            "steps": [
+              1
+            ]
+          },
+          {
+            "id": "b5",
+            "from": "sfcopy",
+            "to": "answers",
+            "pts": [
+              [
+                920,
+                250
+              ],
+              [
+                920,
+                330
+              ]
+            ],
+            "kind": "pain",
+            "dash": true,
+            "steps": [
+              3
+            ]
+          },
+          {
+            "id": "b6",
+            "from": "sfpol",
+            "to": "answers",
+            "pts": [
+              [
+                1190,
+                250
+              ],
+              [
+                1190,
+                330
+              ]
+            ],
+            "kind": "pain",
+            "dash": true,
+            "steps": [
+              3
+            ]
+          }
+        ],
+        "pains": [
+          {
+            "n": 1,
+            "x": 240,
+            "y": 140,
+            "steps": [
+              1
+            ]
+          },
+          {
+            "n": 2,
+            "x": 770,
+            "y": 225,
+            "steps": [
+              2
+            ]
+          },
+          {
+            "n": 3,
+            "x": 1210,
+            "y": 330,
+            "steps": [
+              3
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "n": 1,
+            "tag": "COST",
+            "title": "Storage × N copies",
+            "text": "Data is duplicated across Snowflake and AWS. Storage cost grows with each copy, and pipelines add infrastructure.",
+            "cue": {
+              "where": "Phase 0 · The problem",
+              "show": [
+                "Point at the three copy arrows"
+              ],
+              "say": "How many copies of your sales table exist today, and which one does the CFO trust?"
+            }
+          },
+          {
+            "n": 2,
+            "tag": "LATENCY",
+            "title": "Pipelines to move and sync",
+            "text": "Data is stale by the time it is used. Fresh data needs the pipelines to run first.",
+            "cue": {
+              "where": "Phase 0",
+              "show": [
+                "Point at the nightly sync"
+              ],
+              "say": "Every copy is already out of date by the time someone reads it."
+            }
+          },
+          {
+            "n": 3,
+            "tag": "GOVERNANCE",
+            "title": "Different teams, different answers",
+            "text": "No clear source of truth. Policies are applied inconsistently and schemas drift between platforms.",
+            "cue": {
+              "where": "Phase 0 → view 2",
+              "show": [
+                "Click “2 · The lab, step by step”"
+              ],
+              "say": "We want every team, tool and engine on the same data, without copying it."
+            }
+          }
+        ]
+      },
+      "after": {
+        "buildUp": true,
+        "label": "The lab, step by step",
+        "viewBox": [
+          0,
+          0,
+          1340,
+          920
+        ],
+        "storyTitle": "45-minute hands-on lab · one phase per step",
+        "overview": {
+          "kicker": "Snowflake x AWS Better Together for Lakehouse",
+          "title": "One copy in S3, one catalog, every engine",
+          "body": "The data stays in your AWS account as Apache Iceberg, set up by one CloudFormation stack. Snowflake Horizon links to AWS Glue and Amazon S3 Tables, writes a star schema back as Iceberg, adds meaning with a semantic view, and serves a Cortex Agent to Amazon Quick or AgentCore over a managed MCP server. Their credentials live in AWS Secrets Manager.",
+          "points": [
+            "1-2: connect and read Glue Iceberg in place (no load)",
+            "3-4: connect S3 Tables for writing and write the star schema back as Iceberg",
+            "5: semantic view + Cortex Agent must match plain SQL",
+            "6: Amazon Quick or AgentCore asks the same question over MCP",
+            "Golden answer: $79,153.77 / 6,263 units (Summer, 8 origins)"
+          ]
+        },
+        "groups": [
+          {
+            "x": 20,
+            "y": 60,
+            "w": 500,
+            "h": 840,
+            "cls": "aws",
+            "logo": "awslogo",
+            "title": "Your AWS account",
+            "sub": "pre-work stack · the single copy of the data"
+          },
+          {
+            "x": 795,
+            "y": 60,
+            "w": 520,
+            "h": 840,
+            "cls": "sf",
+            "logo": "sf",
+            "title": "Snowflake on AWS",
+            "sub": "Horizon Catalog · Cortex AI"
+          }
+        ],
+        "bands": [
+          {
+            "x": 32,
+            "y": 104,
+            "w": 478,
+            "h": 300,
+            "icon": "iceberg",
+            "badge": 1,
+            "label": "Open Apache Iceberg tables · one copy, two catalogs",
+            "lx": 74,
+            "ly": 126,
+            "steps": [
+              1,
+              2,
+              4
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "id": "s3",
+            "x": 44,
+            "y": 150,
+            "w": 200,
+            "h": 110,
+            "icon": "s3",
+            "title": "Amazon S3",
+            "sub": "lab bucket · btl-lakehouse-*",
+            "chips": [
+              "raw/",
+              "iceberg/raw/",
+              "iceberg/managed/"
+            ],
+            "steps": [
+              1,
+              2,
+              4
+            ],
+            "detail": {
+              "kicker": "AWS · storage",
+              "body": "The stack writes the 5 CoffeeRUs CSVs to raw/. Athena turns them into Iceberg under iceberg/raw/. Snowflake writes its managed Iceberg dims under iceberg/managed/.",
+              "points": [
+                "Bucket: btl-lakehouse-<account>-<region>",
+                "External volume BTL_EXT_VOL covers s3://<bucket>/iceberg/",
+                "Nothing is copied into Snowflake storage"
+              ]
+            }
+          },
+          {
+            "id": "glue",
+            "x": 296,
+            "y": 150,
+            "w": 204,
+            "h": 110,
+            "icon": "glue",
+            "title": "AWS Glue Data Catalog",
+            "sub": "coffeerus_raw · 5 Iceberg tables · Iceberg REST",
+            "steps": [
+              1,
+              2
+            ],
+            "detail": {
+              "kicker": "Phase 1-2 · AWS catalog",
+              "body": "Glue owns the raw layer: bean_sales_transactions, coffee_catalog, customer_demographics, calendar, customer_engagement (1,000 rows each), written by Athena CTAS.",
+              "points": [
+                "Catalog integration BTL_GLUE_CAT_INT (SigV4)",
+                "Snowflake reads it read-only through BTL_RAW_CLD"
+              ]
+            }
+          },
+          {
+            "id": "iam",
+            "x": 44,
+            "y": 290,
+            "w": 200,
+            "h": 100,
+            "icon": "iam",
+            "title": "IAM role",
+            "sub": "btl-snowflake-lakehouse-role · one trust policy",
+            "steps": [
+              1
+            ],
+            "detail": {
+              "kicker": "Phase 1 · trust",
+              "body": "Snowflake assumes one IAM role for Glue, S3 Tables and the bucket. The trust policy lists Snowflake's IAM user and the three external IDs, pasted once.",
+              "points": [
+                "No AWS keys are stored in Snowflake",
+                "Never widen the trust to * or drop the external ID"
+              ]
+            }
+          },
+          {
+            "id": "s3t",
+            "x": 296,
+            "y": 290,
+            "w": 204,
+            "h": 100,
+            "icon": "s3t",
+            "title": "Amazon S3 Tables",
+            "sub": "btl-coffeerus-gold · namespace coffeerus_gold",
+            "steps": [
+              3,
+              4,
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 3-4 · AWS catalog",
+              "body": "S3 Tables owns the fact and gold tables. Snowflake created the namespace (CREATE SCHEMA) and the tables (CREATE ICEBERG TABLE + INSERT) through the writable catalog-linked database.",
+              "points": [
+                "fact_bean_sales 1,000 · gold_sales_by_origin_season 32",
+                "AWS maintains them (compaction, snapshot expiry)"
+              ]
+            }
+          },
+          {
+            "id": "athena",
+            "x": 44,
+            "y": 440,
+            "w": 200,
+            "h": 95,
+            "icon": "athena",
+            "title": "Amazon Athena",
+            "sub": "workgroup btl-lakehouse · s3tablescatalog",
+            "steps": [
+              2,
+              4
+            ],
+            "detail": {
+              "kicker": "Phase 4 · AWS engine",
+              "body": "Athena loaded the raw layer, and reads back the gold table Snowflake wrote into S3 Tables, with no connector.",
+              "points": [
+                "Summer by origin: $79,153.77 / 6,263 units",
+                "Needs the S3 Tables integration with AWS analytics services (stack creates it)"
+              ]
+            }
+          },
+          {
+            "id": "quick",
+            "x": 44,
+            "y": 600,
+            "w": 200,
+            "h": 105,
+            "icon": "quick",
+            "title": "Amazon Quick",
+            "sub": "MCP action connector · OAuth",
+            "steps": [
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 6 · branch A",
+              "body": "Quick connects to the Snowflake-managed MCP server with user OAuth (BTL_QUICK_OAUTH) and discovers one action, the CoffeeRUs Lakehouse Analyst.",
+              "points": [
+                "Ask: “What were Summer net revenue and units sold by bean origin?”",
+                "Runs as the signed-in user with BTL_MCP_ROLE"
+              ]
+            }
+          },
+          {
+            "id": "agentcore",
+            "x": 296,
+            "y": 600,
+            "w": 204,
+            "h": 105,
+            "icon": "awslogo",
+            "title": "Amazon Bedrock AgentCore",
+            "sub": "Gateway · MCP target · PAT",
+            "steps": [
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 6 · branch B",
+              "body": "An AgentCore Gateway adds the Snowflake MCP server as a target. Outbound it sends a PAT for the service user BTL_AGENTCORE_SVC; inbound it uses AWS IAM, so CloudShell can call it.",
+              "points": [
+                "create_gateway.sh + ask_gateway.py",
+                "Any AgentCore or Strands agent can now use the governed tool"
+              ]
+            }
+          },
+          {
+            "id": "secrets",
+            "x": 296,
+            "y": 440,
+            "w": 204,
+            "h": 95,
+            "icon": "secrets",
+            "title": "AWS Secrets Manager",
+            "sub": "btl-lakehouse/quick-oauth · agentcore-pat",
+            "steps": [
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 6 · credentials",
+              "body": "The stack creates both secrets with placeholder values. put_secret.sh stores the Snowflake OAuth client (branch A) or the PAT (branch B) from CloudShell, with hidden input; create_gateway.sh reads the PAT from here.",
+              "points": [
+                "No credential in a file, the chat, or the template",
+                "Deleted with the stack, with no recovery window"
+              ]
+            }
+          },
+          {
+            "id": "cfn",
+            "x": 44,
+            "y": 760,
+            "w": 456,
+            "h": 105,
+            "icon": "cfn",
+            "title": "AWS CloudFormation · pre-work",
+            "sub": "btl-prework: bucket · table bucket · Glue · Athena · IAM · secrets · data load",
+            "steps": [
+              1
+            ],
+            "detail": {
+              "kicker": "Before the lab · about 10 min",
+              "body": "One stack sets up the AWS side: the S3 bucket, the S3 table bucket, the Glue databases, the Athena workgroup, the Snowflake and AgentCore IAM roles and the two secrets. A custom resource loads the 5 CSVs into Glue Iceberg tables through Athena.",
+              "points": [
+                "Output CoCoLabValues: one line to paste into CoCo",
+                "RawRowCounts: 1,000 rows in each of the 5 tables"
+              ]
+            }
+          },
+          {
+            "id": "integ",
+            "x": 815,
+            "y": 150,
+            "w": 220,
+            "h": 110,
+            "icon": "sf",
+            "title": "Catalog integrations + volume",
+            "sub": "BTL_GLUE_CAT_INT · BTL_S3T_CAT_INT · BTL_EXT_VOL",
+            "steps": [
+              1
+            ],
+            "detail": {
+              "kicker": "Phase 1 · connect",
+              "body": "Two Iceberg REST catalog integrations (Glue, S3 Tables) and one external volume over your bucket, all assuming the same IAM role.",
+              "points": [
+                "SYSTEM$VERIFY_* proves the trust before anything else runs",
+                "Never CREATE OR REPLACE them after the trust is set"
+              ]
+            }
+          },
+          {
+            "id": "rawcld",
+            "x": 1075,
+            "y": 150,
+            "w": 220,
+            "h": 110,
+            "icon": "sf",
+            "title": "Catalog-linked DB · read",
+            "sub": "BTL_RAW_CLD · Glue · read-only",
+            "steps": [
+              2,
+              4,
+              5
+            ],
+            "detail": {
+              "kicker": "Phase 2 · read in place",
+              "body": "A catalog-linked database over Glue coffeerus_raw. Horizon discovers the 5 tables and reads their Parquet files in place, re-syncing every 30 s.",
+              "points": [
+                "ALLOWED_WRITE_OPERATIONS = NONE: AWS stays the owner of raw",
+                "Also the independent reference for the Phase 5 pass gate"
+              ]
+            }
+          },
+          {
+            "id": "goldcld",
+            "x": 815,
+            "y": 300,
+            "w": 220,
+            "h": 110,
+            "icon": "sf",
+            "title": "Catalog-linked DB · write",
+            "sub": "BTL_GOLD_CLD · S3 Tables · read & write",
+            "steps": [
+              3,
+              4
+            ],
+            "detail": {
+              "kicker": "Phase 3 · writable catalog-linked database",
+              "body": "CREATE DATABASE ... LINKED_CATALOG reusing BTL_S3T_CAT_INT with ALLOWED_WRITE_OPERATIONS = ALL, so the Phase 1 trust still applies. CREATE SCHEMA here creates the namespace in S3 Tables.",
+              "points": [
+                "CREATE DATABASE … LINKED_CATALOG (ALLOWED_WRITE_OPERATIONS = ALL)",
+                "No CTAS: CREATE ICEBERG TABLE (…) then INSERT"
+              ]
+            }
+          },
+          {
+            "id": "dims",
+            "x": 1075,
+            "y": 300,
+            "w": 220,
+            "h": 110,
+            "icon": "sf",
+            "title": "Snowflake-managed Iceberg",
+            "sub": "DIM_COFFEE · DIM_CUSTOMER · DIM_DATE",
+            "steps": [
+              4,
+              5
+            ],
+            "detail": {
+              "kicker": "Phase 4 · write back",
+              "body": "CATALOG = 'SNOWFLAKE': Horizon is the Iceberg catalog, and the Parquet + metadata files land in your bucket under iceberg/managed/.",
+              "points": [
+                "178 / 6 / 31 rows",
+                "CTAS works because Snowflake is the catalog"
+              ]
+            }
+          },
+          {
+            "id": "sv",
+            "x": 815,
+            "y": 450,
+            "w": 220,
+            "h": 110,
+            "icon": "sf",
+            "title": "Semantic view",
+            "sub": "BTL_SALES_SV · golden verified query",
+            "steps": [
+              5,
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 5 · meaning",
+              "body": "One definition of net revenue, units and season over the S3 Tables fact and the managed dims. The golden question is stored as a verified query.",
+              "points": [
+                "season is a campaign attribute, never derived from the date",
+                "Horizon policies on the tables still apply"
+              ]
+            }
+          },
+          {
+            "id": "agent",
+            "x": 1075,
+            "y": 450,
+            "w": 220,
+            "h": 110,
+            "icon": "sf",
+            "title": "Cortex Agent",
+            "sub": "BTL_LAKEHOUSE_AGENT · pass gate",
+            "steps": [
+              5,
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 5 · reasoning",
+              "body": "One Cortex Analyst tool over BTL_SALES_SV. Its answer must match plain SQL over the Glue raw layer, to the cent.",
+              "points": [
+                "PASS: 8 origins, $79,153.77 / 6,263 units",
+                "Runs with the caller's role"
+              ]
+            }
+          },
+          {
+            "id": "mcp",
+            "x": 815,
+            "y": 600,
+            "w": 220,
+            "h": 105,
+            "icon": "sf",
+            "title": "Managed MCP server",
+            "sub": "BTL_LAKEHOUSE_MCP · 1 CORTEX_AGENT_RUN tool",
+            "steps": [
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 6 · bridge",
+              "body": "A Snowflake-managed MCP server exposes only the agent. BTL_MCP_ROLE can use the server, the agent, the semantic view, its tables and the warehouse, nothing else.",
+              "points": [
+                "No raw SQL tool, so AWS agents can't bypass the semantic view",
+                "URL host uses hyphens, never underscores"
+              ]
+            }
+          },
+          {
+            "id": "proof",
+            "x": 1075,
+            "y": 600,
+            "w": 220,
+            "h": 105,
+            "icon": "sf",
+            "title": "One answer, every engine",
+            "sub": "$79,153.77 / 6,263 units",
+            "steps": [
+              5,
+              6
+            ],
+            "detail": {
+              "kicker": "Phases 4-6 · one answer",
+              "body": "Plain SQL on Glue raw, Athena on S3 Tables, the semantic view, the Cortex Agent, and Quick or AgentCore over MCP return the same Summer number.",
+              "points": [
+                "Top three: Jamaica 15,392.22 / 1,049 · Brazil 14,257.84 / 870 · Colombia 10,808.05 / 735"
+              ]
+            }
+          },
+          {
+            "id": "oauth",
+            "x": 815,
+            "y": 760,
+            "w": 220,
+            "h": 105,
+            "icon": "sf",
+            "title": "OAuth integration",
+            "sub": "BTL_QUICK_OAUTH · BTL_MCP_ROLE only",
+            "steps": [
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 6 · branch A",
+              "body": "Snowflake OAuth for Amazon Quick, pre-authorized for BTL_MCP_ROLE. Quick has no scope field, so the session uses the user's default role, which must be BTL_MCP_ROLE.",
+              "points": [
+                "Use a client secret without '+': Quick sends it as a space",
+                "With an account network policy: attach a policy to this integration only"
+              ]
+            }
+          },
+          {
+            "id": "svc",
+            "x": 1075,
+            "y": 760,
+            "w": 220,
+            "h": 105,
+            "icon": "sf",
+            "title": "Service user + PAT",
+            "sub": "BTL_AGENTCORE_SVC · PAT only · 1 day",
+            "steps": [
+              6
+            ],
+            "detail": {
+              "kicker": "Phase 6 · branch B",
+              "body": "A service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 1 day. The AgentCore Gateway sends it as a Bearer token.",
+              "points": [
+                "With an account network policy: a user-level policy for the gateway's EC2 ranges",
+                "Rotate with ROTATE PROGRAMMATIC ACCESS TOKEN"
+              ]
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "a1",
+            "from": "glue",
+            "to": "s3",
+            "pts": [
+              [
+                296,
+                205
+              ],
+              [
+                244,
+                205
+              ]
+            ],
+            "kind": "gov",
+            "label": "governs",
+            "lx": 270,
+            "ly": 193,
+            "steps": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "a2",
+            "from": "integ",
+            "to": "iam",
+            "pts": [
+              [
+                815,
+                250
+              ],
+              [
+                580,
+                250
+              ],
+              [
+                580,
+                275
+              ],
+              [
+                200,
+                275
+              ],
+              [
+                200,
+                290
+              ]
+            ],
+            "kind": "share",
+            "label": "SigV4 · assumes one IAM role",
+            "lx": 640,
+            "ly": 238,
+            "steps": [
+              1
+            ]
+          },
+          {
+            "id": "a3",
+            "from": "rawcld",
+            "to": "glue",
+            "pts": [
+              [
+                1185,
+                150
+              ],
+              [
+                1185,
+                125
+              ],
+              [
+                530,
+                125
+              ],
+              [
+                530,
+                180
+              ],
+              [
+                500,
+                180
+              ]
+            ],
+            "kind": "gov",
+            "label": "Iceberg REST · read in place",
+            "lx": 860,
+            "ly": 113,
+            "steps": [
+              2
+            ]
+          },
+          {
+            "id": "a4",
+            "from": "goldcld",
+            "to": "s3t",
+            "pts": [
+              [
+                815,
+                345
+              ],
+              [
+                500,
+                345
+              ]
+            ],
+            "kind": "gov",
+            "both": true,
+            "label": "S3 Tables REST · namespace + tables",
+            "lx": 657,
+            "ly": 333,
+            "steps": [
+              3,
+              4
+            ]
+          },
+          {
+            "id": "a5",
+            "from": "dims",
+            "to": "s3",
+            "pts": [
+              [
+                1075,
+                395
+              ],
+              [
+                1055,
+                395
+              ],
+              [
+                1055,
+                425
+              ],
+              [
+                555,
+                425
+              ],
+              [
+                555,
+                140
+              ],
+              [
+                144,
+                140
+              ],
+              [
+                144,
+                150
+              ]
+            ],
+            "kind": "data",
+            "label": "managed Iceberg · BTL_EXT_VOL",
+            "lx": 800,
+            "ly": 437,
+            "steps": [
+              4
+            ]
+          },
+          {
+            "id": "a6",
+            "from": "athena",
+            "to": "glue",
+            "pts": [
+              [
+                244,
+                465
+              ],
+              [
+                266,
+                465
+              ],
+              [
+                266,
+                245
+              ],
+              [
+                296,
+                245
+              ]
+            ],
+            "kind": "data",
+            "steps": [
+              2
+            ]
+          },
+          {
+            "id": "a7",
+            "from": "athena",
+            "to": "s3t",
+            "pts": [
+              [
+                244,
+                505
+              ],
+              [
+                280,
+                505
+              ],
+              [
+                280,
+                375
+              ],
+              [
+                296,
+                375
+              ]
+            ],
+            "kind": "data",
+            "label": "reads gold",
+            "lx": 280,
+            "ly": 418,
+            "steps": [
+              4
+            ]
+          },
+          {
+            "id": "a8",
+            "from": "goldcld",
+            "to": "sv",
+            "pts": [
+              [
+                925,
+                410
+              ],
+              [
+                925,
+                450
+              ]
+            ],
+            "kind": "data",
+            "label": "fact + dims",
+            "lx": 975,
+            "ly": 432,
+            "steps": [
+              5
+            ]
+          },
+          {
+            "id": "a9",
+            "from": "sv",
+            "to": "agent",
+            "pts": [
+              [
+                1035,
+                505
+              ],
+              [
+                1075,
+                505
+              ]
+            ],
+            "kind": "ai",
+            "steps": [
+              5
+            ]
+          },
+          {
+            "id": "a10",
+            "from": "agent",
+            "to": "proof",
+            "pts": [
+              [
+                1185,
+                560
+              ],
+              [
+                1185,
+                600
+              ]
+            ],
+            "kind": "share",
+            "dash": true,
+            "steps": [
+              5,
+              6
+            ]
+          },
+          {
+            "id": "a11",
+            "from": "mcp",
+            "to": "agent",
+            "pts": [
+              [
+                1035,
+                630
+              ],
+              [
+                1055,
+                630
+              ],
+              [
+                1055,
+                540
+              ],
+              [
+                1075,
+                540
+              ]
+            ],
+            "kind": "act",
+            "label": "invoke",
+            "lx": 1055,
+            "ly": 585,
+            "steps": [
+              6
+            ]
+          },
+          {
+            "id": "a12",
+            "from": "agentcore",
+            "to": "mcp",
+            "pts": [
+              [
+                500,
+                640
+              ],
+              [
+                815,
+                640
+              ]
+            ],
+            "kind": "act",
+            "label": "Gateway target · PAT",
+            "lx": 657,
+            "ly": 628,
+            "steps": [
+              6
+            ]
+          },
+          {
+            "id": "a13",
+            "from": "quick",
+            "to": "mcp",
+            "pts": [
+              [
+                144,
+                705
+              ],
+              [
+                144,
+                735
+              ],
+              [
+                600,
+                735
+              ],
+              [
+                600,
+                680
+              ],
+              [
+                815,
+                680
+              ]
+            ],
+            "kind": "act",
+            "label": "MCP action · OAuth",
+            "lx": 700,
+            "ly": 668,
+            "steps": [
+              6
+            ]
+          },
+          {
+            "id": "a14",
+            "from": "secrets",
+            "to": "agentcore",
+            "pts": [
+              [
+                400,
+                535
+              ],
+              [
+                400,
+                600
+              ]
+            ],
+            "kind": "share",
+            "label": "PAT",
+            "lx": 428,
+            "ly": 570,
+            "steps": [
+              6
+            ]
+          },
+          {
+            "id": "a15",
+            "from": "secrets",
+            "to": "quick",
+            "pts": [
+              [
+                296,
+                515
+              ],
+              [
+                262,
+                515
+              ],
+              [
+                262,
+                650
+              ],
+              [
+                244,
+                650
+              ]
+            ],
+            "kind": "share",
+            "dash": true,
+            "label": "client ID + secret",
+            "lx": 200,
+            "ly": 575,
+            "steps": [
+              6
+            ]
+          },
+          {
+            "id": "a16",
+            "from": "oauth",
+            "to": "mcp",
+            "pts": [
+              [
+                925,
+                760
+              ],
+              [
+                925,
+                705
+              ]
+            ],
+            "kind": "gov",
+            "label": "OAuth tokens",
+            "lx": 975,
+            "ly": 735,
+            "steps": [
+              6
+            ]
+          },
+          {
+            "id": "a17",
+            "from": "svc",
+            "to": "mcp",
+            "pts": [
+              [
+                1185,
+                760
+              ],
+              [
+                1185,
+                745
+              ],
+              [
+                1010,
+                745
+              ],
+              [
+                1010,
+                705
+              ]
+            ],
+            "kind": "gov",
+            "label": "PAT sign-in",
+            "lx": 1130,
+            "ly": 733,
+            "steps": [
+              6
+            ]
+          }
+        ],
+        "pains": [],
+        "steps": [
+          {
+            "n": 1,
+            "tag": "CONNECT",
+            "mins": "8 min",
+            "title": "Catalog integrations, volume, one trust",
+            "text": "Create Iceberg REST integrations for Glue and S3 Tables and an external volume over your bucket, then paste one IAM trust policy.",
+            "cue": {
+              "where": "Phase 1 · Snowsight + IAM console",
+              "show": [
+                "CoCo creates BTL_GLUE_CAT_INT, BTL_S3T_CAT_INT, BTL_EXT_VOL",
+                "CoCo builds the trust JSON from DESC; paste it in IAM",
+                "SYSTEM$VERIFY_* all green"
+              ],
+              "say": "One role, one trust policy, no AWS keys stored in Snowflake.",
+              "gold": "3 of 3 checks pass"
+            }
+          },
+          {
+            "n": 2,
+            "tag": "READ",
+            "mins": "5 min",
+            "title": "Glue Iceberg, zero copy",
+            "text": "A read-only catalog-linked database over Glue discovers the 5 raw Iceberg tables Athena wrote and queries them in place.",
+            "cue": {
+              "where": "Phase 2 · Snowsight",
+              "show": [
+                "SHOW ICEBERG TABLES IN DATABASE BTL_RAW_CLD",
+                "Row counts, then Catalog » Connections health"
+              ],
+              "say": "Nothing was loaded. Snowflake is reading the files Athena wrote.",
+              "gold": "5 tables × 1,000 rows"
+            }
+          },
+          {
+            "n": 3,
+            "tag": "WRITE LINK",
+            "mins": "2 min",
+            "title": "Connect S3 Tables for writing",
+            "text": "A writable catalog-linked database over S3 Tables reuses the Phase 1 integration and trust. CREATE SCHEMA then creates the namespace in your table bucket.",
+            "cue": {
+              "where": "Phase 3 · Snowsight",
+              "show": [
+                "CREATE DATABASE BTL_GOLD_CLD LINKED_CATALOG (BTL_S3T_CAT_INT, ALLOWED_WRITE_OPERATIONS = ALL)",
+                "CREATE SCHEMA \"coffeerus_gold\"",
+                "S3 console: the namespace appears in the table bucket"
+              ],
+              "say": "Snowflake writes into a catalog AWS owns, with the trust you already have.",
+              "gold": "namespace coffeerus_gold"
+            }
+          },
+          {
+            "n": 4,
+            "tag": "WRITE BACK",
+            "mins": "9 min",
+            "title": "Star schema as Iceberg, two homes",
+            "text": "Dims as Snowflake-managed Iceberg in your bucket; fact and gold into S3 Tables. Athena reads what Snowflake wrote.",
+            "cue": {
+              "where": "Phase 4 · Snowsight + Athena",
+              "show": [
+                "DIM_* with CATALOG = 'SNOWFLAKE'",
+                "fact_bean_sales + gold via CREATE + INSERT",
+                "Athena: s3tablescatalog/<table bucket>.coffeerus_gold"
+              ],
+              "say": "Pick the catalog of record per table.",
+              "gold": "fact 1,000 · gold 32"
+            }
+          },
+          {
+            "n": 5,
+            "tag": "ANSWER",
+            "mins": "7 min",
+            "title": "Semantic view + agent = SQL",
+            "text": "A semantic view fixes the definitions, a Cortex Agent answers the golden question, and plain SQL on the Glue raw layer must match it.",
+            "cue": {
+              "where": "Phase 5 · Snowsight",
+              "show": [
+                "BTL_SALES_SV with the golden verified query",
+                "DATA_AGENT_RUN on BTL_LAKEHOUSE_AGENT",
+                "Side-by-side: PASS"
+              ],
+              "say": "The AI answer and the SQL answer are the same number.",
+              "gold": "$79,153.77 / 6,263 units"
+            }
+          },
+          {
+            "n": 6,
+            "tag": "ACT",
+            "mins": "9 min",
+            "title": "Quick or AgentCore over MCP",
+            "text": "A Snowflake-managed MCP server exposes the agent as one tool. Amazon Quick (OAuth) or an AgentCore Gateway (PAT) asks the same question from AWS, with the credential kept in AWS Secrets Manager.",
+            "cue": {
+              "where": "Phase 6 · Quick console or CloudShell",
+              "show": [
+                "CREATE MCP SERVER + BTL_MCP_ROLE grants",
+                "Branch A: BTL_QUICK_OAUTH → put_secret.sh quick → Quick MCP connector",
+                "Branch B: BTL_AGENTCORE_SVC PAT → put_secret.sh agentcore → create_gateway.sh + ask_gateway.py",
+                "Query history shows BTL_MCP_ROLE"
+              ],
+              "say": "Any AWS agent gets the governed answer, and only the governed answer.",
+              "gold": "$79,153.77 / 6,263 units"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
