@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+# nice-deck build outputs (regenerate from deck/arch.json)
+deck/batch.json
+deck/notes.txt
+# never commit keys or tokens
+*.p8
+*.pem
+*_keys/
+.env
