@@ -76,7 +76,11 @@ The stack creates the S3 bucket and data, the Glue database with 5 Iceberg table
 
 ### Step 1: Clone or Download This Repo
 
-> **Running CoCo in Snowsight?** Don't ask CoCo to `git clone` the repo. The CoCo sandbox in Snowsight can't reach github.com, so the clone fails. Use Option A instead.
+> **Running CoCo in Snowsight?** Don't ask CoCo to `git clone` the repo. The CoCo sandbox in Snowsight blocks outbound connections to github.com, so the clone fails with `403 egress to this host is not allowed`. Use one of the options below instead.
+
+![Create a workspace from a Git repository in Snowsight](architecture/snowsight-git-workspace.gif)
+
+*The recording uses another lab's repo; the steps are the same for this one. It creates the API integration from the dialog's **+ API Integration** button, which works as well as the SQL in step 1 below.*
 
 **Option A: Snowsight workspace from Git (recommended for Snowsight)**
 
@@ -94,7 +98,7 @@ The stack creates the S3 bucket and data, the Glue database with 5 Iceberg table
 3. Paste `https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse` as the **Repository URL**.
 4. Select `BTL_GIT_API` as the **API Integration**, choose **Public repository** as the authentication method, and select **Create**.
 
-Reference: [Integrate workspaces with a Git repository](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces-git).
+Snowflake clones the repo into your workspace, so CoCo can read the skill, the notebook and the `DataFiles/` from there. Reference: [Integrate workspaces with a Git repository](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces-git).
 
 **Option B: Clone locally (CoCo Desktop / CLI)**
 
@@ -145,7 +149,7 @@ mcp/                             CloudShell scripts: put_secret.sh (Secrets Mana
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
 tools/                           Generators for the notebook and the SQL walkthrough
-architecture/                    Interactive diagram + README image, and the layered version for the deck
+architecture/                    Interactive diagram + README image, layered version for the deck, Snowsight Git workspace GIF
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
 ```
