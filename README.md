@@ -6,8 +6,9 @@ GO-PUBLIC CHECKLIST (hidden comment, not shown on GitHub). Before switching this
 2. aws/cloudformation/prework.yaml: set the DataBaseUrl default to
    https://raw.githubusercontent.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse/main/
    and update "Step 0" below to match.
-3. Test Step 1 Option A (Workspace from Git with BTL_GIT_API, Public repository) end to end.
 After it's public:
+3. Test Step 1 Option A (Workspace from Git with BTL_GIT_API, Public repository) end to end,
+   and redeploy the stack once with the default DataBaseUrl to confirm RawRowCounts = 1000 each.
 4. In CoCo in Snowsight, ask it to `git clone` this repo. The 403 in the Step 1 note comes from the
    Snowsight CoCo sandbox blocking github.com, not from the repo being private, so expect it to stay.
    Only if the clone now succeeds, delete the "Running CoCo in Snowsight?" note and the GIF caption.
