@@ -1,5 +1,18 @@
 # Snowflake x AWS Better Together for Lakehouse
 
+<!--
+GO-PUBLIC CHECKLIST (hidden comment, not shown on GitHub). Before switching this repo to public:
+1. Remove the "Status: internal build" line below.
+2. aws/cloudformation/prework.yaml: set the DataBaseUrl default to
+   https://raw.githubusercontent.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse/main/
+   and update "Step 0" below to match.
+3. Test Step 1 Option A (Workspace from Git with BTL_GIT_API, Public repository) end to end.
+After it's public:
+4. In CoCo in Snowsight, ask it to `git clone` this repo. The 403 in the Step 1 note comes from the
+   Snowsight CoCo sandbox blocking github.com, not from the repo being private, so expect it to stay.
+   Only if the clone now succeeds, delete the "Running CoCo in Snowsight?" note and the GIF caption.
+-->
+
 > **Status: internal build.** The Amazon Quick branch passed end to end in a dry run. The AgentCore branch and a fresh-account rehearsal are still pending. Don't share this repo until they pass.
 
 [![Snowflake x AWS Better Together for Lakehouse: the lab architecture, step by step](architecture/reference-architecture.png)](architecture/reference-architecture.html)
