@@ -12,9 +12,9 @@ Each block in PLAN is one of:
          so "Run all" can never execute it
   note   a markdown cell with participant instructions (AWS console, Snowsight, CloudShell)
 """
+import hashlib
 import json
 import re
-import uuid
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,18 +34,25 @@ def sql_blocks(phase_file):
     return out
 
 
-def cell_id():
-    return uuid.uuid4().hex[:8]
+_seen_ids = {}
+
+
+def cell_id(text):
+    # Stable across rebuilds: derived from the cell text, so an unchanged cell keeps its id
+    base = hashlib.sha1(text.encode()).hexdigest()[:8]
+    n = _seen_ids.get(base, 0)
+    _seen_ids[base] = n + 1
+    return base if n == 0 else hashlib.sha1(f"{base}:{n}".encode()).hexdigest()[:8]
 
 
 def md(text):
-    return {"cell_type": "markdown", "id": cell_id(), "metadata": {}, "source": text.strip("\n").splitlines(keepends=True)}
+    return {"cell_type": "markdown", "id": cell_id(text), "metadata": {}, "source": text.strip("\n").splitlines(keepends=True)}
 
 
 def code(text, name=None):
     # "name" is the cell title Snowsight Workspaces show in the cell header
     meta = {"name": name} if name else {}
-    return {"cell_type": "code", "id": cell_id(), "execution_count": None, "metadata": meta,
+    return {"cell_type": "code", "id": cell_id(text), "execution_count": None, "metadata": meta,
             "outputs": [], "source": text.strip("\n").splitlines(keepends=True)}
 
 
