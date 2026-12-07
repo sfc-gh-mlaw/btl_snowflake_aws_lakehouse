@@ -3,15 +3,14 @@
 <!--
 GO-PUBLIC CHECKLIST (hidden comment, not shown on GitHub). Before switching this repo to public:
 1. Remove the "Status: internal build" line below.
-2. aws/cloudformation/prework.yaml: set the DataBaseUrl default to
-   https://raw.githubusercontent.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse/main/
-   and update "Step 0" below to match.
 After it's public:
-3. Test Step 1 Option A (Workspace from Git with BTL_GIT_API, Public repository) end to end,
-   and redeploy the stack once with the default DataBaseUrl to confirm RawRowCounts = 1000 each.
-4. In CoCo in Snowsight, ask it to `git clone` this repo. The 403 in the Step 1 note comes from the
+2. Test Step 1 Option A (Workspace from Git with BTL_GIT_API, Public repository) end to end.
+3. In CoCo in Snowsight, ask it to `git clone` this repo. The 403 in the Step 1 note comes from the
    Snowsight CoCo sandbox blocking github.com, not from the repo being private, so expect it to stay.
    Only if the clone now succeeds, delete the "Running CoCo in Snowsight?" note and the GIF caption.
+The stack's data no longer depends on this repo: DataBaseUrl defaults to the public bucket
+s3://sfquickstarts/vhol_snow_aws_workshop/lakehouse/ (5 CSVs, flat). If the CSVs in DataFiles/ change,
+upload the new ones there too. The Athena script is embedded in prework.yaml by tools/build_prework.py.
 -->
 
 > **Status: internal build.** The Amazon Quick branch passed end to end in a dry run. The AgentCore branch and a fresh-account rehearsal are still pending. Don't share this repo until they pass.
@@ -82,11 +81,15 @@ This lab is designed to be delivered through **[Cortex Code (CoCo)](https://docs
 
 1. In the AWS console, open **CloudFormation** → **Create stack** → **With new resources**, and upload [`aws/cloudformation/prework.yaml`](aws/cloudformation/prework.yaml). Name the stack `btl-prework`.
 2. Parameters:
-   - **DataBaseUrl**: where the stack reads the CSVs and the Athena script. Use this repo's raw GitHub URL once it's public, or an `s3://bucket/prefix` you've uploaded them to.
+   - **DataBaseUrl**: leave the default. It points to the lab's public data files, `s3://sfquickstarts/vhol_snow_aws_workshop/lakehouse/`.
    - **Turn on S3 Tables integration with AWS analytics services?**: `enable`, or `already enabled` if **S3** → **Table buckets** already shows it as enabled in this Region.
 3. Acknowledge IAM resource creation and create the stack. When it shows `CREATE_COMPLETE`, keep its **Outputs** tab open: you'll paste **`CoCoLabValues`** into CoCo, and **`RawRowCounts`** should show `1000` for each of the 5 tables.
 
-The stack creates the S3 bucket and data, the Glue database with 5 Iceberg tables, the S3 table bucket, an Athena workgroup, the IAM roles, and two AWS Secrets Manager secrets that Phase 6 fills in.
+The stack creates the S3 bucket, copies in the 5 CoffeeRUs CSVs, and turns them into 5 Iceberg tables in the Glue database `coffeerus_raw` with Athena. It also creates the S3 table bucket, an Athena workgroup, the IAM roles, and two AWS Secrets Manager secrets that Phase 6 fills in.
+
+**Manual data load** (only if `RawRowCounts` says `not seeded`, because `DataBaseUrl` was left empty):
+1. Upload each CSV from `DataFiles/` (or from the public bucket above) to `s3://<S3Bucket>/raw/<file name without .csv>/`, using the stack output `S3Bucket`.
+2. In **Athena**, workgroup `btl-lakehouse`, run [`aws/athena_load_raw_iceberg.sql`](aws/athena_load_raw_iceberg.sql) one statement at a time, with `<s3_bucket>` replaced. The last query shows 1,000 rows for each table.
 
 ### Step 1: Clone or Download This Repo
 
@@ -162,7 +165,7 @@ aws/                             Pre-work CloudFormation stack, Athena load scri
 mcp/                             CloudShell scripts: put_secret.sh (Secrets Manager), agentcore/ (Gateway)
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
-tools/                           Generators for the notebook and the SQL walkthrough
+tools/                           Generators for the notebook, the SQL walkthrough and the stack's embedded Athena script
 architecture/                    Interactive diagram + README image, layered version for the deck, Snowsight Git workspace GIF
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
@@ -317,7 +320,7 @@ See [`phase_8_cleanup.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.
 
 | Symptom | Likely Cause | Fix |
 |---|---|---|
-| `RawRowCounts` = `error` | The stack couldn't read `DataBaseUrl`, or Athena failed | Check the `SeedData` event in the stack and the seed function's CloudWatch log |
+| `RawRowCounts` = `error` | The stack couldn't read the CSVs from `DataBaseUrl`, or an Athena statement failed | Read the `SeedData` failure reason in the stack's **Events** tab (it names the file or statement), then the seed function's CloudWatch log; or use **Manual data load** in Step 0 |
 | Stack fails on `S3TablesCatalog` | S3 Tables integration already on in this Region | Redeploy with **Turn on S3 Tables integration** = `already enabled` |
 | `SYSTEM$VERIFY_*` fails with `sts:AssumeRole` | Trust policy missing an external ID or IAM user ARN | Re-run the `DESC` commands and update the trust policy |
 | Trust worked, then broke | An integration or volume was re-created (new external ID) | Update the trust policy with the new external ID |
