@@ -17,16 +17,16 @@ upload the new ones there too. The Athena script is embedded in prework.yaml by 
 
 ## Overview
 
-### Snowflake and AWS: Better Together
-
-Snowflake and AWS share a goal: customer data that stays open, governed and usable in place by any engine or AI agent. [At re:Invent 2026](https://www.snowflake.com/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise/):
-
-- Snowflake won numerous AWS Partner Awards, including **Data Technology Partner of the Year - Global** (formerly Data and Analytics) for the **fourth consecutive year**.
-- Snowflake is recognized among the partners in the new [**Open Data Interoperability** category](https://aws.amazon.com/blogs/apn/new-categories-and-benefits-for-aws-data-competency-partners/) within the AWS Data Competency Program. AWS describes the category as solutions that *"keep customer data open and under customer control, letting multiple analytics engines and AI agents work on a single shared copy, without moving or duplicating data."*
-
 > AI is only as useful as the data it can access. This year, AWS launched Open Data Interoperability, a new category within the AWS Data Competency, that recognizes software and solutions that keep a customer's data open, portable, and usable in place. That means one open copy in formats like Apache Iceberg™, reachable by any compatible engine or AI agent, and governed wherever it's used, with no lock-in. Snowflake is among the AWS partners whose input helped build this category, contributing to how customers find Data Competency Partners that deliver on these principles.
 >
 > — [Snowflake and AWS: Building the Agentic Enterprise](https://www.snowflake.com/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise/), Snowflake blog, December 2026
+
+### Snowflake and AWS: Better Together
+
+Partnership milestones announced at [AWS re:Invent 2026](https://www.snowflake.com/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise/):
+
+- Snowflake won numerous AWS Partner Awards, including **Data Technology Partner of the Year - Global** (formerly Data and Analytics) for the **fourth consecutive year**.
+- Snowflake is recognized among the partners in the new [**Open Data Interoperability** category](https://aws.amazon.com/blogs/apn/new-categories-and-benefits-for-aws-data-competency-partners/) within the AWS Data Competency Program. AWS describes the category as solutions that *"keep customer data open and under customer control, letting multiple analytics engines and AI agents work on a single shared copy, without moving or duplicating data."*
 
 ### What this lab shows
 
