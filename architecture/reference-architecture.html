@@ -829,7 +829,7 @@
      "body": "Glue owns the raw layer: bean_sales_transactions, coffee_catalog, customer_demographics, calendar, customer_engagement (1,000 rows each), written by Athena CTAS.",
      "points": [
       "Catalog integration BTL_GLUE_CAT_INT (SigV4)",
-      "Snowflake reads it read-only through BTL_RAW_CLD"
+      "Read-only in the lab by choice; Glue links support Snowflake writes too"
      ]
     }
    },
@@ -1023,7 +1023,8 @@
      "body": "A catalog-linked database over Glue coffeerus_raw. Horizon discovers the 5 tables and reads their Parquet files in place, re-syncing every 30 s.",
      "points": [
       "ALLOWED_WRITE_OPERATIONS = NONE: AWS stays the owner of raw",
-      "Also the independent reference for the Phase 5 pass gate"
+      "Also the independent reference for the Phase 5 pass gate",
+      "Writable on request: ALLOWED_WRITE_OPERATIONS = ALL + Glue write permissions (see extras)"
      ]
     }
    },
@@ -1693,7 +1694,7 @@
     "tag": "READ",
     "mins": "5 min",
     "title": "Glue Iceberg, zero copy",
-    "text": "A read-only catalog-linked database over Glue discovers the 5 raw Iceberg tables Athena wrote and queries them in place.",
+    "text": "A catalog-linked database over Glue discovers the 5 raw Iceberg tables Athena wrote and queries them in place. Read-only by choice: Glue links can be writable too.",
     "cue": {
      "where": "Phase 2 · Snowsight",
      "show": [

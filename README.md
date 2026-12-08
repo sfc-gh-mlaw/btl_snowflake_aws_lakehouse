@@ -56,7 +56,7 @@ In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs da
 ### What You Will Learn
 
 - Creating Iceberg REST catalog integrations for **AWS Glue** and **Amazon S3 Tables**, and an external volume, behind one IAM role and one trust policy
-- Creating a **read-only** catalog-linked database over Glue for zero-copy reads
+- Creating a catalog-linked database over Glue for zero-copy reads, and when to make it **writable** (Glue supports Snowflake writes too)
 - Creating a **writable** catalog-linked database over S3 Tables
 - Writing **Snowflake-managed Iceberg** tables into your S3 bucket, and Iceberg tables into S3 Tables with `CREATE` + `INSERT`
 - Proving consistency: a semantic view and Cortex Agent answer must match SQL over the raw layer
@@ -68,7 +68,7 @@ In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs da
 |-------|---------|------|
 | Raw | 5 Iceberg tables in Glue database `coffeerus_raw` (created by the pre-work stack) | `s3://<your-bucket>/iceberg/raw/` |
 | Connect | `BTL_GLUE_CAT_INT`, `BTL_S3T_CAT_INT`, `BTL_EXT_VOL` | Snowflake |
-| Read path | `BTL_RAW_CLD` (read-only, over Glue) | Snowflake |
+| Read path | `BTL_RAW_CLD` (over Glue; read-only by choice, writable if you allow it) | Snowflake |
 | Write path | `BTL_GOLD_CLD` (writable, over S3 Tables) | Snowflake |
 | Dimensions | `DIM_COFFEE`, `DIM_CUSTOMER`, `DIM_DATE` (Snowflake-managed Iceberg) | `s3://<your-bucket>/iceberg/managed/` |
 | Fact + gold | `fact_bean_sales`, `gold_sales_by_origin_season` | Amazon S3 Tables namespace `coffeerus_gold` |
@@ -170,7 +170,7 @@ Type **"better together lakehouse"** in CoCo, paste your `CoCoLabValues`, and sa
 |-------|-------------|-----------|
 | 0 | The story; paste your stack outputs | 0-3 min |
 | 1 | Glue + S3 Tables catalog integrations, external volume, one IAM trust, verification | 3-11 min |
-| 2 | Read-only catalog-linked database over Glue + zero-copy validation | 11-16 min |
+| 2 | Catalog-linked database over Glue (read-only by choice) + zero-copy validation | 11-16 min |
 | 3 | Writable catalog-linked database over S3 Tables | 16-18 min |
 | 4 | Managed Iceberg dims, fact + gold in S3 Tables, cross-architecture query, Athena check | 18-27 min |
 | 5 | **Consistency check**: semantic view + Cortex Agent must match SQL (required) | 27-34 min |
@@ -266,7 +266,9 @@ SELECT SYSTEM$VERIFY_EXTERNAL_VOLUME('BTL_EXT_VOL');
 
 > Don't `CREATE OR REPLACE` these three objects afterwards: replacing one issues a new external ID and breaks the trust.
 
-### Step 3: Read-only catalog-linked database over Glue
+### Step 3: Catalog-linked database over Glue (read-only by choice)
+
+Glue catalog-linked databases support writes as well as reads. This lab links the AWS team's raw layer read-only (`ALLOWED_WRITE_OPERATIONS = NONE`) so nothing in Snowflake can change or drop it, and does its Snowflake writes into S3 Tables in Step 4. To write to Glue from Snowflake too, see **Bidirectional Glue** in [`extras/`](extras/README.md).
 
 ```sql
 CREATE WAREHOUSE IF NOT EXISTS BTL_WH

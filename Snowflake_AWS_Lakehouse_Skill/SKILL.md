@@ -42,7 +42,7 @@ One copy of the data in Amazon S3 as Apache Iceberg. AWS Glue and Amazon S3 Tabl
 |---|---|---|---|
 | 0 | `phases/phase_0_start.md` | The story and paste your stack outputs | 0-3 min |
 | 1 | `phases/phase_1_connect.md` | Catalog integrations for Glue and S3 Tables, external volume, IAM trust, verify | 3-11 min |
-| 2 | `phases/phase_2_read_glue.md` | Read-only catalog-linked database over Glue: 5 Iceberg tables, zero copy | 11-16 min |
+| 2 | `phases/phase_2_read_glue.md` | Catalog-linked database over Glue (read-only by choice): 5 Iceberg tables, zero copy | 11-16 min |
 | 3 | `phases/phase_3_write_s3tables.md` | Writable catalog-linked database over S3 Tables; `CREATE SCHEMA` creates the namespace | 16-18 min |
 | 4 | `phases/phase_4_star_schema.md` | Star schema as Iceberg: dims in S3 (Horizon catalog), fact + gold in S3 Tables, Athena check | 18-27 min |
 | 5 | `phases/phase_5_semantic_agent.md` | Semantic view + Cortex Agent: the agent must match the SQL | 27-34 min |
@@ -57,7 +57,7 @@ One copy of the data in Amazon S3 as Apache Iceberg. AWS Glue and Amazon S3 Tabl
 | Snowflake | `BTL_WH` | X-Small warehouse |
 | Snowflake | `BTL_GLUE_CAT_INT`, `BTL_S3T_CAT_INT` | Catalog integrations: Glue Iceberg REST, S3 Tables Iceberg REST |
 | Snowflake | `BTL_EXT_VOL` | External volume over `s3://<s3_bucket>/iceberg/` |
-| Snowflake | `BTL_RAW_CLD` | Read-only catalog-linked database over Glue `coffeerus_raw` |
+| Snowflake | `BTL_RAW_CLD` | Catalog-linked database over Glue `coffeerus_raw`, read-only by choice (Glue supports writes too) |
 | Snowflake | `BTL_GOLD_CLD` | Writable catalog-linked database over the S3 table bucket |
 | Snowflake | `BTL_LAKEHOUSE.CURATED` | Managed Iceberg dims, `BTL_SALES_SV`, `BTL_LAKEHOUSE_AGENT`, `BTL_LAKEHOUSE_MCP` |
 | Snowflake | `BTL_MCP_ROLE` (+ `BTL_QUICK_OAUTH` or `BTL_AGENTCORE_SVC`) | Least-privilege access for the MCP client |

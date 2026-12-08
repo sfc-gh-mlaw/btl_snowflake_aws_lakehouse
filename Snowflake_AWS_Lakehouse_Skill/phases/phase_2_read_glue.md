@@ -9,7 +9,7 @@
 A **catalog-linked database (CLD)** is a normal Snowflake database whose schemas and tables come from an **external Iceberg REST catalog**, here AWS Glue. Snowflake discovers the Glue databases and tables, registers them in Horizon Catalog, and re-checks for changes every 30 seconds by default.
 
 - **Zero-copy**: Snowflake reads the Parquet files Athena wrote, straight from `s3://<s3_bucket>/iceberg/raw/`. When Athena commits a new snapshot, the next Snowflake query sees it.
-- **Read-only**: `ALLOWED_WRITE_OPERATIONS = NONE`, because the raw layer belongs to the AWS team. (A writable CLD propagates writes and drops back to the catalog. You'll use one on S3 Tables in Phase 3.)
+- **Read-only, by choice**: `ALLOWED_WRITE_OPERATIONS = NONE`, because the raw layer belongs to the AWS team. A Glue catalog-linked database **can be writable too**: with `ALLOWED_WRITE_OPERATIONS = ALL` and Glue write permissions on the IAM role, Snowflake creates and writes Iceberg tables that Glue and Athena see straight away. A writable link also propagates drops back to the catalog, which is why the lab keeps the AWS team's raw tables read-only. You'll use a writable link on S3 Tables in Phase 3, and `extras/` shows the same on Glue.
 - **Quoted lowercase names**: `BTL_RAW_CLD."coffeerus_raw"."bean_sales_transactions"`, `"net_revenue"`.
 
 > 🛑 **STOP** — Wait for **"go"** before executing.

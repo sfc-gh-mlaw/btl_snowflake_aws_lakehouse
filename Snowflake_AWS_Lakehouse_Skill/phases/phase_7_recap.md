@@ -9,7 +9,7 @@
 | Layer | Objects | Home | Catalog of record |
 |---|---|---|---|
 | Raw | 5 Iceberg tables in `coffeerus_raw` | Your S3 bucket, `iceberg/raw/` | AWS Glue |
-| Read path | `BTL_RAW_CLD` (read-only) | Snowflake Horizon Catalog | links to Glue |
+| Read path | `BTL_RAW_CLD` (read-only by choice; Glue links can be writable) | Snowflake Horizon Catalog | links to Glue |
 | Dimensions | `DIM_COFFEE`, `DIM_CUSTOMER`, `DIM_DATE` | Your S3 bucket, `iceberg/managed/` | Snowflake Horizon |
 | Write path | `BTL_GOLD_CLD` (writable) | Snowflake Horizon Catalog | links to S3 Tables |
 | Fact + gold | `fact_bean_sales`, `gold_sales_by_origin_season` | Amazon S3 Tables | Amazon S3 Tables |

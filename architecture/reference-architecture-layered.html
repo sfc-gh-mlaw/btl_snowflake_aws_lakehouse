@@ -121,7 +121,7 @@
   {
    "id": "catalog",
    "label": "CATALOG · PHASES 1-3",
-   "narration": "Two Iceberg REST catalog integrations connect Snowflake to AWS Glue and Amazon S3 Tables, using one IAM role and one trust policy. A read-only catalog-linked database reads the Glue tables in place; a writable one writes into S3 Tables.",
+   "narration": "Two Iceberg REST catalog integrations connect Snowflake to AWS Glue and Amazon S3 Tables, using one IAM role and one trust policy. A catalog-linked database reads the Glue tables in place (read-only by choice: Glue links can be writable too); a writable one writes into S3 Tables.",
    "left": {
     "items": [
      {
@@ -151,7 +151,7 @@
      {
       "name": "Catalog-linked DB (read)",
       "sub": "BTL_RAW_CLD",
-      "desc": "Read-only link to Glue coffeerus_raw. Discovers the tables and reads their Parquet files in place."
+      "desc": "Link to Glue coffeerus_raw, read-only by choice (Glue links can be writable too). Discovers the tables and reads their Parquet files in place."
      },
      {
       "name": "Catalog-linked DB (write)",
