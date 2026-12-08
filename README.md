@@ -296,6 +296,23 @@ SHOW ICEBERG TABLES IN DATABASE BTL_RAW_CLD;   -- 5 tables
 SELECT COUNT(*) FROM BTL_RAW_CLD."coffeerus_raw"."bean_sales_transactions";   -- 1000
 ```
 
+**What you'll see in Snowsight.** Go to **Catalog** » **Explorer** » **Database** » `BTL_RAW_CLD` » `coffeerus_raw` » `bean_sales_transactions`.
+
+- **Overview** shows the table definition that Snowflake generated when it discovered the table in Glue. You never ran this statement:
+
+  ```sql
+  create or replace ICEBERG TABLE BTL_RAW_CLD."coffeerus_raw"."bean_sales_transactions"
+    EXTERNAL_VOLUME = 'BTL_EXT_VOL'
+    ICEBERG_VERSION = 2
+    CATALOG = 'BTL_GLUE_CAT_INT'
+    CATALOG_TABLE_NAME = 'bean_sales_transactions'
+    CATALOG_NAMESPACE = 'coffeerus_raw'
+    AUTO_REFRESH = true;
+  ```
+
+  Below it are the 17 columns from Glue, such as `coffee_bean_origin`, `net_revenue` and `customer_age_group`.
+- **Preview** shows a 100-row sample, with a distribution chart above each column, read straight from the Iceberg data files in your S3 bucket. Nothing was loaded into Snowflake.
+
 ### Step 4: Writable catalog-linked database over S3 Tables
 
 ```sql
