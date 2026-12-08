@@ -68,7 +68,7 @@ GROUP BY origin ORDER BY net_revenue DESC;
 
 **Expected**: 1,000 rows in each table, and 8 origins (Brazil, Colombia, Ethiopia, Guatemala, Hawaii, Jamaica, Kenya, Yemen).
 
-**30-second look in Snowsight**: **Catalog** » **Explorer** » **Database**, then select `BTL_RAW_CLD`. A catalog-linked database opens on its **Overview** tab: how many tables were created and are refreshing, a row per table with its last refresh and Iceberg snapshot, and a details panel with the catalog integration (`BTL_GLUE_CAT_INT`) and the access mode. Some accounts also show all catalog-linked databases together under **Catalog** » **Connections** » **Data connections** » **Catalog-linked databases**; if yours only shows catalog integrations there, use Explorer.
+**30-second look in Snowsight**: **Catalog** » **Explorer** » **Database** » `BTL_RAW_CLD` » `coffeerus_raw` » `bean_sales_transactions`. The **Overview** tab shows the `CREATE ICEBERG TABLE` definition that Snowflake generated when it discovered the table in Glue, which you never ran: `CATALOG = 'BTL_GLUE_CAT_INT'`, `EXTERNAL_VOLUME = 'BTL_EXT_VOL'`, `CATALOG_NAMESPACE = 'coffeerus_raw'` and `AUTO_REFRESH = true`, with the 17 columns from Glue below it. **Preview** shows rows read straight from the Parquet files in S3.
 
 ---
 

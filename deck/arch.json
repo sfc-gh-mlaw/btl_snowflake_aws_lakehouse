@@ -1644,7 +1644,7 @@
               "where": "Phase 2 · Snowsight",
               "show": [
                 "SHOW ICEBERG TABLES IN DATABASE BTL_RAW_CLD",
-                "Row counts, then Catalog » Explorer » Database » BTL_RAW_CLD"
+                "Catalog » Explorer » Database » BTL_RAW_CLD » coffeerus_raw » bean_sales_transactions: the generated table definition"
               ],
               "say": "Nothing was loaded. Snowflake is reading the files Athena wrote.",
               "gold": "5 tables × 1,000 rows"
