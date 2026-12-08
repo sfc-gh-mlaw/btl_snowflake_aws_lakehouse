@@ -204,7 +204,7 @@ AWS Quick calls Snowflake's **token endpoint** from a pool of AWS addresses that
 ### 📖 How AgentCore signs in
 
 AgentCore Gateway turns the Snowflake MCP server into a **gateway target**. Any agent built on AgentCore, Strands or another MCP framework can then call it through a single AWS endpoint.
-- **Outbound, Gateway to Snowflake**: an **API key** credential provider holds a Snowflake **programmatic access token (PAT)** for a dedicated **service user**. The token is restricted to `BTL_MCP_ROLE` and valid for 1 day.
+- **Outbound, Gateway to Snowflake**: an **API key** credential provider holds a Snowflake **programmatic access token (PAT)** for a dedicated **service user**. The token is restricted to `BTL_MCP_ROLE` and valid for 30 days, the length of a Snowflake trial account, so the gateway keeps working after the session. Phase 8 cleanup removes it with the service user.
 - **Inbound, you to the Gateway**: **AWS IAM**. AWS CloudShell signs each request with your AWS credentials.
 - **Network policy**: Snowflake normally requires one before a PAT works. For the lab, an **authentication policy on this one service user only** relaxes that requirement (`ENFORCED_NOT_REQUIRED`). Any network policy that does apply is still enforced. In production, attach a network policy for the AgentCore egress IPs instead.
 
@@ -236,7 +236,7 @@ ALTER USER BTL_AGENTCORE_SVC SET AUTHENTICATION POLICY BTL_LAKEHOUSE.CURATED.BTL
 ```sql
 ALTER USER BTL_AGENTCORE_SVC ADD PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT
   ROLE_RESTRICTION = 'BTL_MCP_ROLE'
-  DAYS_TO_EXPIRY = 1
+  DAYS_TO_EXPIRY = 30
   COMMENT = 'Better Together Lakehouse: AgentCore Gateway outbound';
 ```
 
@@ -299,7 +299,7 @@ ALTER USER BTL_AGENTCORE_SVC ADD PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT
    ALTER USER BTL_AGENTCORE_SVC SET NETWORK_POLICY = BTL_AGENTCORE_NP;
    ```
    - A user-level policy overrides the account policy for that user only.
-   - What still protects it: the user can only sign in with its PAT, the PAT is restricted to `BTL_MCP_ROLE`, and it expires in 1 day.
+   - What still protects it: the user can only sign in with its PAT, the PAT is restricted to `BTL_MCP_ROLE`, and it expires in 30 days.
 3. Re-run `create_gateway.sh`. The PAT is still in Secrets Manager, so you don't need a new one.
 
 > ⚠️ If the target still fails, `LOGIN_HISTORY` shows a new `client_ip`. Add its EC2 range with `ALTER NETWORK RULE BTL_LAKEHOUSE.CURATED.BTL_AGENTCORE_RULE SET VALUE_LIST = (...)`. In production, use AWS PrivateLink rather than public EC2 ranges.

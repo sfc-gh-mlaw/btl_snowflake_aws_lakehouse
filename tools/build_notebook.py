@@ -320,7 +320,7 @@ If the sign-in works but Quick reports `invalid_client`, the account network pol
 
 ### Branch B: Amazon Bedrock AgentCore Gateway (service user + PAT, from CloudShell)
 
-The gateway calls Snowflake with a **programmatic access token** for a dedicated service user, restricted to `BTL_MCP_ROLE` and valid for 1 day. You call the gateway with your AWS IAM identity.
+The gateway calls Snowflake with a **programmatic access token** for a dedicated service user, restricted to `BTL_MCP_ROLE` and valid for 30 days, the length of a Snowflake trial account. You call the gateway with your AWS IAM identity.
 """),
         run_cell(p6[6], "Phase 6 branch B: service user + authentication policy", "p6b_1_agentcore_service_user"),
         show_cell(p6[7], "**Secret, Snowflake SQL**: copy this into a **new notebook cell** wrapped in `run(r\"\"\" ... \"\"\")`, or into a Snowsight SQL worksheet. **Don't paste it into CloudShell.** The token is shown once, so have CloudShell open in another tab, ready for `bash put_secret.sh agentcore`. If the token already exists, use `ALTER USER BTL_AGENTCORE_SVC ROTATE PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT;` instead."),

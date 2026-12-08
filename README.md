@@ -440,7 +440,7 @@ Then follow one branch of the phase file:
 
   ![CloudShell: bash put_secret.sh quick prompts for the BTL_QUICK_OAUTH client ID and secret, then prints Stored in Secrets Manager: btl-lakehouse/quick-oauth](architecture/cloudshell-put-secret.png)
 
-- **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 1-day programmatic access token, stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
+- **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 30-day programmatic access token (the length of a Snowflake trial), stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
 
 ### Cleanup
 

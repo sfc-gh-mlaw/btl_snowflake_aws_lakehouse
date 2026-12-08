@@ -471,7 +471,7 @@ ALTER USER BTL_AGENTCORE_SVC SET AUTHENTICATION POLICY BTL_LAKEHOUSE.CURATED.BTL
 -- [Phase 6 · block 8 · 📖 How AgentCore signs in]
 ALTER USER BTL_AGENTCORE_SVC ADD PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT
   ROLE_RESTRICTION = 'BTL_MCP_ROLE'
-  DAYS_TO_EXPIRY = 1
+  DAYS_TO_EXPIRY = 30
   COMMENT = 'Better Together Lakehouse: AgentCore Gateway outbound';
 
 -- [Phase 6 · block 9 · Network policy (branch B, only if the pre-flight found an account network policy)]

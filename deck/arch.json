@@ -49,7 +49,7 @@
           {
             "name": "Service user + PAT",
             "sub": "BTL_AGENTCORE_SVC",
-            "desc": "Service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 1 day."
+            "desc": "Service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 30 days."
           }
         ]
       },
@@ -1132,13 +1132,13 @@
             "h": 105,
             "icon": "sf",
             "title": "Service user + PAT",
-            "sub": "BTL_AGENTCORE_SVC · PAT only · 1 day",
+            "sub": "BTL_AGENTCORE_SVC · PAT only · 30 days",
             "steps": [
               6
             ],
             "detail": {
               "kicker": "Phase 6 · branch B",
-              "body": "A service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 1 day. The AgentCore Gateway sends it as a Bearer token.",
+              "body": "A service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 30 days. The AgentCore Gateway sends it as a Bearer token.",
               "points": [
                 "With an account network policy: a user-level policy for the gateway's EC2 ranges",
                 "Rotate with ROTATE PROGRAMMATIC ACCESS TOKEN"
