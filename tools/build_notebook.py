@@ -139,6 +139,7 @@ LAB_REPO_URL = "https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git"
 LAB = dict(pair.split("=", 1) for pair in COCO_LAB_VALUES.split())
 LAB["quick_region"] = QUICK_REGION
 LAB["lab_repo_url"] = LAB_REPO_URL
+LAB["lab_repo_prefix"] = LAB_REPO_URL.removesuffix(".git")
 expected = ["aws_account_id", "aws_region", "s3_bucket", "s3tables_bucket", "iam_role_name"]
 missing = [k for k in expected if not LAB.get(k)]
 if missing:

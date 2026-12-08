@@ -134,9 +134,13 @@ The stack creates the S3 bucket, copies in the 5 CoffeeRUs CSVs, and turns them 
    ```sql
    CREATE API INTEGRATION IF NOT EXISTS BTL_GIT_API
      API_PROVIDER = git_https_api
-     API_ALLOWED_PREFIXES = ('https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git')
+     API_ALLOWED_PREFIXES = ('https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse')
      ALLOWED_AUTHENTICATION_SECRETS = none
      ENABLED = TRUE;
+
+   -- If BTL_GIT_API already exists in your account, make sure it allows this repo:
+   ALTER API INTEGRATION BTL_GIT_API
+     SET API_ALLOWED_PREFIXES = ('https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse');
    ```
 
 2. In Snowsight, go to **Projects » Workspaces**, open the **Workspaces** menu and select **From Git repository**.
@@ -360,6 +364,7 @@ See [`phase_8_cleanup.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.
 | Athena can't see `s3tablescatalog` | Analytics services integration off | **S3** → **Table buckets** → **Enable integration** |
 | Agent answer ≠ SQL | Season derived from dates, or a join fan-out | See the FAIL table in `phase_5_semantic_agent.md` |
 | Quick: `invalid_client`, or queries under the wrong role | A `+` in the client secret, or the user's default role isn't `BTL_MCP_ROLE` | Phase 6: use the `+`-free secret; set the default role for the lab, then restore it |
+| Workspace from Git: `Location '…' is not allowed by integration BTL_GIT_API` | The integration's allowed prefix doesn't match the repository URL, often because `BTL_GIT_API` already existed from an earlier run | `ALTER API INTEGRATION BTL_GIT_API SET API_ALLOWED_PREFIXES = ('https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse');` then create the workspace again |
 | Quick or AgentCore blocked (390422) | The account has a network policy | Phase 6 **Network policy** step, with your administrator's OK |
 
 ---
