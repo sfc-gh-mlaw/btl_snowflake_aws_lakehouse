@@ -68,7 +68,7 @@ GROUP BY origin ORDER BY net_revenue DESC;
 
 **Expected**: 1,000 rows in each table, and 8 origins (Brazil, Colombia, Ethiopia, Guatemala, Hawaii, Jamaica, Kenya, Yemen).
 
-**30-second look in Snowsight**: **Catalog** » **Connections** » **Data connections** » **Catalog-linked databases** shows `BTL_RAW_CLD` with its link status and table refresh health.
+**30-second look in Snowsight**: **Catalog** » **Explorer**, then select `BTL_RAW_CLD`. A catalog-linked database opens on its **Overview** tab: how many tables were created and are refreshing, a row per table with its last refresh and Iceberg snapshot, and a details panel with the catalog integration (`BTL_GLUE_CAT_INT`) and the access mode. Some accounts also show all catalog-linked databases together under **Catalog** » **Connections** » **Data connections** » **Catalog-linked databases**; if yours only shows catalog integrations there, use Explorer.
 
 ---
 
