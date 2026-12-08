@@ -38,19 +38,19 @@ This lab puts that definition into practice. In 45 minutes you build each part o
 | **No moving or duplicating data** | Snowflake reads the Glue tables in place through a catalog-linked database: nothing is loaded or copied (Phase 2) |
 | **Multiple engines on a single shared copy** | Snowflake writes a star schema back as Iceberg, and Athena queries the same S3 Tables tables Snowflake just wrote (Phases 3–4) |
 | **Governed, consistent answers** | A semantic view and a Cortex Agent must return exactly the same answer as plain SQL over the raw Glue layer, to the cent (Phase 5) |
-| **AI agents on the same data** | Amazon Quick or Amazon Bedrock AgentCore asks the same question through a Snowflake-managed MCP server, under one least-privilege role (Phase 6) |
+| **AI agents on the same data** | AWS Quick or Amazon Bedrock AgentCore asks the same question through a Snowflake-managed MCP server, under one least-privilege role (Phase 6) |
 
 ### The problem it solves
 
 Most AWS customers keep the same data in several places: files in S3 for Athena, an extract for SageMaker, a copy loaded into the warehouse. Every copy needs a pipeline and its own permissions, the numbers drift, and AI agents work from whichever copy they were given. Apache Iceberg on Amazon S3, catalogued by **AWS Glue** and **Amazon S3 Tables** and federated into **Snowflake Horizon Catalog**, gives one copy of the data that every engine can read and write.
 
-In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs dataset as Iceberg tables in Glue before the session. Snowflake reads them zero-copy through a catalog-linked database, and writes a star schema back as **Snowflake-managed Iceberg in your own bucket** and as **Iceberg tables in Amazon S3 Tables**, which Athena queries immediately. A semantic view and Cortex Agent must then return the same answer as plain SQL. Finally, **Amazon Quick** or **Amazon Bedrock AgentCore** asks the same question through a **Snowflake-managed MCP server**.
+In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs dataset as Iceberg tables in Glue before the session. Snowflake reads them zero-copy through a catalog-linked database, and writes a star schema back as **Snowflake-managed Iceberg in your own bucket** and as **Iceberg tables in Amazon S3 Tables**, which Athena queries immediately. A semantic view and Cortex Agent must then return the same answer as plain SQL. Finally, **AWS Quick** or **Amazon Bedrock AgentCore** asks the same question through a **Snowflake-managed MCP server**.
 
 ### Prerequisites
 
 - A [Snowflake account](https://signup.snowflake.com/) on AWS with ACCOUNTADMIN access, ideally in the same Region as your AWS resources
 - An AWS account where you can deploy a CloudFormation stack that creates IAM resources
-- For the last phase, one of: **Amazon Quick Enterprise**, or **Amazon Bedrock AgentCore** with **AWS CloudShell**
+- For the last phase, one of: **AWS Quick Enterprise**, or **Amazon Bedrock AgentCore** with **AWS CloudShell**
 - **Your own accounts.** Every value in the lab comes from your Snowflake account and your stack outputs.
 
 ### What You Will Learn
@@ -79,7 +79,7 @@ In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs da
 
 ## The Golden Question
 
-Asked of the Cortex Agent in Phase 5, and again from Amazon Quick or AgentCore in Phase 6:
+Asked of the Cortex Agent in Phase 5, and again from AWS Quick or AgentCore in Phase 6:
 
 > **"What were Summer net revenue and units sold by bean origin?"**
 
@@ -167,7 +167,7 @@ Type **"better together lakehouse"** in CoCo, paste your `CoCoLabValues`, and sa
 | 3 | Writable catalog-linked database over S3 Tables | 16-18 min |
 | 4 | Managed Iceberg dims, fact + gold in S3 Tables, cross-architecture query, Athena check | 18-27 min |
 | 5 | **Consistency check**: semantic view + Cortex Agent must match SQL (required) | 27-34 min |
-| 6 | Managed MCP server; Amazon Quick **or** AgentCore asks the golden question | 34-43 min |
+| 6 | Managed MCP server; AWS Quick **or** AgentCore asks the golden question | 34-43 min |
 | 7 | Recap | 43-45 min |
 | 8 | Cleanup | after the session |
 
@@ -328,7 +328,7 @@ CREATE OR REPLACE MCP SERVER BTL_LAKEHOUSE.CURATED.BTL_LAKEHOUSE_MCP
 ```
 
 Then follow one branch of the phase file:
-- **Amazon Quick:** OAuth integration `BTL_QUICK_OAUTH` and an MCP action connector in Quick. The client ID and secret go into the `btl-lakehouse/quick-oauth` secret.
+- **AWS Quick:** OAuth integration `BTL_QUICK_OAUTH` and an MCP action connector in Quick. The client ID and secret go into the `btl-lakehouse/quick-oauth` secret.
 - **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 1-day programmatic access token, stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
 
 ### Cleanup

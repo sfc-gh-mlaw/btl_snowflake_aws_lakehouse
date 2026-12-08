@@ -1,6 +1,6 @@
 # Phase 6: Act from AWS through a Snowflake-managed MCP server (34-43 min)
 
-> **RULES**: Present every `📖` block in full. STOP at every marker. The participant chooses **one** branch: **A, Amazon Quick** or **B, AgentCore**. Secrets (OAuth client secret, PAT) are shown only by the statements marked **SECRET**. Tell the participant to store them straight into AWS Secrets Manager with `put_secret.sh` and never paste them back into the chat.
+> **RULES**: Present every `📖` block in full. STOP at every marker. The participant chooses **one** branch: **A, AWS Quick** or **B, AgentCore**. Secrets (OAuth client secret, PAT) are shown only by the statements marked **SECRET**. Tell the participant to store them straight into AWS Secrets Manager with `put_secret.sh` and never paste them back into the chat.
 
 ---
 
@@ -61,7 +61,7 @@ SELECT LOWER(CURRENT_ORGANIZATION_NAME() || '-' || REPLACE(CURRENT_ACCOUNT_NAME(
 
 ### 📖 Pre-flight: does your account have a network policy?
 
-Amazon Quick and AgentCore call Snowflake from **AWS public IP addresses**. If your account has an account-level network policy (common in production and corporate accounts), those calls are rejected with `INCOMING_REQUEST_BLOCKED` (error 390422). **Fresh trial accounts usually have no network policy and can skip this.**
+AWS Quick and AgentCore call Snowflake from **AWS public IP addresses**. If your account has an account-level network policy (common in production and corporate accounts), those calls are rejected with `INCOMING_REQUEST_BLOCKED` (error 390422). **Fresh trial accounts usually have no network policy and can skip this.**
 
 **[EXECUTE AFTER "go"]**
 
@@ -78,11 +78,11 @@ SHOW PARAMETERS LIKE 'NETWORK_POLICY' IN ACCOUNT;
 >
 > In production, connect over AWS PrivateLink instead.
 
-Then CoCo asks: **"Branch A (Amazon Quick) or branch B (AgentCore)?"**
+Then CoCo asks: **"Branch A (AWS Quick) or branch B (AgentCore)?"**
 
 ---
 
-## Branch A: Amazon Quick (OAuth, user signs in as themselves)
+## Branch A: AWS Quick (OAuth, user signs in as themselves)
 
 ### 📖 How Quick signs in
 
@@ -91,7 +91,7 @@ Quick connects as an **MCP action connector** using **user authentication (OAuth
 - **Sign-in**: you sign in to Snowflake once in a pop-up, and every Quick call then runs as you, with `BTL_MCP_ROLE`.
 - **Blocked roles**: Snowflake OAuth blocks `ACCOUNTADMIN`, `SECURITYADMIN` and `ORGADMIN` by default, so your session must use `BTL_MCP_ROLE`.
 
-> 🛑 **STOP** — Ask for the **Region of Amazon Quick** (for example `us-west-2`). Then wait for **"go"**.
+> 🛑 **STOP** — Ask for the **Region of AWS Quick** (for example `us-west-2`). Then wait for **"go"**.
 
 **[EXECUTE AFTER "go"]**
 
@@ -107,7 +107,7 @@ CREATE SECURITY INTEGRATION IF NOT EXISTS BTL_QUICK_OAUTH
   OAUTH_ISSUE_REFRESH_TOKENS = TRUE
   OAUTH_REFRESH_TOKEN_VALIDITY = 86400
   PRE_AUTHORIZED_ROLES_LIST = ('BTL_MCP_ROLE')
-  COMMENT = 'Better Together Lakehouse: Amazon Quick MCP connector';
+  COMMENT = 'Better Together Lakehouse: AWS Quick MCP connector';
 
 SET btl_me = CURRENT_USER();
 GRANT ROLE BTL_MCP_ROLE TO USER IDENTIFIER($btl_me);
@@ -146,7 +146,7 @@ The pre-work stack created the secret **`btl-lakehouse/quick-oauth`** (stack out
    ```
 3. You'll copy the values from **Secrets Manager** → `btl-lakehouse/quick-oauth` → **Retrieve secret value** in the next step.
 
-## ⏸ STOP — Connect Amazon Quick (~4 min)
+## ⏸ STOP — Connect AWS Quick (~4 min)
 
 1. Quick console → **Connectors** → **Create for your team** → **Model Context Protocol (MCP)**.
 2. **Name** `CoffeeRUs Lakehouse`. **MCP server endpoint**: `mcp_server_url`. **Connection type**: Public network → **Next**.
@@ -170,7 +170,7 @@ The pre-work stack created the secret **`btl-lakehouse/quick-oauth`** (stack out
 
 #### Network policy (branch A, only if the pre-flight found an account network policy)
 
-Amazon Quick calls Snowflake's **token endpoint** from a pool of AWS addresses that AWS doesn't publish. The published QuickSight ranges are for data sources, not for this. A block at the token endpoint isn't logged, so you can't look up the address first. Two rules apply:
+AWS Quick calls Snowflake's **token endpoint** from a pool of AWS addresses that AWS doesn't publish. The published QuickSight ranges are for data sources, not for this. A block at the token endpoint isn't logged, so you can't look up the address first. Two rules apply:
 - The exception must be on the **OAuth integration**. Snowflake ignores user-level network policies for OAuth token requests.
 - Start permissive, then narrow it using the addresses logged after the first success.
 
@@ -178,7 +178,7 @@ Amazon Quick calls Snowflake's **token endpoint** from a pool of AWS addresses t
    ```sql
    CREATE NETWORK RULE IF NOT EXISTS BTL_LAKEHOUSE.CURATED.BTL_QUICK_RULE
      TYPE = IPV4 MODE = INGRESS VALUE_LIST = ('0.0.0.0/0')
-     COMMENT = 'Better Together Lakehouse: Amazon Quick token traffic, scoped to BTL_QUICK_OAUTH only';
+     COMMENT = 'Better Together Lakehouse: AWS Quick token traffic, scoped to BTL_QUICK_OAUTH only';
    CREATE NETWORK POLICY IF NOT EXISTS BTL_QUICK_NP
      ALLOWED_NETWORK_RULE_LIST = ('BTL_LAKEHOUSE.CURATED.BTL_QUICK_RULE')
      COMMENT = 'Better Together Lakehouse: applies to BTL_QUICK_OAUTH only';

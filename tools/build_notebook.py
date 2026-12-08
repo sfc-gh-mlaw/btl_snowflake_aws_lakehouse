@@ -130,7 +130,7 @@ LAB_CELL = r'''
 # Paste the CloudFormation stack output CoCoLabValues between the quotes, unchanged.
 COCO_LAB_VALUES = ""
 
-# Only needed for Phase 6 branch A (Amazon Quick): the Region of your Quick account
+# Only needed for Phase 6 branch A (AWS Quick): the Region of your Quick account
 QUICK_REGION = "us-west-2"
 
 # The public lab repo (HTTPS clone URL). Snowflake gets read-only access to it in the next section.
@@ -167,7 +167,7 @@ The same 45-minute lab as the CoCo skill, for running yourself, cell by cell. On
 - Snowflake reads it in place from **AWS Glue**.
 - Snowflake writes a star schema back to **Amazon S3** and **Amazon S3 Tables**.
 - A **Cortex Agent** answers the golden question: *"What were Summer net revenue and units sold by bean origin?"* The expected answer is 8 origins, **$79,153.77** and **6,263** units.
-- **Amazon Quick** or **Amazon Bedrock AgentCore** asks the same question over a managed MCP server.
+- **AWS Quick** or **Amazon Bedrock AgentCore** asks the same question over a managed MCP server.
 
 **Before you start**
 - Deploy the pre-work stack (`aws/cloudformation/prework.yaml`) and keep its **Outputs** tab open.
@@ -287,11 +287,11 @@ A **Snowflake-managed MCP server** exposes the agent as one tool. A dedicated ro
         md("""
 If `value` is empty, skip any **Network policy** step below. If it names a policy, Quick and AgentCore calls (from AWS public IPs) will be blocked until you add the scoped exception for your branch, with your administrator's OK.
 
-Now choose **one** branch: **A, Amazon Quick** or **B, AgentCore**.
+Now choose **one** branch: **A, AWS Quick** or **B, AgentCore**.
 
 ---
 
-### Branch A: Amazon Quick (OAuth, you sign in as yourself)
+### Branch A: AWS Quick (OAuth, you sign in as yourself)
 
 Quick has no scope field, so the session uses your **default role**, which must be `BTL_MCP_ROLE`. The next cell creates the OAuth integration and shows your current default role.
 """),
