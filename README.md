@@ -205,7 +205,7 @@ mcp/                             CloudShell scripts: put_secret.sh (Secrets Mana
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
 tools/                           Generators for the notebook, the SQL walkthrough and the stack's embedded Athena script
-architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs
+architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena check screenshot
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
 ```
@@ -397,6 +397,8 @@ WHERE season = 'Summer' GROUP BY origin ORDER BY net_revenue DESC;
 | 8 | Kenya | 6261.51 | 478 |
 
 Total: **79,153.77** net revenue and **6,263** units, the golden answer.
+
+![Athena query editor, workgroup btl-lakehouse: the Summer query on s3tablescatalog/<bucket>.coffeerus_gold.gold_sales_by_origin_season returns 8 rows, Jamaica 15392.22 / 1049 at the top](architecture/athena-check.png)
 
 ### Step 6: Consistency check (required)
 
