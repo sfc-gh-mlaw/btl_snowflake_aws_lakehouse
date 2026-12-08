@@ -373,7 +373,7 @@ erDiagram
 
 Run the two blocks of [`phase_4_star_schema.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md):
 - **Dims:** `DIM_COFFEE` (178 rows), `DIM_CUSTOMER` (6), `DIM_DATE` (31) in `BTL_LAKEHOUSE.CURATED`, as `CREATE OR REPLACE ICEBERG TABLE ... CATALOG = 'SNOWFLAKE' EXTERNAL_VOLUME = 'BTL_EXT_VOL' BASE_LOCATION = 'managed/<table>' AS SELECT ...`
-- **Fact + gold:** `fact_bean_sales` (1,000) and `gold_sales_by_origin_season` (32) in `BTL_GOLD_CLD."coffeerus_gold"`, with `CREATE ICEBERG TABLE (...)` then `INSERT`. CTAS isn't supported for S3 Tables.
+- **Fact + gold:** `fact_bean_sales` (1,000) and `gold_sales_by_origin_season` (32) in `BTL_GOLD_CLD."coffeerus_gold"`, with `CREATE ICEBERG TABLE (...)` then `INSERT`. [CTAS isn't supported for the S3 Tables Iceberg REST endpoint](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-s3tables#limitations).
 
 Then in Athena, workgroup `btl-lakehouse`:
 
@@ -432,7 +432,7 @@ See [`phase_8_cleanup.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skil
 | Trust worked, then broke | An integration or volume was re-created (new external ID) | Update the trust policy with the new external ID |
 | `SHOW ICEBERG TABLES` empty | Glue permissions, namespace typo, or Lake Formation mode | `SELECT SYSTEM$CATALOG_LINK_STATUS('BTL_RAW_CLD');` |
 | `invalid identifier` on catalog-linked columns | Unquoted or uppercase Glue / S3 Tables names | Quote them: `"coffeerus_raw"."bean_sales_transactions"`, `"net_revenue"` |
-| CTAS fails in `BTL_GOLD_CLD` | Not supported for S3 Tables | `CREATE ICEBERG TABLE` with columns, then `INSERT` |
+| CTAS fails in `BTL_GOLD_CLD` | [Not supported for S3 Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-s3tables#limitations) | `CREATE ICEBERG TABLE` with columns, then `INSERT` |
 | Athena can't see `s3tablescatalog` | Analytics services integration off | **S3** → **Table buckets** → **Enable integration** |
 | Agent answer ≠ SQL | Season derived from dates, or a join fan-out | See the FAIL table in `phase_5_semantic_agent.md` |
 | Quick: `invalid_client`, or queries under the wrong role | A `+` in the client secret, or the user's default role isn't `BTL_MCP_ROLE` | Phase 6: use the `+`-free secret; set the default role for the lab, then restore it |

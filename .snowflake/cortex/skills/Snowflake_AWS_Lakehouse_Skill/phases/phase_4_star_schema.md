@@ -91,7 +91,7 @@ SELECT 'DIM_DATE', COUNT(*) FROM DIM_DATE;
 ### 📖 Step B: writing into Amazon S3 Tables
 
 Now Snowflake writes into a catalog **AWS** owns, through `BTL_GOLD_CLD`:
-- **No CTAS** on the S3 Tables Iceberg REST endpoint. Create the table with columns, then `INSERT ... SELECT`. Each `INSERT` commits a new Iceberg snapshot to S3 Tables.
+- **No CTAS** on the S3 Tables Iceberg REST endpoint ([Snowflake docs: S3 Tables limitations](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-s3tables#limitations)). Create the table with columns, then `INSERT ... SELECT`. Each `INSERT` commits a new Iceberg snapshot to S3 Tables.
 - **Lowercase, quoted names**, matching what S3 Tables stores. That also keeps the tables visible to Athena.
 
 > 🛑 **STOP** — Wait for **"go"** before executing.

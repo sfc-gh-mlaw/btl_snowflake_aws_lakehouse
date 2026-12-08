@@ -94,7 +94,7 @@ If Phase 6 branch A changed your `DEFAULT_ROLE`, CoCo restores the value it reco
 | Trust worked, then broke | An integration or the volume was re-created, so it has a new external ID, or a stack update reset the trust | Update the trust policy again |
 | No tables in `BTL_RAW_CLD` | Glue permissions, Lake Formation mode, or the stack didn't seed | `SYSTEM$CATALOG_LINK_STATUS('BTL_RAW_CLD')`, then stack output `RawRowCounts` |
 | `invalid identifier` on CLD columns | Unquoted or uppercase Glue / S3 Tables names | Quote them: `"coffeerus_raw"."bean_sales_transactions"`, `"net_revenue"` |
-| CTAS fails in `BTL_GOLD_CLD` | Not supported for S3 Tables | Create the table with columns, then `INSERT` |
+| CTAS fails in `BTL_GOLD_CLD` | [Not supported for S3 Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-s3tables#limitations) | Create the table with columns, then `INSERT` |
 | `DROP ICEBERG TABLE` fails in `BTL_GOLD_CLD` | Purge not enabled | `ALTER DATABASE BTL_GOLD_CLD SET PURGE_ON_DROP_TABLE = TRUE` |
 | Athena can't see `s3tablescatalog` | The integration with AWS analytics services is off | **S3** → **Table buckets** → **Enable integration** |
 | Stack delete stuck on the S3 or table bucket | Objects were added after the seed function ran | Empty the bucket or table bucket manually, then retry the delete |
