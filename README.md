@@ -101,6 +101,9 @@ This lab is designed to be delivered through **[Cortex Code (CoCo)](https://docs
 ### Step 0: Deploy the Pre-work Stack (before the session, ~10 min)
 
 1. In the AWS console, open **CloudFormation** → **Create stack** → **With new resources**, and upload [`aws/cloudformation/prework.yaml`](aws/cloudformation/prework.yaml). Name the stack `btl-prework`.
+
+   ![Create the pre-work stack in the CloudFormation console: Create stack, Upload a template file, choose prework.yaml](architecture/cloudformation-create-stack.gif)
+
 2. Parameters:
    - **DataBaseUrl**: leave the default. It points to the lab's public data files, `s3://sfquickstarts/vhol_snow_aws_workshop/lakehouse/`.
    - **Turn on S3 Tables integration with AWS analytics services?**: `enable`, or `already enabled` if **S3** → **Table buckets** already shows it as enabled in this Region.
@@ -187,7 +190,7 @@ mcp/                             CloudShell scripts: put_secret.sh (Secrets Mana
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
 tools/                           Generators for the notebook, the SQL walkthrough and the stack's embedded Athena script
-architecture/                    Interactive diagram + README image, layered version for the deck, Snowsight Git workspace GIF
+architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation and Snowsight Git workspace GIFs
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
 ```
