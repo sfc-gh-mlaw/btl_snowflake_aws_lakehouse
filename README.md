@@ -383,6 +383,21 @@ FROM "s3tablescatalog/<s3tables_bucket>"."coffeerus_gold"."gold_sales_by_origin_
 WHERE season = 'Summer' GROUP BY origin ORDER BY net_revenue DESC;
 ```
 
+**What you'll see in Athena.** In the **Data** panel, catalog `s3tablescatalog/<s3tables_bucket>` and database `coffeerus_gold` list the two tables Snowflake wrote, `fact_bean_sales` and `gold_sales_by_origin_season`. The query returns 8 rows, the same numbers Snowflake returned:
+
+| # | origin | net_revenue | units_sold |
+|---|---|---|---|
+| 1 | Jamaica | 15392.22 | 1049 |
+| 2 | Brazil | 14257.84 | 870 |
+| 3 | Colombia | 10808.05 | 735 |
+| 4 | Ethiopia | 8438.67 | 761 |
+| 5 | Yemen | 8342.92 | 901 |
+| 6 | Guatemala | 8306.64 | 686 |
+| 7 | Hawaii | 7345.92 | 783 |
+| 8 | Kenya | 6261.51 | 478 |
+
+Total: **79,153.77** net revenue and **6,263** units, the golden answer.
+
 ### Step 6: Consistency check (required)
 
 Create `FACT_BEAN_SALES_V`, `BTL_SALES_SV` and `BTL_LAKEHOUSE_AGENT` from [`phase_5_semantic_agent.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_5_semantic_agent.md). Ask the agent **"What were Summer net revenue and units sold by bean origin?"** and compare with:

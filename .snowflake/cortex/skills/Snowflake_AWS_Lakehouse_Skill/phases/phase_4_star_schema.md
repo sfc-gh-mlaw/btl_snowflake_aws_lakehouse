@@ -166,7 +166,20 @@ FROM "s3tablescatalog/<s3tables_bucket>"."coffeerus_gold"."gold_sales_by_origin_
 WHERE season = 'Summer' GROUP BY origin ORDER BY net_revenue DESC;
 ```
 
-**Expected**: the same 8 rows, with Jamaica, Brazil and Colombia at the top.
+**Expected**: the same 8 rows Snowflake returned. The **Data** panel lists `fact_bean_sales` and `gold_sales_by_origin_season` under `coffeerus_gold`.
+
+| # | origin | net_revenue | units_sold |
+|---|---|---|---|
+| 1 | Jamaica | 15392.22 | 1049 |
+| 2 | Brazil | 14257.84 | 870 |
+| 3 | Colombia | 10808.05 | 735 |
+| 4 | Ethiopia | 8438.67 | 761 |
+| 5 | Yemen | 8342.92 | 901 |
+| 6 | Guatemala | 8306.64 | 686 |
+| 7 | Hawaii | 7345.92 | 783 |
+| 8 | Kenya | 6261.51 | 478 |
+
+Total 79,153.77 / 6,263.
 
 > ⚠️ If `s3tablescatalog` isn't listed, the stack was deployed with **Turn on S3 Tables integration** = `already enabled`, but the account never actually turned it on. Open **S3** → **Table buckets** → **Enable integration**, then refresh Athena. If you're short on time, skip this check: it doesn't affect Snowflake.
 
