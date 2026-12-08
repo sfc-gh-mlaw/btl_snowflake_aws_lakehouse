@@ -3,6 +3,8 @@
 <!--
 GO-PUBLIC CHECKLIST (hidden comment, not shown on GitHub). The repo is public; Step 1 Option A
 (Workspace from Git with BTL_GIT_API) was confirmed working. Still open:
+0. The skill moved to .snowflake/cortex/skills/ so a Git workspace includes it. In the workspace, pull,
+   open CoCo there and type / : Snowflake_AWS_Lakehouse_Skill should be listed. If not, Step 2 needs the upload route.
 1. In CoCo in Snowsight, ask it to `git clone` this repo. The 403 in the Step 1 note comes from the
    Snowsight CoCo sandbox blocking github.com, not from the repo being private, so expect it to stay.
    Only if the clone now succeeds, delete the "Running CoCo in Snowsight?" note and the GIF caption.
@@ -157,14 +159,19 @@ git clone https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git
 
 **Option C: Download a ZIP** from the green **Code** button, unzip it, and upload the files to your workspace.
 
-### Step 2: Upload the Skill to CoCo
+### Step 2: Load the Skill in CoCo
 
-**Snowsight**:
-1. Open **Snowsight** and navigate to **Cortex Code (CoCo)**
-2. Click **+** → **Upload Skill**
-3. Select the `Snowflake_AWS_Lakehouse_Skill` folder from this repo
+**Snowsight, workspace from Git (Option A)**: the skill is already in your workspace, at `.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/`. That's the folder CoCo in Snowsight reads personal skills from, so there's nothing to upload.
+1. Open the workspace you created in Step 1, then open **Cortex Code (CoCo)** from that workspace. Personal skills work only in the workspace that holds them.
+2. Type **/** in the message box and check that `Snowflake_AWS_Lakehouse_Skill` is listed.
 
-**CoCo Desktop / CLI**: copy or symlink `Snowflake_AWS_Lakehouse_Skill` into your skills directory (for example `~/.snowflake/cortex/skills/`), then start a new session.
+**Snowsight, from a ZIP (Option C)**: in your workspace, select **Upload Skill Folder(s)** and choose `.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill` from the unzipped repo. On a Mac, press **Cmd+Shift+.** in the file picker to show the hidden `.snowflake` folder. Then open CoCo from that workspace and check **/** as above.
+
+**CoCo Desktop / CLI (Option B)**: copy or symlink the skill into your skills directory, then start a new session:
+
+```bash
+ln -s "$PWD/btl_snowflake_aws_lakehouse/.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill" ~/.snowflake/cortex/skills/
+```
 
 ### Step 3: Start the Lab
 
@@ -191,7 +198,7 @@ Type **"better together lakehouse"** in CoCo, paste your `CoCoLabValues`, and sa
 ## Repo Layout
 
 ```
-Snowflake_AWS_Lakehouse_Skill/   CoCo skill: SKILL.md (execution contract) + phases/0-8
+.snowflake/cortex/skills/        CoCo skill Snowflake_AWS_Lakehouse_Skill: SKILL.md (execution contract) + phases/0-8
 DataFiles/                       5 CoffeeRUs CSVs (1,000 rows each)
 aws/                             Pre-work CloudFormation stack, Athena load script, trust policy template
 mcp/                             CloudShell scripts: put_secret.sh (Secrets Manager), agentcore/ (Gateway)
@@ -207,7 +214,7 @@ extras/                          Optional follow-ons after the lab
 
 ## Manual Walkthrough
 
-If you prefer to run the lab in a Snowsight SQL worksheet, the key steps are below. Replace each `<placeholder>` with the value from your `CoCoLabValues`. Every SQL block, in order, is in [`sql/manual_walkthrough.sql`](sql/manual_walkthrough.sql), and the phase files in `Snowflake_AWS_Lakehouse_Skill/phases/` explain each one.
+If you prefer to run the lab in a Snowsight SQL worksheet, the key steps are below. Replace each `<placeholder>` with the value from your `CoCoLabValues`. Every SQL block, in order, is in [`sql/manual_walkthrough.sql`](sql/manual_walkthrough.sql), and the phase files in `.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/` explain each one.
 
 ### Step 1: Integrations and external volume
 
@@ -299,7 +306,7 @@ CREATE SCHEMA IF NOT EXISTS BTL_GOLD_CLD."coffeerus_gold";   -- creates the name
 
 ### Step 5: Star schema as Iceberg
 
-Run the two blocks of [`phase_4_star_schema.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md):
+Run the two blocks of [`phase_4_star_schema.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md):
 - **Dims:** `DIM_COFFEE` (178 rows), `DIM_CUSTOMER` (6), `DIM_DATE` (31) in `BTL_LAKEHOUSE.CURATED`, as `CREATE OR REPLACE ICEBERG TABLE ... CATALOG = 'SNOWFLAKE' EXTERNAL_VOLUME = 'BTL_EXT_VOL' BASE_LOCATION = 'managed/<table>' AS SELECT ...`
 - **Fact + gold:** `fact_bean_sales` (1,000) and `gold_sales_by_origin_season` (32) in `BTL_GOLD_CLD."coffeerus_gold"`, with `CREATE ICEBERG TABLE (...)` then `INSERT`. CTAS isn't supported for S3 Tables.
 
@@ -313,7 +320,7 @@ WHERE season = 'Summer' GROUP BY origin ORDER BY net_revenue DESC;
 
 ### Step 6: Consistency check (required)
 
-Create `FACT_BEAN_SALES_V`, `BTL_SALES_SV` and `BTL_LAKEHOUSE_AGENT` from [`phase_5_semantic_agent.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_5_semantic_agent.md). Ask the agent **"What were Summer net revenue and units sold by bean origin?"** and compare with:
+Create `FACT_BEAN_SALES_V`, `BTL_SALES_SV` and `BTL_LAKEHOUSE_AGENT` from [`phase_5_semantic_agent.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_5_semantic_agent.md). Ask the agent **"What were Summer net revenue and units sold by bean origin?"** and compare with:
 
 ```sql
 SELECT "coffee_bean_origin" AS origin, ROUND(SUM("net_revenue"), 2) AS net_revenue, SUM("units_sold") AS units_sold
@@ -326,7 +333,7 @@ GROUP BY origin ORDER BY net_revenue DESC;
 
 ### Step 7: Ask from AWS over MCP
 
-Create the MCP server and `BTL_MCP_ROLE` from [`phase_6_mcp.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_6_mcp.md). The server exposes one tool, the agent, so AWS clients answer through the semantic view and can't run raw SQL:
+Create the MCP server and `BTL_MCP_ROLE` from [`phase_6_mcp.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_6_mcp.md). The server exposes one tool, the agent, so AWS clients answer through the semantic view and can't run raw SQL:
 
 ```sql
 CREATE OR REPLACE MCP SERVER BTL_LAKEHOUSE.CURATED.BTL_LAKEHOUSE_MCP
@@ -346,7 +353,7 @@ Then follow one branch of the phase file:
 
 ### Cleanup
 
-See [`phase_8_cleanup.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.md). In short: drop the MCP server, the Phase 6 integration or service user, and `BTL_MCP_ROLE`; drop the agent and semantic view; set `PURGE_ON_DROP_TABLE = TRUE` on `BTL_GOLD_CLD` and drop its tables, schema and database; drop `BTL_LAKEHOUSE` and `BTL_RAW_CLD`; drop both catalog integrations, the external volume and the warehouse. Then delete the Quick connector or the AgentCore gateway, and the `btl-prework` stack. The stack empties its buckets first; its two secrets are deleted immediately, with no recovery window.
+See [`phase_8_cleanup.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.md). In short: drop the MCP server, the Phase 6 integration or service user, and `BTL_MCP_ROLE`; drop the agent and semantic view; set `PURGE_ON_DROP_TABLE = TRUE` on `BTL_GOLD_CLD` and drop its tables, schema and database; drop `BTL_LAKEHOUSE` and `BTL_RAW_CLD`; drop both catalog integrations, the external volume and the warehouse. Then delete the Quick connector or the AgentCore gateway, and the `btl-prework` stack. The stack empties its buckets first; its two secrets are deleted immediately, with no recovery window.
 
 ---
 

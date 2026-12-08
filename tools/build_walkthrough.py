@@ -1,6 +1,6 @@
 """Build sql/manual_walkthrough.sql from the lab phase files.
 
-Every ```sql block in Snowflake_AWS_Lakehouse_Skill/phases/phase_[1-8]_*.md, in order.
+Every ```sql block in .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_[1-8]_*.md, in order.
 Re-run after editing any phase file:
 
     python3 tools/build_walkthrough.py
@@ -9,12 +9,12 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PHASES = ROOT / "Snowflake_AWS_Lakehouse_Skill" / "phases"
+PHASES = ROOT / ".snowflake" / "cortex" / "skills" / "Snowflake_AWS_Lakehouse_Skill" / "phases"
 OUT = ROOT / "sql" / "manual_walkthrough.sql"
 
 HEADER = """-- ============================================================
 -- Snowflake x AWS Better Together for Lakehouse: manual walkthrough
--- GENERATED from Snowflake_AWS_Lakehouse_Skill/phases/*.md by tools/build_walkthrough.py. Don't edit by hand.
+-- GENERATED from .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/*.md by tools/build_walkthrough.py. Don't edit by hand.
 -- Run in a Snowsight SQL worksheet as ACCOUNTADMIN, one block at a time, in order.
 -- Replace every <placeholder> with the value from the stack output CoCoLabValues:
 --   <aws_account_id> <aws_region> <s3_bucket> <s3tables_bucket> <iam_role_name>

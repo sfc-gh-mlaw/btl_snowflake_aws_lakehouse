@@ -1,7 +1,7 @@
 """Build notebooks/btl_lakehouse_manual.ipynb from the lab phase files.
 
 The notebook is the no-CoCo path through the lab. Its SQL comes verbatim from
-Snowflake_AWS_Lakehouse_Skill/phases/*.md, so the two can't drift: re-run this
+.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/*.md, so the two can't drift: re-run this
 script after editing any phase file.
 
     python3 tools/build_notebook.py
@@ -18,7 +18,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PHASES = ROOT / "Snowflake_AWS_Lakehouse_Skill" / "phases"
+PHASES = ROOT / ".snowflake" / "cortex" / "skills" / "Snowflake_AWS_Lakehouse_Skill" / "phases"
 OUT = ROOT / "notebooks" / "btl_lakehouse_manual.ipynb"
 
 SQL_BLOCK = re.compile(r"^[ \t]*```sql\n(.*?)^[ \t]*```", re.S | re.M)

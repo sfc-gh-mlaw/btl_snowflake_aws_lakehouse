@@ -1,6 +1,6 @@
 -- ============================================================
 -- Snowflake x AWS Better Together for Lakehouse: manual walkthrough
--- GENERATED from Snowflake_AWS_Lakehouse_Skill/phases/*.md by tools/build_walkthrough.py. Don't edit by hand.
+-- GENERATED from .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/*.md by tools/build_walkthrough.py. Don't edit by hand.
 -- Run in a Snowsight SQL worksheet as ACCOUNTADMIN, one block at a time, in order.
 -- Replace every <placeholder> with the value from the stack output CoCoLabValues:
 --   <aws_account_id> <aws_region> <s3_bucket> <s3tables_bucket> <iam_role_name>
@@ -12,7 +12,7 @@
 
 -- ============================================================
 -- Phase 1: Connect Snowflake to AWS (3-11 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_1_connect.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_1_connect.md
 -- ============================================================
 
 -- [Phase 1 · block 1 · 📖 Three connections, one trust policy]
@@ -83,7 +83,7 @@ SELECT SYSTEM$VERIFY_EXTERNAL_VOLUME('BTL_EXT_VOL')          AS ext_vol_check;
 
 -- ============================================================
 -- Phase 2: Read AWS Glue Iceberg in place (11-16 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_2_read_glue.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_2_read_glue.md
 -- ============================================================
 
 -- [Phase 2 · block 1 · 📖 What is a catalog-linked database?]
@@ -123,7 +123,7 @@ GROUP BY origin ORDER BY net_revenue DESC;
 
 -- ============================================================
 -- Phase 3: Connect Amazon S3 Tables for writing (16-18 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_3_write_s3tables.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_3_write_s3tables.md
 -- ============================================================
 
 -- [Phase 3 · block 1 · 📖 A writable catalog-linked database]
@@ -144,7 +144,7 @@ SELECT SYSTEM$CATALOG_LINK_STATUS('BTL_GOLD_CLD') AS link_status;
 
 -- ============================================================
 -- Phase 4: Star schema as Iceberg, in two homes (18-27 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md
 -- ============================================================
 
 -- [Phase 4 · block 1 · 📖 The model]
@@ -245,7 +245,7 @@ WHERE season = 'Summer' GROUP BY origin ORDER BY net_revenue DESC;
 
 -- ============================================================
 -- Phase 5: Semantic view + Cortex Agent: the agent must match the SQL (27-34 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_5_semantic_agent.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_5_semantic_agent.md
 -- ============================================================
 
 -- [Phase 5 · block 1 · 📖 Why AI needs a semantic view]
@@ -370,7 +370,7 @@ ORDER BY net_revenue DESC;
 
 -- ============================================================
 -- Phase 6: Act from AWS through a Snowflake-managed MCP server (34-43 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_6_mcp.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_6_mcp.md
 -- ============================================================
 
 -- [Phase 6 · block 1 · 📖 One governed tool for every AWS agent]
@@ -497,12 +497,12 @@ ORDER BY start_time DESC LIMIT 10;
 
 -- ============================================================
 -- Phase 7: Recap (43-45 min)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_7_recap.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_7_recap.md
 -- ============================================================
 
 -- ============================================================
 -- Phase 8: Cleanup (after the session)
--- Source: Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.md
+-- Source: .snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.md
 -- ============================================================
 
 -- [Phase 8 · block 1 · 📖 Why the order matters]
