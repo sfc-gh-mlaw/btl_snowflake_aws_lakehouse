@@ -323,6 +323,54 @@ CREATE SCHEMA IF NOT EXISTS BTL_GOLD_CLD."coffeerus_gold";   -- creates the name
 
 ### Step 5: Star schema as Iceberg
 
+The star schema lives in two Iceberg homes. The three `DIM_*` tables are Snowflake-managed Iceberg in `s3://<s3_bucket>/iceberg/managed/`, with Snowflake Horizon as the catalog. `fact_bean_sales` and `gold_sales_by_origin_season` are in Amazon S3 Tables, namespace `coffeerus_gold`.
+
+```mermaid
+erDiagram
+    DIM_COFFEE ||--o{ fact_bean_sales : "coffee_key"
+    DIM_CUSTOMER ||--o{ fact_bean_sales : "age_group"
+    DIM_DATE ||--o{ fact_bean_sales : "date_key = transaction_date"
+    fact_bean_sales ||--o{ gold_sales_by_origin_season : "aggregated by origin, season"
+
+    DIM_COFFEE {
+        int coffee_key PK
+        string bean_type
+        string origin
+        string roast_level
+        string origin_region
+    }
+    DIM_CUSTOMER {
+        string age_group PK
+        string life_stage
+    }
+    DIM_DATE {
+        date date_key PK
+        int year
+        string month_name
+        string day_name
+        boolean is_weekend
+    }
+    fact_bean_sales {
+        string transaction_id
+        date transaction_date FK
+        int coffee_key FK
+        string age_group FK
+        string season
+        string sales_channel
+        int units_sold
+        number gross_revenue
+        number net_revenue
+    }
+    gold_sales_by_origin_season {
+        string origin
+        string origin_region
+        string season
+        int transactions
+        int units_sold
+        number net_revenue
+    }
+```
+
 Run the two blocks of [`phase_4_star_schema.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_4_star_schema.md):
 - **Dims:** `DIM_COFFEE` (178 rows), `DIM_CUSTOMER` (6), `DIM_DATE` (31) in `BTL_LAKEHOUSE.CURATED`, as `CREATE OR REPLACE ICEBERG TABLE ... CATALOG = 'SNOWFLAKE' EXTERNAL_VOLUME = 'BTL_EXT_VOL' BASE_LOCATION = 'managed/<table>' AS SELECT ...`
 - **Fact + gold:** `fact_bean_sales` (1,000) and `gold_sales_by_origin_season` (32) in `BTL_GOLD_CLD."coffeerus_gold"`, with `CREATE ICEBERG TABLE (...)` then `INSERT`. CTAS isn't supported for S3 Tables.
