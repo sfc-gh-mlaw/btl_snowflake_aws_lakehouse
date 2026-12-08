@@ -205,7 +205,7 @@ mcp/                             CloudShell scripts: put_secret.sh (Secrets Mana
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
 tools/                           Generators for the notebook, the SQL walkthrough and the stack's embedded Athena script
-architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena and agent (CoWork) check screenshots
+architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena, agent (CoWork) and CloudShell screenshots
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
 ```
@@ -435,6 +435,11 @@ CREATE OR REPLACE MCP SERVER BTL_LAKEHOUSE.CURATED.BTL_LAKEHOUSE_MCP
 
 Then follow one branch of the phase file:
 - **AWS Quick:** OAuth integration `BTL_QUICK_OAUTH` and an MCP action connector in Quick. The client ID and secret go into the `btl-lakehouse/quick-oauth` secret.
+
+  In CloudShell, from the `mcp/` folder, `bash put_secret.sh quick` asks for the client ID and the client secret without `+`. It doesn't echo the secret, and stores both in `btl-lakehouse/quick-oauth`:
+
+  ![CloudShell: bash put_secret.sh quick prompts for the BTL_QUICK_OAUTH client ID and secret, then prints Stored in Secrets Manager: btl-lakehouse/quick-oauth](architecture/cloudshell-put-secret.png)
+
 - **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 1-day programmatic access token, stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
 
 ### Cleanup
