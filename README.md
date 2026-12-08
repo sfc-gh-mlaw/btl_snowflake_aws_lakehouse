@@ -205,7 +205,7 @@ mcp/                             CloudShell scripts: put_secret.sh (Secrets Mana
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
 tools/                           Generators for the notebook, the SQL walkthrough and the stack's embedded Athena script
-architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena and agent check screenshots
+architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena and agent (CoWork) check screenshots
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
 ```
@@ -413,9 +413,9 @@ GROUP BY origin ORDER BY net_revenue DESC;
 
 **Pass** only if all 8 origins match exactly. Summer total 79,153.77 / 6,263.
 
-**What you'll see in Snowsight.** Go to **AI** » **Agent Studio** » **CoffeeRUs Lakehouse Analyst** (`BTL_LAKEHOUSE_AGENT`), open the **Preview** tab and ask the golden question. The agent answers through the semantic view with a table by origin and the totals, **$79,153.77** and **6,263** units, the same as the SQL above. The inspector on the right shows the thread, its tool calls and token usage.
+**What you'll see in Snowsight.** Go to **AI** » **Agent Studio** » **CoffeeRUs Lakehouse Analyst** (`BTL_LAKEHOUSE_AGENT`) and ask the golden question on the **Preview** tab, or select **Preview in Snowflake CoWork** to chat with the agent there. It answers through the semantic view (*Ran 1 query · 1 verified query*: the golden verified query) with a table of all 8 origins and the totals, **$79,153.77** and **6,263** units, the same as the SQL above.
 
-![Agent Studio Preview for BTL_LAKEHOUSE_AGENT: the golden question answered with a table by origin, total Summer net revenue $79,153.77 and 6,263 units](architecture/agent-check.png)
+![The CoffeeRUs Lakehouse Analyst in Snowflake CoWork answering the golden question: 1 verified query, a table of 8 origins with Jamaica 15,392.22 / 1049 at the top, total Summer net revenue $79,153.77 and 6,263 units](architecture/agent-cowork-check.png)
 
 ### Step 7: Ask from AWS over MCP
 
