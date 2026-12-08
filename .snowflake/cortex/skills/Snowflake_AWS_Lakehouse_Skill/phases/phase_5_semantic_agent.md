@@ -153,7 +153,7 @@ WHERE c.value:type::STRING IN ('text', 'tool_use', 'tool_result');
 
 CoCo presents the agent's `text` answer. The `tool_result` row holds the agent's full result set, one `[origin, net revenue, units]` row per origin, and the pass gate compares against it. If there are no rows, CoCo shows `run.resp`, including any `warnings`.
 
-**Optional**: in Snowsight → **AI & ML** → **Agents** → **CoffeeRUs Lakehouse Analyst**, ask the same question in the playground.
+**Optional**: in Snowsight → **AI** → **Agent Studio** → **CoffeeRUs Lakehouse Analyst**, ask the same question in the playground.
 
 > 💡 **Checkpoint** — Is the agent's answer on screen? Say **"go"** to run the pass gate.
 
