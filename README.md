@@ -17,7 +17,7 @@ upload the new ones there too. The Athena script is embedded in prework.yaml by 
 
 ## Overview
 
-> AI is only as useful as the data it can access. This year, AWS launched Open Data Interoperability, a new category within the AWS Data Competency, that recognizes software and solutions that keep a customer's data open, portable, and usable in place. That means one open copy in formats like Apache Iceberg™, reachable by any compatible engine or AI agent, and governed wherever it's used, with no lock-in. Snowflake is among the AWS partners whose input helped build this category, contributing to how customers find Data Competency Partners that deliver on these principles.
+> AI is only as useful as the data it can access. AWS launched Open Data Interoperability in 2026, a new category within the AWS Data Competency, that recognizes software and solutions that keep a customer's data open, portable, and usable in place. That means one open copy in formats like Apache Iceberg™, reachable by any compatible engine or AI agent, and governed wherever it's used, with no lock-in. Snowflake is among the AWS partners whose input helped build this category, contributing to how customers find Data Competency Partners that deliver on these principles.
 >
 > — [Snowflake and AWS: Building the Agentic Enterprise](https://www.snowflake.com/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise/), Snowflake blog, December 2026
 
@@ -38,7 +38,7 @@ This lab puts that definition into practice. In 45 minutes you build each part o
 | **No moving or duplicating data** | Snowflake reads the Glue tables in place through a catalog-linked database: nothing is loaded or copied (Phase 2) |
 | **Multiple engines on a single shared copy** | Snowflake writes a star schema back as Iceberg, and Athena queries the same S3 Tables tables Snowflake just wrote (Phases 3–4) |
 | **Governed, consistent answers** | A semantic view and a Cortex Agent must return exactly the same answer as plain SQL over the raw Glue layer, to the cent (Phase 5) |
-| **AI agents on the same data** | AWS Quick or Amazon Bedrock AgentCore asks the same question through a Snowflake-managed MCP server, under one least-privilege role (Phase 6) |
+| **AI agents on the same data** | AWS Quick or Amazon Bedrock AgentCore asks the same question through a Snowflake-managed MCP server, under one least-privilege role (Advanced/Optional Phase 6) |
 
 ### The problem it solves
 
@@ -98,7 +98,7 @@ Once it passes, try these follow-ups. The expected values come from plain SQL ov
 
 This lab is designed to be delivered through **[Cortex Code (CoCo)](https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code)**. CoCo explains every concept before executing SQL, pauses for your acknowledgement at each step, and guides you through the AWS console steps. Nothing executes without a "go".
 
-### Step 0: Deploy the Pre-work Stack (before the session, ~10 min)
+## Step 0: Deploy the Pre-work Stack (before the session, ~10 min)
 
 1. In the AWS console, open **CloudFormation** → **Create stack** → **With new resources**, and upload [`aws/cloudformation/prework.yaml`](aws/cloudformation/prework.yaml). Name the stack `btl-prework`.
 
@@ -107,7 +107,10 @@ This lab is designed to be delivered through **[Cortex Code (CoCo)](https://docs
 2. Parameters:
    - **DataBaseUrl**: leave the default. It points to the lab's public data files, `s3://sfquickstarts/vhol_snow_aws_workshop/lakehouse/`.
    - **Turn on S3 Tables integration with AWS analytics services?**: `enable`, or `already enabled` if **S3** → **Table buckets** already shows it as enabled in this Region.
-3. Acknowledge IAM resource creation and create the stack. When it shows `CREATE_COMPLETE`, keep its **Outputs** tab open: you'll paste **`CoCoLabValues`** into CoCo, and **`RawRowCounts`** should show `1000` for each of the 5 tables.
+     
+3. Acknowledge IAM resource creation and create the stack.
+
+ When it shows `CREATE_COMPLETE`, keep its **Outputs** tab open: you'll paste **`CoCoLabValues`** into CoCo, and **`RawRowCounts`** should show `1000` for each of the 5 tables.
 
 The stack creates the S3 bucket, copies in the 5 CoffeeRUs CSVs, and turns them into 5 Iceberg tables in the Glue database `coffeerus_raw` with Athena. It also creates the S3 table bucket, an Athena workgroup, the IAM roles, and two AWS Secrets Manager secrets that Phase 6 fills in.
 
@@ -115,7 +118,8 @@ The stack creates the S3 bucket, copies in the 5 CoffeeRUs CSVs, and turns them 
 1. Upload each CSV from `DataFiles/` (or from the public bucket above) to `s3://<S3Bucket>/raw/<file name without .csv>/`, using the stack output `S3Bucket`.
 2. In **Athena**, workgroup `btl-lakehouse`, run [`aws/athena_load_raw_iceberg.sql`](aws/athena_load_raw_iceberg.sql) one statement at a time, with `<s3_bucket>` replaced. The last query shows 1,000 rows for each table.
 
-### Step 1: Clone or Download This Repo
+
+## Step 1: Clone or Download This Repo
 
 > **Running CoCo in Snowsight?** Don't ask CoCo to `git clone` the repo. The CoCo sandbox in Snowsight blocks outbound connections to github.com, so the clone fails with `403 egress to this host is not allowed`. Use one of the options below instead.
 
@@ -149,7 +153,8 @@ git clone https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git
 
 **Option C: Download a ZIP** from the green **Code** button, unzip it, and upload the files to your workspace.
 
-### Step 2: Upload the Skill to CoCo
+
+## Step 2: Upload the Skill to CoCo
 
 **Snowsight**:
 1. Open **Snowsight** and navigate to **Cortex Code (CoCo)**
@@ -158,7 +163,8 @@ git clone https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git
 
 **CoCo Desktop / CLI**: copy or symlink `Snowflake_AWS_Lakehouse_Skill` into your skills directory (for example `~/.snowflake/cortex/skills/`), then start a new session.
 
-### Step 3: Start the Lab
+
+## Step 3: Start the Lab
 
 Type **"better together lakehouse"** in CoCo, paste your `CoCoLabValues`, and say **"go"** to begin.
 
@@ -176,7 +182,8 @@ Type **"better together lakehouse"** in CoCo, paste your `CoCoLabValues`, and sa
 
 **Total time: 45 minutes**, plus about 10 minutes of pre-work. Running late? Say **"catch up"** and CoCo runs the current phase's SQL in one turn.
 
-**No CoCo?** Upload [`notebooks/btl_lakehouse_manual.ipynb`](notebooks/btl_lakehouse_manual.ipynb) to a Snowsight Workspace, paste your `CoCoLabValues` into its setup cell and run the cells in order, or use the [Manual Walkthrough](#manual-walkthrough) below.
+
+**No CoCo or prefer to do this step-by-step?** Upload [`notebooks/btl_lakehouse_manual.ipynb`](notebooks/btl_lakehouse_manual.ipynb) to a Snowsight Workspace, paste your `CoCoLabValues` into its setup cell and run the cells in order, or use the [Manual Walkthrough](#manual-walkthrough) below.
 
 ---
 
