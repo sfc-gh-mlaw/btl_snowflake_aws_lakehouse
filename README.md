@@ -17,6 +17,27 @@ upload the new ones there too. The Athena script is embedded in prework.yaml by 
 
 ## Overview
 
+### Snowflake and AWS: Better Together
+
+Snowflake and AWS share a goal: customer data that stays open, governed and usable in place by any engine or AI agent. [At re:Invent 2026](https://www.snowflake.com/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise/):
+
+- Snowflake won numerous AWS Partner Awards, including **Data Technology Partner of the Year - Global** (formerly Data and Analytics) for the **fourth consecutive year**.
+- Snowflake is recognized among the partners in the new [**Open Data Interoperability** category](https://aws.amazon.com/blogs/apn/new-categories-and-benefits-for-aws-data-competency-partners/) within the AWS Data Competency Program. AWS describes the category as solutions that *"keep customer data open and under customer control, letting multiple analytics engines and AI agents work on a single shared copy, without moving or duplicating data."*
+
+### What this lab shows
+
+This lab puts that definition into practice. In 45 minutes you build each part of it yourself, on one copy of the data in your own AWS account:
+
+| Open Data Interoperability means… | In this lab |
+|---|---|
+| **Open data under customer control** | The CoffeeRUs data lives as Apache Iceberg in your S3 bucket and your S3 table bucket, catalogued by AWS Glue and Amazon S3 Tables (pre-work, Phase 1) |
+| **No moving or duplicating data** | Snowflake reads the Glue tables in place through a catalog-linked database: nothing is loaded or copied (Phase 2) |
+| **Multiple engines on a single shared copy** | Snowflake writes a star schema back as Iceberg, and Athena queries the same S3 Tables tables Snowflake just wrote (Phases 3–4) |
+| **Governed, consistent answers** | A semantic view and a Cortex Agent must return exactly the same answer as plain SQL over the raw Glue layer, to the cent (Phase 5) |
+| **AI agents on the same data** | Amazon Quick or Amazon Bedrock AgentCore asks the same question through a Snowflake-managed MCP server, under one least-privilege role (Phase 6) |
+
+### The problem it solves
+
 Most AWS customers keep the same data in several places: files in S3 for Athena, an extract for SageMaker, a copy loaded into the warehouse. Every copy needs a pipeline and its own permissions, the numbers drift, and AI agents work from whichever copy they were given. Apache Iceberg on Amazon S3, catalogued by **AWS Glue** and **Amazon S3 Tables** and federated into **Snowflake Horizon Catalog**, gives one copy of the data that every engine can read and write.
 
 In this 45-minute hands-on lab, a CloudFormation stack prepares the CoffeeRUs dataset as Iceberg tables in Glue before the session. Snowflake reads them zero-copy through a catalog-linked database, and writes a star schema back as **Snowflake-managed Iceberg in your own bucket** and as **Iceberg tables in Amazon S3 Tables**, which Athena queries immediately. A semantic view and Cortex Agent must then return the same answer as plain SQL. Finally, **Amazon Quick** or **Amazon Bedrock AgentCore** asks the same question through a **Snowflake-managed MCP server**.
@@ -332,6 +353,8 @@ See [`phase_8_cleanup.md`](Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.
 
 ## Resources
 
+- [Snowflake and AWS: Building the Agentic Enterprise (re:Invent 2026)](https://www.snowflake.com/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise/)
+- [New categories and benefits for AWS Data Competency Partners](https://aws.amazon.com/blogs/apn/new-categories-and-benefits-for-aws-data-competency-partners/)
 - [Configure a catalog integration for AWS Glue Iceberg REST](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-glue)
 - [Configure a catalog integration for Amazon S3 Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg-configure-catalog-integration-rest-s3tables)
 - [CREATE DATABASE (catalog-linked)](https://docs.snowflake.com/en/sql-reference/sql/create-database-catalog-linked)
