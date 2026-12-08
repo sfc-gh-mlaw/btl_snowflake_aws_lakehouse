@@ -15,7 +15,7 @@
 | Fact + gold | `fact_bean_sales`, `gold_sales_by_origin_season` | Amazon S3 Tables | Amazon S3 Tables |
 | AI | `BTL_SALES_SV`, `BTL_LAKEHOUSE_AGENT`, `BTL_LAKEHOUSE_MCP` | Snowflake | Snowflake |
 
-**Same number everywhere**: plain SQL on Glue raw, Athena on S3 Tables, the semantic view, the Cortex Agent, and Amazon Quick or AgentCore over MCP all returned **$79,153.77 / 6,263 units** for Summer.
+**Same number everywhere**: plain SQL on Glue raw, Athena on S3 Tables, the semantic view, the Cortex Agent, and AWS Quick or AgentCore over MCP all returned **$79,153.77 / 6,263 units** for Summer.
 
 **What didn't happen**:
 - no data was loaded into Snowflake storage

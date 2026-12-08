@@ -70,7 +70,7 @@ If Phase 6 branch A changed your `DEFAULT_ROLE`, CoCo restores the value it reco
 
 ## ⏸ STOP — AWS cleanup (~5 min)
 
-1. **Branch A only**: in Amazon Quick → **Connectors**, delete the `CoffeeRUs Lakehouse` connector.
+1. **Branch A only**: in AWS Quick → **Connectors**, delete the `CoffeeRUs Lakehouse` connector.
 2. **Branch B only**: in CloudShell:
    ```bash
    GW=$(aws bedrock-agentcore-control list-gateways --query "items[?name=='btl-lakehouse-gateway'].gatewayId" --output text)

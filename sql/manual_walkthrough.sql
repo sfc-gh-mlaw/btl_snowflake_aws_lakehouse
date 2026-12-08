@@ -423,7 +423,7 @@ CREATE SECURITY INTEGRATION IF NOT EXISTS BTL_QUICK_OAUTH
   OAUTH_ISSUE_REFRESH_TOKENS = TRUE
   OAUTH_REFRESH_TOKEN_VALIDITY = 86400
   PRE_AUTHORIZED_ROLES_LIST = ('BTL_MCP_ROLE')
-  COMMENT = 'Better Together Lakehouse: Amazon Quick MCP connector';
+  COMMENT = 'Better Together Lakehouse: AWS Quick MCP connector';
 
 SET btl_me = CURRENT_USER();
 GRANT ROLE BTL_MCP_ROLE TO USER IDENTIFIER($btl_me);
@@ -439,7 +439,7 @@ SELECT PARSE_JSON(SYSTEM$SHOW_OAUTH_CLIENT_SECRETS('BTL_QUICK_OAUTH')):OAUTH_CLI
 -- [Phase 6 · block 5 · Network policy (branch A, only if the pre-flight found an account network policy)]
 CREATE NETWORK RULE IF NOT EXISTS BTL_LAKEHOUSE.CURATED.BTL_QUICK_RULE
   TYPE = IPV4 MODE = INGRESS VALUE_LIST = ('0.0.0.0/0')
-  COMMENT = 'Better Together Lakehouse: Amazon Quick token traffic, scoped to BTL_QUICK_OAUTH only';
+  COMMENT = 'Better Together Lakehouse: AWS Quick token traffic, scoped to BTL_QUICK_OAUTH only';
 CREATE NETWORK POLICY IF NOT EXISTS BTL_QUICK_NP
   ALLOWED_NETWORK_RULE_LIST = ('BTL_LAKEHOUSE.CURATED.BTL_QUICK_RULE')
   COMMENT = 'Better Together Lakehouse: applies to BTL_QUICK_OAUTH only';

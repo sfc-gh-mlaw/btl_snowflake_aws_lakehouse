@@ -1,6 +1,6 @@
 ---
 name: Snowflake_AWS_Lakehouse_Skill
-description: "Snowflake x AWS Better Together for Lakehouse: a 45-minute, CoCo-guided hands-on lab. Connects Snowflake to AWS Glue and Amazon S3 Tables with catalog integrations and an external volume, reads Glue Iceberg tables zero-copy through a catalog-linked database, connects S3 Tables for writing through a writable catalog-linked database, builds a star schema as Iceberg tables in S3 and S3 Tables, answers the golden question with a semantic view and Cortex Agent, and serves the agent over a managed MCP server to Amazon Quick or Amazon Bedrock AgentCore. Triggers: better together lakehouse, snowflake aws lakehouse lab, snowflake x aws lakehouse, btl lab, aws lakehouse hol."
+description: "Snowflake x AWS Better Together for Lakehouse: a 45-minute, CoCo-guided hands-on lab. Connects Snowflake to AWS Glue and Amazon S3 Tables with catalog integrations and an external volume, reads Glue Iceberg tables zero-copy through a catalog-linked database, connects S3 Tables for writing through a writable catalog-linked database, builds a star schema as Iceberg tables in S3 and S3 Tables, answers the golden question with a semantic view and Cortex Agent, and serves the agent over a managed MCP server to AWS Quick or Amazon Bedrock AgentCore. Triggers: better together lakehouse, snowflake aws lakehouse lab, snowflake x aws lakehouse, btl lab, aws lakehouse hol."
 ---
 
 <!-- ============================================================
@@ -24,7 +24,7 @@ description: "Snowflake x AWS Better Together for Lakehouse: a 45-minute, CoCo-g
 
 # Snowflake x AWS Better Together for Lakehouse
 
-One copy of the data in Amazon S3 as Apache Iceberg. AWS Glue and Amazon S3 Tables catalogue it, Snowflake Horizon Catalog federates it, and every engine (Athena, Snowflake, a Cortex Agent, Amazon Quick, AgentCore) returns the same answer.
+One copy of the data in Amazon S3 as Apache Iceberg. AWS Glue and Amazon S3 Tables catalogue it, Snowflake Horizon Catalog federates it, and every engine (Athena, Snowflake, a Cortex Agent, AWS Quick, AgentCore) returns the same answer.
 
 **The golden question:** *"What were Summer net revenue and units sold by bean origin?"*
 **The answer:** 8 origins, total **$79,153.77** and **6,263** units. Jamaica, Brazil and Colombia are the top three.
@@ -34,7 +34,7 @@ One copy of the data in Amazon S3 as Apache Iceberg. AWS Glue and Amazon S3 Tabl
 - A Snowflake account on AWS with ACCOUNTADMIN, ideally in the same Region as your AWS resources.
 - An AWS account where you can deploy CloudFormation with IAM resources.
 - The pre-work stack `aws/cloudformation/prework.yaml` deployed, with its **Outputs** tab open.
-- For Phase 6, one of: Amazon Quick Enterprise (for the Quick branch) or Amazon Bedrock AgentCore and AWS CloudShell access (for the AgentCore branch).
+- For Phase 6, one of: AWS Quick Enterprise (for the Quick branch) or Amazon Bedrock AgentCore and AWS CloudShell access (for the AgentCore branch).
 
 ## Lab phases (45 minutes)
 
@@ -46,7 +46,7 @@ One copy of the data in Amazon S3 as Apache Iceberg. AWS Glue and Amazon S3 Tabl
 | 3 | `phases/phase_3_write_s3tables.md` | Writable catalog-linked database over S3 Tables; `CREATE SCHEMA` creates the namespace | 16-18 min |
 | 4 | `phases/phase_4_star_schema.md` | Star schema as Iceberg: dims in S3 (Horizon catalog), fact + gold in S3 Tables, Athena check | 18-27 min |
 | 5 | `phases/phase_5_semantic_agent.md` | Semantic view + Cortex Agent: the agent must match the SQL | 27-34 min |
-| 6 | `phases/phase_6_mcp.md` | Managed MCP server, then Amazon Quick **or** AgentCore asks the golden question | 34-43 min |
+| 6 | `phases/phase_6_mcp.md` | Managed MCP server, then AWS Quick **or** AgentCore asks the golden question | 34-43 min |
 | 7 | `phases/phase_7_recap.md` | Recap: one copy, one answer, every engine | 43-45 min |
 | Post-lab | `phases/phase_8_cleanup.md` | Drop the Snowflake objects, delete the stack | after the session |
 

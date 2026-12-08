@@ -15,7 +15,7 @@ In this lab, the data lives **once**, in your S3 account, as **Apache Iceberg**:
 3. **Connect S3 Tables for writing** with a writable catalog-linked database.
 4. **Write back** a star schema as Iceberg: dimensions as Snowflake-managed Iceberg in your bucket, fact and gold tables into Amazon S3 Tables. Athena reads them straight away.
 5. **Answer** the golden question with a semantic view and a Cortex Agent, and prove it matches plain SQL.
-6. **Act** from AWS: Amazon Quick or AgentCore asks the same question through a Snowflake-managed MCP server.
+6. **Act** from AWS: AWS Quick or AgentCore asks the same question through a Snowflake-managed MCP server.
 
 **The golden question**: *"What were Summer net revenue and units sold by bean origin?"*
 

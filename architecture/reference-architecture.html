@@ -7,7 +7,7 @@
 <title>Snowflake x AWS Better Together for Lakehouse: lab blueprint</title>
 <script type="application/json" id="snowflake-report-metadata">
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-08",
  "intent": "Interactive blueprint for the 45-minute hands-on lab 'Snowflake x AWS Better Together for Lakehouse'. View 1 is the challenge (copies everywhere); view 2 builds the lab architecture one phase at a time.",
  "dataSources": [
   {
@@ -207,7 +207,7 @@
     <div class="brandrow" id="brandrow" aria-label="Snowflake, AWS, Apache Iceberg"></div>
     <div>
       <h1><span class="stack">Snowflake x AWS Better Together</span> for Lakehouse</h1>
-      <p class="tagline">45-minute hands-on lab · AWS Glue + Amazon S3 Tables + Apache Iceberg + Snowflake Horizon, Cortex AI and managed MCP for Amazon Quick and AgentCore</p>
+      <p class="tagline">45-minute hands-on lab · AWS Glue + Amazon S3 Tables + Apache Iceberg + Snowflake Horizon, Cortex AI and managed MCP for AWS Quick and AgentCore</p>
     </div>
   </header>
 
@@ -732,12 +732,12 @@
   "overview": {
    "kicker": "Snowflake x AWS Better Together for Lakehouse",
    "title": "One copy in S3, one catalog, every engine",
-   "body": "The data stays in your AWS account as Apache Iceberg, set up by one CloudFormation stack. Snowflake Horizon links to AWS Glue and Amazon S3 Tables, writes a star schema back as Iceberg, adds meaning with a semantic view, and serves a Cortex Agent to Amazon Quick or AgentCore over a managed MCP server. Their credentials live in AWS Secrets Manager.",
+   "body": "The data stays in your AWS account as Apache Iceberg, set up by one CloudFormation stack. Snowflake Horizon links to AWS Glue and Amazon S3 Tables, writes a star schema back as Iceberg, adds meaning with a semantic view, and serves a Cortex Agent to AWS Quick or AgentCore over a managed MCP server. Their credentials live in AWS Secrets Manager.",
    "points": [
     "1-2: connect and read Glue Iceberg in place (no load)",
     "3-4: connect S3 Tables for writing and write the star schema back as Iceberg",
     "5: semantic view + Cortex Agent must match plain SQL",
-    "6: Amazon Quick or AgentCore asks the same question over MCP",
+    "6: AWS Quick or AgentCore asks the same question over MCP",
     "Golden answer: $79,153.77 / 6,263 units (Summer, 8 origins)"
    ]
   },
@@ -906,7 +906,7 @@
     "w": 200,
     "h": 105,
     "icon": "quick",
-    "title": "Amazon Quick",
+    "title": "AWS Quick",
     "sub": "MCP action connector · OAuth",
     "steps": [
      6
@@ -1171,7 +1171,7 @@
     ],
     "detail": {
      "kicker": "Phase 6 · branch A",
-     "body": "Snowflake OAuth for Amazon Quick, pre-authorized for BTL_MCP_ROLE. Quick has no scope field, so the session uses the user's default role, which must be BTL_MCP_ROLE.",
+     "body": "Snowflake OAuth for AWS Quick, pre-authorized for BTL_MCP_ROLE. Quick has no scope field, so the session uses the user's default role, which must be BTL_MCP_ROLE.",
      "points": [
       "Use a client secret without '+': Quick sends it as a space",
       "With an account network policy: attach a policy to this integration only"
@@ -1760,7 +1760,7 @@
     "tag": "ACT",
     "mins": "9 min",
     "title": "Quick or AgentCore over MCP",
-    "text": "A Snowflake-managed MCP server exposes the agent as one tool. Amazon Quick (OAuth) or an AgentCore Gateway (PAT) asks the same question from AWS, with the credential kept in AWS Secrets Manager.",
+    "text": "A Snowflake-managed MCP server exposes the agent as one tool. AWS Quick (OAuth) or an AgentCore Gateway (PAT) asks the same question from AWS, with the credential kept in AWS Secrets Manager.",
     "cue": {
      "where": "Phase 6 · Quick console or CloudShell",
      "show": [
