@@ -325,13 +325,17 @@ The gateway calls Snowflake with a **programmatic access token** for a dedicated
         run_cell(p6[6], "Phase 6 branch B: service user + authentication policy", "p6b_1_agentcore_service_user"),
         show_cell(p6[7], "**Secret, Snowflake SQL**: copy this into a **new notebook cell** wrapped in `run(r\"\"\" ... \"\"\")`, or into a Snowsight SQL worksheet. **Don't paste it into CloudShell.** The token is shown once, so have CloudShell open in another tab, ready for `bash put_secret.sh agentcore`. If the token already exists, use `ALTER USER BTL_AGENTCORE_SVC ROTATE PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT;` instead."),
         md("""
-**CloudShell** (bash only, no SQL here). Get the scripts, then store the PAT and create the gateway:
+**CloudShell** (bash only, no SQL here). Get the scripts, store the PAT, read the gateway role ARN, then create the gateway:
 ```bash
 git clone --depth 1 https://github.com/sfc-gh-mlaw/btl_snowflake_aws_lakehouse.git btl && cd btl/mcp
 bash put_secret.sh agentcore          # paste the PAT (hidden)
-bash agentcore/create_gateway.sh '<mcp_server_url>' '<AgentCoreGatewayRoleArn>'
+ROLE_ARN=$(aws cloudformation describe-stacks --stack-name btl-prework \\
+  --query "Stacks[0].Outputs[?OutputKey=='AgentCoreGatewayRoleArn'].OutputValue" --output text)
+echo "$ROLE_ARN"                      # must be arn:aws:iam::...:role/btl-agentcore-gateway-role-<region>
+bash agentcore/create_gateway.sh '<mcp_server_url>' "$ROLE_ARN"
 python3 agentcore/ask_gateway.py '<gateway_url printed by the script>'
 ```
+`ROLE_ARN` is the stack output `AgentCoreGatewayRoleArn`, **not** the Snowflake IAM role from Phase 0 (`btl-snowflake-lakehouse-role-<region>`). Without it the script stops with a usage error. If `echo` prints `None` or nothing, CloudShell is in a different Region from the stack, or your stack isn't named `btl-prework`.
 If you upload the three files instead of cloning, they land in your home directory: drop the `agentcore/` prefix.
 If any step fails, the script removes what it created, so fix the cause and run it again.
 """),

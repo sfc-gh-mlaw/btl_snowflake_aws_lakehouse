@@ -252,16 +252,27 @@ ALTER USER BTL_AGENTCORE_SVC ADD PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT
    ```bash
    bash put_secret.sh agentcore
    ```
-4. Run, using `mcp_server_url` from the common setup and the stack output `AgentCoreGatewayRoleArn`:
+4. **Get the gateway role ARN first.** The script needs it as its second argument, and stops with a usage error without it.
+   - It's the stack output **`AgentCoreGatewayRoleArn`**, shaped like `arn:aws:iam::<aws_account_id>:role/btl-agentcore-gateway-role-<aws_region>`.
+   - ⚠️ It is **not** the Snowflake IAM role from Phase 0 (`<iam_role_name>`, `btl-snowflake-lakehouse-role-<aws_region>`, stack output `SnowflakeRoleArn`). Both are IAM roles from the same stack, so they're easy to mix up.
+
+   Read it into a variable in CloudShell:
    ```bash
-   bash agentcore/create_gateway.sh '<mcp_server_url>' '<AgentCoreGatewayRoleArn>'
+   ROLE_ARN=$(aws cloudformation describe-stacks --stack-name btl-prework \
+     --query "Stacks[0].Outputs[?OutputKey=='AgentCoreGatewayRoleArn'].OutputValue" --output text)
+   echo "$ROLE_ARN"
+   ```
+   If it prints `None` or nothing, CloudShell is in a different Region from the stack, or the stack has another name. Switch Region, or replace `btl-prework` with your stack name, and run it again.
+5. Create the gateway, using `mcp_server_url` from the common setup:
+   ```bash
+   bash agentcore/create_gateway.sh '<mcp_server_url>' "$ROLE_ARN"
    ```
    The script:
    - reads the PAT from Secrets Manager and stores it in AgentCore Identity (over stdin, never on the command line)
    - creates the gateway
    - adds the Snowflake MCP server as a target, which makes the Gateway run `tools/list` on it
    - removes everything it created if any step fails, so you can fix the cause and simply run it again
-5. Ask the golden question through the gateway:
+6. Ask the golden question through the gateway:
    ```bash
    python3 agentcore/ask_gateway.py '<gateway_url printed by the script>'
    ```
@@ -272,6 +283,7 @@ ALTER USER BTL_AGENTCORE_SVC ADD PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT
 
 | Error | Fix |
 |---|---|
+| `usage: create_gateway.sh <mcp_server_url> <agentcore_gateway_role_arn>` | `$ROLE_ARN` is empty (new CloudShell session, or step 4 skipped). Run step 4, check `echo "$ROLE_ARN"`, then re-run |
 | Target `FAILED`, "Authorization error"; `LOGIN_HISTORY` for `BTL_AGENTCORE_SVC` shows `INCOMING_REQUEST_BLOCKED` | The account network policy blocks the gateway. Do the **Network policy (branch B)** step below, then re-run `create_gateway.sh` (a failed run removes what it created) |
 | Target `FAILED`, 401 from Snowflake | PAT pasted wrong or expired. `ALTER USER BTL_AGENTCORE_SVC ROTATE PROGRAMMATIC ACCESS TOKEN BTL_AGENTCORE_PAT;` (**SECRET**), then `bash put_secret.sh agentcore` and re-run `create_gateway.sh` |
 | `The secret still holds the placeholder` | Run `bash put_secret.sh agentcore` first |
