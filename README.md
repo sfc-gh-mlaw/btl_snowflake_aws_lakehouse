@@ -442,9 +442,11 @@ Then follow one branch of the phase file:
 
 - **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 30-day programmatic access token (the length of a Snowflake trial), stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
 
-  From the `mcp/` folder, with the gateway role ARN in `$ROLE_ARN` (stack output `AgentCoreGatewayRoleArn`), `bash agentcore/create_gateway.sh '<mcp_server_url>' "$ROLE_ARN"` prints the gateway URL and a `READY` target. Then `python3 agentcore/ask_gateway.py '<gateway_url>'` lists the tools and asks the golden question. The agent answers through the gateway with the same 8 origins, **$79,153.77** and **6,263** units:
+  From the `mcp/` folder, with the gateway role ARN in `$ROLE_ARN` (stack output `AgentCoreGatewayRoleArn`), `bash agentcore/create_gateway.sh '<mcp_server_url>' "$ROLE_ARN"` prints the gateway URL and a `READY` target. Then `python3 agentcore/ask_gateway.py '<gateway_url>'` lists the tools and asks the golden question.
 
-  ![CloudShell: create_gateway.sh creates the AgentCore gateway with a READY target, then ask_gateway.py lists the snowflake-lakehouse tools and asks coffeerus_lakehouse_analyst the golden question; the JSON answer has 8 origins, Jamaica 15,392.22 / 1049 at the top, total Summer net revenue $79,153.77 and 6,263 units](architecture/cloudshell-agentcore-gateway.png)
+**What you'll see.** Whichever branch you run, the agent answers through the MCP server with the same 8 origins, **$79,153.77** and **6,263** units. Left, AWS Quick calls the `coffeerus_lakehouse_analyst` tool and shows the table; right, `ask_gateway.py` gets the same answer through the AgentCore gateway:
+
+![Side by side: AWS Quick answers the golden question with a table of 8 origins (Jamaica $15,392.22 / 1,049 at the top) and $79,153.77 from 6,263 units; CloudShell shows create_gateway.sh reaching a READY target and ask_gateway.py returning the same answer through the AgentCore gateway](architecture/phase6-quick-agentcore.png)
 
 ### Cleanup
 
