@@ -78,4 +78,4 @@ echo "Gateway ID : $GATEWAY_ID"
 echo "Gateway URL: $GATEWAY_URL"
 echo "Target     : $TARGET_ID ($STATUS)"
 echo
-echo "Next: python3 ask_gateway.py \"$GATEWAY_URL\""
+echo "Next: python3 $(dirname "$0")/ask_gateway.py \"$GATEWAY_URL\""

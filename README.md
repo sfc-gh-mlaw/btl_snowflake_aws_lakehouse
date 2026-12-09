@@ -442,6 +442,10 @@ Then follow one branch of the phase file:
 
 - **AgentCore:** service user `BTL_AGENTCORE_SVC` with a 30-day programmatic access token (the length of a Snowflake trial), stored in `btl-lakehouse/agentcore-pat`. In CloudShell, `mcp/agentcore/create_gateway.sh` builds the gateway and `ask_gateway.py` asks the question.
 
+  From the `mcp/` folder, with the gateway role ARN in `$ROLE_ARN` (stack output `AgentCoreGatewayRoleArn`), `bash agentcore/create_gateway.sh '<mcp_server_url>' "$ROLE_ARN"` prints the gateway URL and a `READY` target. Then `python3 agentcore/ask_gateway.py '<gateway_url>'` lists the tools and asks the golden question. The agent answers through the gateway with the same 8 origins, **$79,153.77** and **6,263** units:
+
+  ![CloudShell: create_gateway.sh creates the AgentCore gateway with a READY target, then ask_gateway.py lists the snowflake-lakehouse tools and asks coffeerus_lakehouse_analyst the golden question; the JSON answer has 8 origins, Jamaica 15,392.22 / 1049 at the top, total Summer net revenue $79,153.77 and 6,263 units](architecture/cloudshell-agentcore-gateway.png)
+
 ### Cleanup
 
 See [`phase_8_cleanup.md`](.snowflake/cortex/skills/Snowflake_AWS_Lakehouse_Skill/phases/phase_8_cleanup.md). In short: drop the MCP server, the Phase 6 integration or service user, and `BTL_MCP_ROLE`; drop the agent and semantic view; set `PURGE_ON_DROP_TABLE = TRUE` on `BTL_GOLD_CLD` and drop its tables, schema and database; drop `BTL_LAKEHOUSE` and `BTL_RAW_CLD`; drop both catalog integrations, the external volume and the warehouse. Then delete the Quick connector or the AgentCore gateway, and the `btl-prework` stack. The stack empties its buckets first; its two secrets are deleted immediately, with no recovery window.
