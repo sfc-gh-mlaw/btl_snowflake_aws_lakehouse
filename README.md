@@ -15,7 +15,7 @@ upload the new ones there too. The Athena script is embedded in prework.yaml by 
 
 [![Snowflake x AWS Better Together for Lakehouse: the lab architecture, step by step](architecture/reference-architecture.png)](architecture/reference-architecture.html)
 
-*Interactive diagram: open [`architecture/reference-architecture.html`](architecture/reference-architecture.html) in a browser. **1 · The challenge** shows today's copy-per-engine pattern; **2 · The lab, step by step** builds the lab one phase at a time. Press **Next ▶**, or click any component for details.*
+*Interactive diagram: open [`architecture/reference-architecture.html`](architecture/reference-architecture.html) in a browser. **1 · The challenge** shows today's copy-per-engine pattern; **2 · The lab, step by step** builds the lab one phase at a time. Press **Next ▶**, or click any component for details. For slides, [`architecture/reference-architecture-layered.png`](architecture/reference-architecture-layered.png) shows the same lab as four layers (storage, catalog, answer, act), AWS on the left and Snowflake on the right; [`reference-architecture-layered.html`](architecture/reference-architecture-layered.html) is its interactive version.*
 
 ## Overview
 
@@ -205,7 +205,7 @@ mcp/                             CloudShell scripts: put_secret.sh (Secrets Mana
 notebooks/                       Self-service notebook, generated from the phase files
 sql/                             manual_walkthrough.sql (every SQL block, generated) + git_repo_setup.sql
 tools/                           Generators for the notebook, the SQL walkthrough and the stack's embedded Athena script
-architecture/                    Interactive diagram + README image, layered version for the deck, CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena, agent (CoWork) and CloudShell screenshots
+architecture/                    Interactive diagram + README image, layered diagram for the deck (HTML + PNG), CloudFormation (create stack, outputs) and Snowsight Git workspace GIFs, Athena, agent (CoWork) and CloudShell screenshots
 deck/arch.json                   One spec for the deck slide and both diagrams (built with the nice-deck skill)
 extras/                          Optional follow-ons after the lab
 ```

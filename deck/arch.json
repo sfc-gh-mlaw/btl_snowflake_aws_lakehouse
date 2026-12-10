@@ -15,17 +15,20 @@
           {
             "name": "AWS Quick",
             "sub": "MCP action connector · OAuth",
-            "desc": "Branch A. Quick connects to the MCP server with user OAuth and discovers one action, the CoffeeRUs Lakehouse Analyst. Quick has no scope field, so the session uses the user's default role, BTL_MCP_ROLE."
+            "desc": "Branch A. Quick connects to the MCP server with user OAuth and discovers one action, the CoffeeRUs Lakehouse Analyst. Quick has no scope field, so the session uses the user's default role, BTL_MCP_ROLE.",
+            "icon": "quick"
           },
           {
             "name": "Amazon Bedrock AgentCore",
             "sub": "Gateway · MCP server target",
-            "desc": "Branch B. An AgentCore Gateway adds the Snowflake MCP server as a target, sending a programmatic access token for a dedicated service user. Inbound calls use AWS IAM."
+            "desc": "Branch B. An AgentCore Gateway adds the Snowflake MCP server as a target, sending a programmatic access token for a dedicated service user. Inbound calls use AWS IAM.",
+            "icon": "awslogo"
           },
           {
             "name": "AWS Secrets Manager",
             "sub": "btl-lakehouse/quick-oauth · agentcore-pat",
-            "desc": "Created by the pre-work stack with placeholders. put_secret.sh stores the Snowflake OAuth client or the token from CloudShell with hidden input; create_gateway.sh reads the token from here."
+            "desc": "Created by the pre-work stack with placeholders. put_secret.sh stores the Snowflake OAuth client or the token from CloudShell with hidden input; create_gateway.sh reads the token from here.",
+            "icon": "secrets"
           }
         ]
       },
@@ -34,22 +37,14 @@
           {
             "name": "Managed MCP server",
             "sub": "BTL_LAKEHOUSE_MCP",
-            "desc": "Snowflake-managed MCP server with one CORTEX_AGENT_RUN tool. BTL_MCP_ROLE can use only the server, the agent, the semantic view, its tables and the warehouse."
+            "desc": "Snowflake-managed MCP server with one CORTEX_AGENT_RUN tool. BTL_MCP_ROLE can use only the server, the agent, the semantic view, its tables and the warehouse.",
+            "icon": "sf"
           },
           {
             "name": "Cortex Agent",
             "sub": "BTL_LAKEHOUSE_AGENT",
-            "desc": "Plans the answer and calls one tool, Cortex Analyst over the semantic view. Runs with the caller's role."
-          },
-          {
-            "name": "OAuth integration",
-            "sub": "BTL_QUICK_OAUTH",
-            "desc": "Snowflake OAuth for Quick, pre-authorized for BTL_MCP_ROLE. In an account with a network policy, an integration-scoped policy lets Quick's token requests in without changing the account policy."
-          },
-          {
-            "name": "Service user + PAT",
-            "sub": "BTL_AGENTCORE_SVC",
-            "desc": "Service user that can sign in only with a programmatic access token, restricted to BTL_MCP_ROLE and valid for 30 days."
+            "desc": "Plans the answer and calls one tool, Cortex Analyst over the semantic view. Runs with the caller's role.",
+            "icon": "sf"
           }
         ]
       },
@@ -67,7 +62,8 @@
           {
             "name": "Amazon Athena",
             "sub": "s3tablescatalog",
-            "desc": "Queries the gold table Snowflake wrote into Amazon S3 Tables, with no connector. Returns the same Summer answer."
+            "desc": "Queries the gold table Snowflake wrote into Amazon S3 Tables, with no connector. Returns the same Summer answer.",
+            "icon": "athena"
           }
         ]
       },
@@ -76,12 +72,8 @@
           {
             "name": "Semantic view",
             "sub": "BTL_SALES_SV",
-            "desc": "One definition of net revenue, units sold and season (a campaign attribute, never derived from the date), with the golden question as a verified query."
-          },
-          {
-            "name": "Pass gate",
-            "sub": "agent = SQL on Glue raw",
-            "desc": "The agent's answer is compared with plain SQL over the Glue raw table. PASS only if all 8 origins match to the cent: $79,153.77 / 6,263 units."
+            "desc": "One definition of net revenue, units sold and season (a campaign attribute, never derived from the date), with the golden question as a verified query.",
+            "icon": "sf"
           }
         ]
       },
@@ -99,41 +91,30 @@
           {
             "name": "AWS Glue Data Catalog",
             "sub": "coffeerus_raw · 5 tables",
-            "desc": "Owns the raw layer: 5 Iceberg tables Athena wrote from the CoffeeRUs CSVs, 1,000 rows each."
+            "desc": "Owns the raw layer: 5 Iceberg tables Athena wrote from the CoffeeRUs CSVs, 1,000 rows each.",
+            "icon": "glue"
           },
           {
             "name": "Amazon S3 Tables catalog",
             "sub": "namespace coffeerus_gold",
-            "desc": "Owns the fact and gold tables. Snowflake created the namespace and tables through the writable catalog-linked database."
+            "desc": "Owns the fact and gold tables. Snowflake created the namespace and tables through the writable catalog-linked database.",
+            "icon": "s3t"
           },
           {
             "name": "IAM role",
             "sub": "one trust policy",
-            "desc": "Snowflake assumes one role for Glue, S3 Tables and the bucket. The trust policy lists Snowflake's IAM user and three external IDs."
+            "desc": "Snowflake assumes one role for Glue, S3 Tables and the bucket. The trust policy lists Snowflake's IAM user and three external IDs.",
+            "icon": "iam"
           }
         ]
       },
       "right": {
         "items": [
           {
-            "name": "Catalog integrations",
-            "sub": "Glue + S3 Tables · SigV4",
-            "desc": "BTL_GLUE_CAT_INT and BTL_S3T_CAT_INT, Iceberg REST with SigV4. Verified with SYSTEM$VERIFY_CATALOG_INTEGRATION."
-          },
-          {
-            "name": "Catalog-linked DB (read)",
-            "sub": "BTL_RAW_CLD",
-            "desc": "Link to Glue coffeerus_raw, read-only by choice (Glue links can be writable too). Discovers the tables and reads their Parquet files in place."
-          },
-          {
-            "name": "Catalog-linked DB (write)",
-            "sub": "BTL_GOLD_CLD · read & write",
-            "desc": "Writable link to the S3 table bucket, reusing the S3 Tables catalog integration. CREATE SCHEMA creates the namespace in S3 Tables."
-          },
-          {
             "name": "Snowflake Horizon Catalog",
-            "sub": "one place to govern",
-            "desc": "Registers linked and managed Iceberg tables together, so the same policies, lineage and discovery apply."
+            "sub": "Catalog integrations · Glue + S3 Tables · SigV4\nCatalog-linked DB (read) · BTL_RAW_CLD\nCatalog-linked DB (write) · BTL_GOLD_CLD",
+            "desc": "One place to discover, govern and query: linked and managed Iceberg tables share the same policies, lineage and discovery. Catalog integrations BTL_GLUE_CAT_INT and BTL_S3T_CAT_INT reach Glue and S3 Tables over Iceberg REST with SigV4, checked with SYSTEM$VERIFY_CATALOG_INTEGRATION. BTL_RAW_CLD links Glue coffeerus_raw, read-only by choice (Glue links can be writable too), and reads the Parquet files in place. BTL_GOLD_CLD is a writable link to the S3 table bucket; CREATE SCHEMA creates the namespace in S3 Tables.",
+            "icon": "sf"
           }
         ]
       },
@@ -155,17 +136,20 @@
           {
             "name": "Amazon S3",
             "sub": "raw/ · iceberg/",
-            "desc": "Holds the CSVs, the Glue Iceberg raw tables under iceberg/raw/ and the Snowflake-managed dims under iceberg/managed/."
+            "desc": "Holds the CSVs, the Glue Iceberg raw tables under iceberg/raw/ and the Snowflake-managed dims under iceberg/managed/.",
+            "icon": "s3"
           },
           {
             "name": "Amazon S3 Tables",
             "sub": "fact + gold",
-            "desc": "fact_bean_sales (1,000 rows) and gold_sales_by_origin_season (32 rows). AWS maintains them."
+            "desc": "fact_bean_sales (1,000 rows) and gold_sales_by_origin_season (32 rows). AWS maintains them.",
+            "icon": "s3t"
           },
           {
             "name": "AWS CloudFormation",
             "sub": "btl-prework stack",
-            "desc": "Pre-work: creates the bucket, table bucket, Glue databases, Athena workgroup, IAM roles and the two secrets, then loads the 5 CSVs into Glue Iceberg tables through Athena."
+            "desc": "Pre-work: creates the bucket, table bucket, Glue databases, Athena workgroup, IAM roles and the two secrets, then loads the 5 CSVs into Glue Iceberg tables through Athena.",
+            "icon": "cfn"
           }
         ]
       },
@@ -174,12 +158,14 @@
           {
             "name": "Snowflake-managed Iceberg",
             "sub": "DIM_COFFEE · CUSTOMER · DATE",
-            "desc": "CATALOG = 'SNOWFLAKE': Horizon is the catalog, and the Parquet and metadata files land in the customer's bucket (178 / 6 / 31 rows)."
+            "desc": "CATALOG = 'SNOWFLAKE': Horizon is the catalog, and the Parquet and metadata files land in the customer's bucket (178 / 6 / 31 rows).",
+            "icon": "iceberg"
           },
           {
             "name": "External volume",
             "sub": "BTL_EXT_VOL",
-            "desc": "Snowflake's storage access to s3://<bucket>/iceberg/, for reading the Glue tables and writing the managed dims. S3 Tables uses vended credentials instead."
+            "desc": "Snowflake's storage access to s3://<bucket>/iceberg/, for reading the Glue tables and writing the managed dims. S3 Tables uses vended credentials instead.",
+            "icon": "sf"
           }
         ]
       },
